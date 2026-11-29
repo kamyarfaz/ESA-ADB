@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-29T23:07:32.089019+00:00",
+  "passed": true,
+  "full_raw_files": 183,
+  "source_files": 133,
+  "records": [
+    {
+      "arm": "B",
+      "model_sha256": "1f9d4996437ac5db63cf58bdbe3847322925db83686c650c63e1759b098ece24",
+      "calibrated_sha256": "9a622e7b1515b7e6b63031f33eeeb4295f4a3326e9bd17d361ada51bfd0f538c",
+      "frozen_weights_exact": true,
+      "changed_tensors": [],
+      "calibration_rows_replayed": 99,
+      "predictions_exact": true
+    },
+    {
+      "arm": "C",
+      "model_sha256": "f701a2ea507caa8f3ac78635c0b24f789648bf1d7052578955511d539b3afbb6",
+      "calibrated_sha256": "eb6601e15c96c64f32b0f1e7dfd62ccdb05ad76e6b279e8b8147bc1144f88bf0",
+      "frozen_weights_exact": true,
+      "changed_tensors": [
+        "channel_emb.weight",
+        "out_head.weight",
+        "out_head.bias"
+      ],
+      "calibration_rows_replayed": 99,
+      "predictions_exact": true
+    }
+  ],
+  "assessment_opened": false
+}

@@ -1,0 +1,27 @@
+{
+  "authorized": "User explicitly said no do it on29November2026",
+  "tests_passed": 211,
+  "required_historical_raw_fingerprints": 183,
+  "source_models": 9,
+  "independent_preparation_cell_checks": 23924160,
+  "common_nominal_training_windows": 57768,
+  "batches_per_epoch": 1806,
+  "epochs": 10,
+  "planned_adaptation_fits": 9,
+  "planned_calibration_rules": 18,
+  "expected_metric_rows": 288,
+  "prelaunch_failures": [
+    {
+      "file": "20261129T172735110452Z.json",
+      "stage": "prepare",
+      "at": "2026-11-29T17:27:35.110484+00:00",
+      "error": "KeyError: 'prepared/transfer_m2/train/complete.json'",
+      "sha256": "6d7cc8503433bdf9853a57812866f7b2f6ca0f5f193e23c56fb921aa581b7858"
+    }
+  ],
+  "prelaunch_issue_resolution": "New loader now anchors all six prepared split members in the original top-level inventory, which intentionally excludes nested complete.json wrappers. Added regression test. No historical artifact or scientific setting changed. Fixed before execution freeze.",
+  "limits": "Scoped destination verification only; original full-project migration discrepancy remains preserved. No new assessment scores yet.",
+  "service": "esa-transfer-adaptation.service",
+  "service_started_local": "2026-11-29T18:31:30+01:00",
+  "pid": 3217489
+}

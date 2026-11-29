@@ -1,5 +1,78 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**30 November 2026, 00:10 CET — transfer adaptation resumed unchanged;1/9 fits,3/18 rules.**
+The approved implementation is complete and frozen. All211 tests passed;
+183 required raw fingerprints and historical source/prepared artifacts match.
+Independent full pandas checks verified23,924,160 training/calibration cells,
+ages, availability, full exclusion masks and scaler values;57,768 nominal windows,
+1,806 batches per epoch. Synthetic GPU checks for10/13inputs passed, including
+exact resumed next steps and unchanged frozen weights. Only3,344/3,728 parameters
+adapt out of roughly1.33million. Evidence is in
+docs/research/tables/transfer-adaptation-2026-11-29/.
+The service first started29November18:31:30 CET, completed short-no-roll seed42
+adaptation and both B/C calibrations, then exited18:52:14 CET at the next integrity
+check. It was stopped, not continuously training, until this recovery.
+Diagnosis: unchanged AdamW construction imports setuptools, adding its _vendor
+directory to sys.path and exposing16 bundled distribution metadata entries.
+The frozen runtime's fresh-process package inventory is65 entries; the post-import
+inventory is81. A fresh process reproduces exactly this inventory-only difference
+without fitting; other runtime fields and all133 frozen source hashes match.
+See runtime-inventory-diagnosis.json. This is a reproducible inventory guard issue,
+not evidence of changed model settings. Do not edit frozen code, metadata,
+protocol or service to suppress it. No guard bypass has been installed.
+Before recovery, all raw/input/source/runtime/service fingerprints passed again;
+both completed checkpoints/receipts, frozen tensor equality, both99-row calibration
+grids, selected rules and predictions replayed exactly. Available RAM23GiB,
+GPU10,574MiB free, disk663GiB; no runner existed. The same unchanged service was
+started30November00:07:52 CET, PID3591367, using preserved completed progress.
+Expect this same guard issue after subsequent C fits; after confirming the exact
+same cause, resources, fresh-process frozen fingerprints, completed artifacts and
+absence of a runner, resume ONLY this same service/checkpoint. Preserve/report
+every failure and restart. Never relax the integrity guard or alter settings.
+At00:10 CET, short-no-roll seed43 B calibration is complete and its C adaptation
+is running in epoch1/10, batch1500/1806, in the same PID3591367. All completed
+receipts and133 frozen source hashes match. Snapshot:
+docs/research/tables/transfer-adaptation-2026-11-29/monitoring-20261129T231015Z.json.
+The sole prior prelaunch loader issue was corrected before the execution freeze;
+its original failure log and regression test remain preserved. No assessment or
+joint18-rule freeze yet. Continue all9 fits/18 rules, then independent verification
+and publication of288 metric rows. Three-hour follow-up remains active. Old study
+services remain disabled. Current execution supersedes proposal-only notes below.
+
+**29 November 2026 — user authorized execution: “no do it”.**
+This supersedes the proposal-only status immediately below. Implement and run
+the approved B/C comparison across all three source techniques and seeds42/43/44:
+nine frozen-weight target calibrations and nine limited adaptations from existing
+Mission1 context-arm weights. Read docs/research/transfer-adaptation-protocol-2026-11-29.md.
+Only channel_emb.weight and out_head weight/bias adapt; ten epochs, batch32.
+No fresh random-weight Mission2, multi-domain or DG experiment. Preserve old
+results/services. Implementation/preflight is in progress; no new worker has yet
+started. New output transfer_adaptation_20261129_v1; planned service
+esa-transfer-adaptation.service. Freeze all18 B/C decisions before assessment.
+The existing transfer-learning-proposal-follow-up automation has been updated to
+the authorized execution scope and retains explicit three-hour status messages.
+Do not request this authorization again. See the execution protocol for testing,
+fingerprints, verification,288 metric rows, publication and interpretation limits.
+
+**29 November 2026 — transfer-learning proposal only; awaiting user review.**
+The supervisor prefers transfer learning over another fresh Mission2 training
+campaign. The user explicitly answered "Prepare a research proposal first".
+The requested unchanged-weight Mission1-to-Mission2 test is already complete
+for all nine context-arm source models and both scaling conditions; do not
+repeat it or restart completed services. The new proposal is
+docs/research/mission1-to-mission2-transfer-proposal-2026-11-29.md.
+It recommends a frozen-weight target-calibration control followed, only if
+approved, by adaptation of source channel embeddings/output layer across all
+three techniques and seeds. Multi-domain learning and strict source-only domain
+generalization are distinguished. No new training, inference campaign or
+threshold fitting has started or been authorized. Read-only calibration-label
+inventory found five Mission2 anomalies, all before July2001; the later block
+has none. Any future benchmark reuse must remain explicitly exploratory.
+Three-hour status messages are scheduled by the new automation
+transfer-learning-proposal-follow-up. While awaiting review, say so plainly;
+do not invent running progress, treat elapsed time as permission, or add new
+experiments. The prior completed study remains preserved and closed below.
+
 **25 November 2026 — cross-mission v2 verified, published and closed.**
 All 18 fresh runs and 18 transfer conditions finished normally. Service exit:
 25 November 16:30:09 CET, zero restarts. Joint selection freeze: 15:58:36 CET,

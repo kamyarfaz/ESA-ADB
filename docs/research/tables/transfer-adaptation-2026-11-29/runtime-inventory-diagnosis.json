@@ -1,0 +1,723 @@
+{
+  "at": "2026-11-29T23:07:43.897066+00:00",
+  "reproduction": "Fresh process exactly matched frozen runtime; constructing unchanged AdamW adds setuptools/_vendor and a Torch temporary module path, exposing bundled distribution metadata. No fitting or settings mutation used.",
+  "only_difference": "packages",
+  "added_paths": [
+    "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor",
+    "/tmp/tmp2jff9fsp"
+  ],
+  "newly_visible_distributions": [
+    {
+      "name": "tomli",
+      "version": "2.0.1",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/tomli-2.0.1.dist-info"
+    },
+    {
+      "name": "importlib_metadata",
+      "version": "8.0.0",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/importlib_metadata-8.0.0.dist-info"
+    },
+    {
+      "name": "more-itertools",
+      "version": "10.3.0",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/more_itertools-10.3.0.dist-info"
+    },
+    {
+      "name": "autocommand",
+      "version": "2.2.2",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info"
+    },
+    {
+      "name": "wheel",
+      "version": "0.45.1",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/wheel-0.45.1.dist-info"
+    },
+    {
+      "name": "typeguard",
+      "version": "4.3.0",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/typeguard-4.3.0.dist-info"
+    },
+    {
+      "name": "jaraco.functools",
+      "version": "4.0.1",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/jaraco.functools-4.0.1.dist-info"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.12.2",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/typing_extensions-4.12.2.dist-info"
+    },
+    {
+      "name": "zipp",
+      "version": "3.19.2",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/zipp-3.19.2.dist-info"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.2.2",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/platformdirs-4.2.2.dist-info"
+    },
+    {
+      "name": "packaging",
+      "version": "24.2",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/packaging-24.2.dist-info"
+    },
+    {
+      "name": "backports.tarfile",
+      "version": "1.2.0",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info"
+    },
+    {
+      "name": "inflect",
+      "version": "7.3.1",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/inflect-7.3.1.dist-info"
+    },
+    {
+      "name": "jaraco.text",
+      "version": "3.12.1",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/jaraco.text-3.12.1.dist-info"
+    },
+    {
+      "name": "jaraco.context",
+      "version": "5.3.0",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/jaraco.context-5.3.0.dist-info"
+    },
+    {
+      "name": "jaraco.collections",
+      "version": "5.1.0",
+      "metadata_path": "/home/k_faz/miniforge3/envs/esa-thesis/lib/python3.9/site-packages/setuptools/_vendor/jaraco.collections-5.1.0.dist-info"
+    }
+  ],
+  "before": {
+    "python": "3.9.23",
+    "torch": "2.6.0+cu124",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "wandb": "0.26.1",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "threads": 2,
+    "tf32": false,
+    "executable": "/home/k_faz/miniforge3/envs/esa-thesis/bin/python",
+    "packages": [
+      [
+        "GitPython",
+        "3.2.0"
+      ],
+      [
+        "Jinja2",
+        "3.1.6"
+      ],
+      [
+        "MarkupSafe",
+        "3.0.2"
+      ],
+      [
+        "PyYAML",
+        "6.0.3"
+      ],
+      [
+        "TimeEval",
+        "1.2.7"
+      ],
+      [
+        "annotated-types",
+        "0.7.0"
+      ],
+      [
+        "certifi",
+        "2026.7.22"
+      ],
+      [
+        "charset-normalizer",
+        "3.5.2"
+      ],
+      [
+        "click",
+        "8.1.8"
+      ],
+      [
+        "cycler",
+        "0.12.1"
+      ],
+      [
+        "eval_type_backport",
+        "0.4.0"
+      ],
+      [
+        "filelock",
+        "3.19.1"
+      ],
+      [
+        "fonttools",
+        "4.60.2"
+      ],
+      [
+        "fsspec",
+        "2025.10.0"
+      ],
+      [
+        "gitdb",
+        "4.0.12"
+      ],
+      [
+        "idna",
+        "3.20"
+      ],
+      [
+        "joblib",
+        "1.5.3"
+      ],
+      [
+        "kiwisolver",
+        "1.4.7"
+      ],
+      [
+        "matplotlib",
+        "3.5.3"
+      ],
+      [
+        "mpmath",
+        "1.3.0"
+      ],
+      [
+        "networkx",
+        "3.2.1"
+      ],
+      [
+        "numpy",
+        "1.26.4"
+      ],
+      [
+        "nvidia-cublas-cu12",
+        "12.4.5.8"
+      ],
+      [
+        "nvidia-cuda-cupti-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cuda-nvrtc-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cuda-runtime-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cudnn-cu12",
+        "9.1.0.70"
+      ],
+      [
+        "nvidia-cufft-cu12",
+        "11.2.1.3"
+      ],
+      [
+        "nvidia-curand-cu12",
+        "10.3.5.147"
+      ],
+      [
+        "nvidia-cusolver-cu12",
+        "11.6.1.9"
+      ],
+      [
+        "nvidia-cusparse-cu12",
+        "12.3.1.170"
+      ],
+      [
+        "nvidia-cusparselt-cu12",
+        "0.6.2"
+      ],
+      [
+        "nvidia-nccl-cu12",
+        "2.21.5"
+      ],
+      [
+        "nvidia-nvjitlink-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-nvtx-cu12",
+        "12.4.127"
+      ],
+      [
+        "packaging",
+        "26.3"
+      ],
+      [
+        "pandas",
+        "2.3.3"
+      ],
+      [
+        "pillow",
+        "11.3.0"
+      ],
+      [
+        "pip",
+        "26.0.1"
+      ],
+      [
+        "platformdirs",
+        "4.4.0"
+      ],
+      [
+        "portion",
+        "2.4.1"
+      ],
+      [
+        "protobuf",
+        "6.33.6"
+      ],
+      [
+        "pydantic",
+        "2.13.5"
+      ],
+      [
+        "pydantic_core",
+        "2.46.5"
+      ],
+      [
+        "pyparsing",
+        "3.3.3"
+      ],
+      [
+        "python-dateutil",
+        "2.9.0.post0"
+      ],
+      [
+        "pytz",
+        "2026.5"
+      ],
+      [
+        "requests",
+        "2.32.5"
+      ],
+      [
+        "scikit-learn",
+        "1.6.1"
+      ],
+      [
+        "scipy",
+        "1.11.4"
+      ],
+      [
+        "sentry-sdk",
+        "2.72.0"
+      ],
+      [
+        "setuptools",
+        "80.9.0"
+      ],
+      [
+        "six",
+        "1.17.0"
+      ],
+      [
+        "smmap",
+        "5.0.3"
+      ],
+      [
+        "sortedcontainers",
+        "2.4.0"
+      ],
+      [
+        "sympy",
+        "1.13.1"
+      ],
+      [
+        "threadpoolctl",
+        "3.7.0"
+      ],
+      [
+        "torch",
+        "2.6.0+cu124"
+      ],
+      [
+        "triton",
+        "3.2.0"
+      ],
+      [
+        "typing-inspection",
+        "0.4.2"
+      ],
+      [
+        "typing_extensions",
+        "4.16.0"
+      ],
+      [
+        "tzdata",
+        "2026.5"
+      ],
+      [
+        "urllib3",
+        "2.6.3"
+      ],
+      [
+        "wandb",
+        "0.26.1"
+      ],
+      [
+        "wheel",
+        "0.45.1"
+      ]
+    ],
+    "cudnn": 90100,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "deterministic_algorithms": false,
+    "cudnn_tf32": true,
+    "float32_matmul_precision": "highest",
+    "device_capability": [
+      7,
+      5
+    ]
+  },
+  "after": {
+    "python": "3.9.23",
+    "torch": "2.6.0+cu124",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "wandb": "0.26.1",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "threads": 2,
+    "tf32": false,
+    "executable": "/home/k_faz/miniforge3/envs/esa-thesis/bin/python",
+    "packages": [
+      [
+        "GitPython",
+        "3.2.0"
+      ],
+      [
+        "Jinja2",
+        "3.1.6"
+      ],
+      [
+        "MarkupSafe",
+        "3.0.2"
+      ],
+      [
+        "PyYAML",
+        "6.0.3"
+      ],
+      [
+        "TimeEval",
+        "1.2.7"
+      ],
+      [
+        "annotated-types",
+        "0.7.0"
+      ],
+      [
+        "autocommand",
+        "2.2.2"
+      ],
+      [
+        "backports.tarfile",
+        "1.2.0"
+      ],
+      [
+        "certifi",
+        "2026.7.22"
+      ],
+      [
+        "charset-normalizer",
+        "3.5.2"
+      ],
+      [
+        "click",
+        "8.1.8"
+      ],
+      [
+        "cycler",
+        "0.12.1"
+      ],
+      [
+        "eval_type_backport",
+        "0.4.0"
+      ],
+      [
+        "filelock",
+        "3.19.1"
+      ],
+      [
+        "fonttools",
+        "4.60.2"
+      ],
+      [
+        "fsspec",
+        "2025.10.0"
+      ],
+      [
+        "gitdb",
+        "4.0.12"
+      ],
+      [
+        "idna",
+        "3.20"
+      ],
+      [
+        "importlib_metadata",
+        "8.0.0"
+      ],
+      [
+        "inflect",
+        "7.3.1"
+      ],
+      [
+        "jaraco.collections",
+        "5.1.0"
+      ],
+      [
+        "jaraco.context",
+        "5.3.0"
+      ],
+      [
+        "jaraco.functools",
+        "4.0.1"
+      ],
+      [
+        "jaraco.text",
+        "3.12.1"
+      ],
+      [
+        "joblib",
+        "1.5.3"
+      ],
+      [
+        "kiwisolver",
+        "1.4.7"
+      ],
+      [
+        "matplotlib",
+        "3.5.3"
+      ],
+      [
+        "more-itertools",
+        "10.3.0"
+      ],
+      [
+        "mpmath",
+        "1.3.0"
+      ],
+      [
+        "networkx",
+        "3.2.1"
+      ],
+      [
+        "numpy",
+        "1.26.4"
+      ],
+      [
+        "nvidia-cublas-cu12",
+        "12.4.5.8"
+      ],
+      [
+        "nvidia-cuda-cupti-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cuda-nvrtc-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cuda-runtime-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cudnn-cu12",
+        "9.1.0.70"
+      ],
+      [
+        "nvidia-cufft-cu12",
+        "11.2.1.3"
+      ],
+      [
+        "nvidia-curand-cu12",
+        "10.3.5.147"
+      ],
+      [
+        "nvidia-cusolver-cu12",
+        "11.6.1.9"
+      ],
+      [
+        "nvidia-cusparse-cu12",
+        "12.3.1.170"
+      ],
+      [
+        "nvidia-cusparselt-cu12",
+        "0.6.2"
+      ],
+      [
+        "nvidia-nccl-cu12",
+        "2.21.5"
+      ],
+      [
+        "nvidia-nvjitlink-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-nvtx-cu12",
+        "12.4.127"
+      ],
+      [
+        "packaging",
+        "24.2"
+      ],
+      [
+        "packaging",
+        "26.3"
+      ],
+      [
+        "pandas",
+        "2.3.3"
+      ],
+      [
+        "pillow",
+        "11.3.0"
+      ],
+      [
+        "pip",
+        "26.0.1"
+      ],
+      [
+        "platformdirs",
+        "4.2.2"
+      ],
+      [
+        "platformdirs",
+        "4.4.0"
+      ],
+      [
+        "portion",
+        "2.4.1"
+      ],
+      [
+        "protobuf",
+        "6.33.6"
+      ],
+      [
+        "pydantic",
+        "2.13.5"
+      ],
+      [
+        "pydantic_core",
+        "2.46.5"
+      ],
+      [
+        "pyparsing",
+        "3.3.3"
+      ],
+      [
+        "python-dateutil",
+        "2.9.0.post0"
+      ],
+      [
+        "pytz",
+        "2026.5"
+      ],
+      [
+        "requests",
+        "2.32.5"
+      ],
+      [
+        "scikit-learn",
+        "1.6.1"
+      ],
+      [
+        "scipy",
+        "1.11.4"
+      ],
+      [
+        "sentry-sdk",
+        "2.72.0"
+      ],
+      [
+        "setuptools",
+        "80.9.0"
+      ],
+      [
+        "six",
+        "1.17.0"
+      ],
+      [
+        "smmap",
+        "5.0.3"
+      ],
+      [
+        "sortedcontainers",
+        "2.4.0"
+      ],
+      [
+        "sympy",
+        "1.13.1"
+      ],
+      [
+        "threadpoolctl",
+        "3.7.0"
+      ],
+      [
+        "tomli",
+        "2.0.1"
+      ],
+      [
+        "torch",
+        "2.6.0+cu124"
+      ],
+      [
+        "triton",
+        "3.2.0"
+      ],
+      [
+        "typeguard",
+        "4.3.0"
+      ],
+      [
+        "typing-inspection",
+        "0.4.2"
+      ],
+      [
+        "typing_extensions",
+        "4.12.2"
+      ],
+      [
+        "typing_extensions",
+        "4.16.0"
+      ],
+      [
+        "tzdata",
+        "2026.5"
+      ],
+      [
+        "urllib3",
+        "2.6.3"
+      ],
+      [
+        "wandb",
+        "0.26.1"
+      ],
+      [
+        "wheel",
+        "0.45.1"
+      ],
+      [
+        "wheel",
+        "0.45.1"
+      ],
+      [
+        "zipp",
+        "3.19.2"
+      ]
+    ],
+    "cudnn": 90100,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "deterministic_algorithms": false,
+    "cudnn_tf32": true,
+    "float32_matmul_precision": "highest",
+    "device_capability": [
+      7,
+      5
+    ]
+  }
+}
