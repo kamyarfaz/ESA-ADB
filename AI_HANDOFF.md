@@ -1,5 +1,26 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**30 November 2026, 21:10 CET — second expanded-input adaptation complete; final run underway.**
+Eight of nine adaptations and 17/18 B/C calibration rules are complete: all
+short-no-roll and masked-pretrained models, plus expanded-input seeds42/43. The
+worker stopped at 18:37:51 CET after expanded seed43 C calibration; its traceback
+matches the known post-AdamW package-inventory guard. Fresh-process checks passed
+for all 183 raw inputs, prepared/source artifacts, 133 frozen sources, archived
+source, service, runtime and settings. All sixteen completed model/calibration
+receipts, frozen tensors, scalers, eight terminal C checkpoints, 1,584 candidates,
+selected rules and prediction arrays passed replay; C histories each show ten
+epochs of 57,768 samples. The 65-to-81 metadata inventory change was reproduced
+without fitting and all other runtime fields matched. Evidence:
+docs/research/tables/transfer-adaptation-2026-11-29/recovery-verification-20261130T200947Z.json.
+After confirming no worker, 21 GiB available RAM, 10,545 MiB free GPU memory and
+657 GiB disk, the same service resumed at 21:10:05 CET, PID821344. See
+recovery-restart-20261130T201005Z.json. The stopped interval 18:37:51–21:10:05
+was not training time. It calibrated expanded seed44 B and started seed44 C
+adaptation: epoch1/10, batch100/1806. Snapshot:
+docs/research/tables/transfer-adaptation-2026-11-29/monitoring-20261130T201113Z.json.
+The final rule is still pending, as are the joint freeze and assessment. Preserve
+all failures and continue in the same worker after the remaining integrity checks.
+
 **30 November 2026, 18:13 CET — first expanded-input adaptation complete; service resumed.**
 All three short-no-roll sources, all three masked-pretrained sources and expanded
 seed42 have completed ten-epoch adaptations: 7/9 fits and 14/18 B/C calibration
