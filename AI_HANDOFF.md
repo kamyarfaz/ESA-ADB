@@ -1,5 +1,32 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**30 November 2026, 06:11 CET — all three short-no-roll adaptations complete; service resumed.**
+Short-no-roll seeds 42/43/44 completed all ten epochs and both B/C calibrations:
+3/9 adaptations and 6/18 calibration rules before this recovery. The prior worker
+stopped at 03:30:10 CET after seed44 C calibration. Its recorded traceback exactly
+matches the previously diagnosed post-AdamW package-inventory guard exit.
+Fresh-process checks passed for all 183 raw fingerprints, prepared/source inputs,
+133 frozen source files, runtime, settings and installed service. All six completed
+model/calibration receipts, frozen tensors and target scalers passed; all 594
+calibration candidates, selected rules and prediction arrays replayed successfully.
+Each C history contains ten epochs of 57,768 samples. The metadata-only 65-to-81
+package inventory change was reproduced again without fitting, with all other
+runtime fields unchanged. Evidence:
+docs/research/tables/transfer-adaptation-2026-11-29/recovery-verification-20261130T051047Z.json.
+After checking 22 GiB available RAM, 10,415 MiB free GPU memory, 663 GiB disk and
+no existing runner, the same unchanged esa-transfer-adaptation.service resumed at
+06:11:09 CET, PID3989461. See recovery-restart-20261130T051109Z.json in the same
+directory. The stopped interval 03:30:10–06:11:09 was not training time. Next is
+the masked-pretrained source family, starting with seed42; no fresh masked
+pretraining is performed. No frozen code, packages, service or settings changed.
+Historical study services remain disabled with PID0. No joint selection freeze
+or assessment yet. Continue the recorded recovery procedure independently for
+each stop; retain all failures and all seeds.
+At 06:12 CET, masked-pretrained seed42 B calibration is also complete (7/18
+rules), and its C adaptation is running in epoch1/10, batch200/1806, under the
+same PID3989461. Completed receipts and all 133 frozen source hashes pass.
+Snapshot: docs/research/tables/transfer-adaptation-2026-11-29/monitoring-20261130T051207Z.json.
+
 **30 November 2026, 03:09 CET — second adaptation complete; unchanged service resumed.**
 Short-no-roll seeds42/43 completed all10 epochs and both B/C calibrations:
 2/9 adaptations and4/18 calibration rules completed before this recovery.

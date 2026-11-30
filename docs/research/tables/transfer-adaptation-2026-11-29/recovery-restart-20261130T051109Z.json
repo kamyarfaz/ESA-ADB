@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-30T05:11:09.873434+00:00",
+  "previous": "MainPID=0\nResult=exit-code\nNRestarts=0\nExecMainStartTimestamp=Mon 2026-11-30 03:09:21 CET\nExecMainExitTimestamp=Mon 2026-11-30 03:30:10 CET\nActiveState=failed\nSubState=failed\n",
+  "current": "MainPID=3989461\nResult=success\nNRestarts=0\nExecMainStartTimestamp=Mon 2026-11-30 06:11:09 CET\nExecMainExitTimestamp=\nActiveState=active\nSubState=running\n",
+  "resources": {
+    "ram": "               total        used        free      shared  buff/cache   available\nMem:            31Gi       8.4Gi       4.0Gi       122Mi        19Gi        22Gi\nSwap:           15Gi        11Gi       4.4Gi\n",
+    "gpu": "name, memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%]\nNVIDIA GeForce RTX 2080 Ti, 11264 MiB, 408 MiB, 10415 MiB, 0 %\n",
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/nvme0n1    1.8T  1.1T  663G  63% /\n"
+  },
+  "resource_check_passed": true,
+  "no_runner_before_start": true,
+  "frozen_settings_changed": false,
+  "verification": "recovery-verification-20261130T051047Z.json"
+}
