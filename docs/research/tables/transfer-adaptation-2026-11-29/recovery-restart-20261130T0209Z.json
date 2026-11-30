@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-30T02:09:21.771534+00:00",
+  "previous": "MainPID=0\nResult=exit-code\nExecMainExitTimestamp=Mon 2026-11-30 00:28:46 CET\nActiveState=failed\n",
+  "current": "MainPID=3790004\nResult=success\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Mon 2026-11-30 03:09:21 CET\n",
+  "resource_check_passed": true,
+  "no_runner_before_start": true,
+  "frozen_settings_changed": false,
+  "verification": "recovery-verification-20261130T0208Z.json"
+}

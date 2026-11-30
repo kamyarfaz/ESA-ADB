@@ -1,0 +1,65 @@
+{
+  "at": "2026-11-30T02:08:46.195643+00:00",
+  "passed": true,
+  "full_raw_files": 183,
+  "source_files": 133,
+  "records": [
+    {
+      "source": "short_no_roll_s42_context",
+      "arm": "B",
+      "model_sha256": "1f9d4996437ac5db63cf58bdbe3847322925db83686c650c63e1759b098ece24",
+      "calibrated_sha256": "9a622e7b1515b7e6b63031f33eeeb4295f4a3326e9bd17d361ada51bfd0f538c",
+      "frozen_weights_exact": true,
+      "changed_tensors": [],
+      "calibration_rows_replayed": 99,
+      "predictions_exact": true
+    },
+    {
+      "source": "short_no_roll_s42_context",
+      "arm": "C",
+      "model_sha256": "f701a2ea507caa8f3ac78635c0b24f789648bf1d7052578955511d539b3afbb6",
+      "calibrated_sha256": "eb6601e15c96c64f32b0f1e7dfd62ccdb05ad76e6b279e8b8147bc1144f88bf0",
+      "frozen_weights_exact": true,
+      "changed_tensors": [
+        "channel_emb.weight",
+        "out_head.weight",
+        "out_head.bias"
+      ],
+      "calibration_rows_replayed": 99,
+      "predictions_exact": true
+    },
+    {
+      "source": "short_no_roll_s43_context",
+      "arm": "B",
+      "model_sha256": "6d77df22c992231f60476052ec67ef0d11a0ac4ff7fb11faf499a5de5c51e1ea",
+      "calibrated_sha256": "2ac339968903b06c5fb3d87108b90c767887bbc55b2f4ffd7d9101f1badab9fa",
+      "frozen_weights_exact": true,
+      "changed_tensors": [],
+      "calibration_rows_replayed": 99,
+      "predictions_exact": true
+    },
+    {
+      "source": "short_no_roll_s43_context",
+      "arm": "C",
+      "model_sha256": "3c252472fb4ccd7dc5283fb642b28054ca8119d4dedbf16fd5b211628ae41405",
+      "calibrated_sha256": "22fe53d04c6208cfd7a4876ab5c9e5ff95be9c8d6466c825ff2ad894eb304802",
+      "frozen_weights_exact": true,
+      "changed_tensors": [
+        "channel_emb.weight",
+        "out_head.weight",
+        "out_head.bias"
+      ],
+      "calibration_rows_replayed": 99,
+      "predictions_exact": true
+    }
+  ],
+  "assessment_opened": false,
+  "failure_file": "20261129T232845947584Z.json",
+  "failure_sha256": "a5e708ed149ee256efc82c8bba38310c3590918460e10efe3a1cc4e9af186c11",
+  "same_failure_traceback": true,
+  "package_inventory_issue_reproduced": true,
+  "package_counts": [
+    65,
+    81
+  ]
+}

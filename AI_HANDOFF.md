@@ -1,5 +1,29 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**30 November 2026, 03:09 CET — second adaptation complete; unchanged service resumed.**
+Short-no-roll seeds42/43 completed all10 epochs and both B/C calibrations:
+2/9 adaptations and4/18 calibration rules completed before this recovery.
+The prior worker stopped at00:28:46 CET at the same post-AdamW package inventory
+guard. Its new failure traceback exactly matches the diagnosed previous exit.
+Fresh-process source/runtime/service/input verification passed, including183 raw
+fingerprints and133 frozen source files. All four completed checkpoints/receipts,
+source-vs-frozen tensors, scalers,396 calibration candidates, selected rules and
+prediction arrays replayed successfully; both C histories contain10×57,768 samples.
+The metadata-only65→81 distribution inventory change was reproduced again without
+fitting, with no other runtime difference. Recovery evidence:
+docs/research/tables/transfer-adaptation-2026-11-29/recovery-verification-20261130T0208Z.json.
+After checking23GiB host RAM,10,574MiB free GPU memory,663GiB disk and no runner,
+the SAME unchanged esa-transfer-adaptation.service resumed at03:09:21 CET,
+PID3790004, skipping completed work and proceeding to seed44. See
+recovery-restart-20261130T0209Z.json in the same evidence directory. The stopped
+interval00:28:46–03:09:21 was not training time. No source/settings/service changes,
+new experiments, joint selection freeze or assessment. Continue under the recorded
+recovery procedure; preserve all failures and verify each later stop independently.
+At03:10 CET, seed44 B calibration is also complete (5/18 rules), and seed44 C
+is actively adapting in epoch1/10. The same PID3790004 is healthy. All completed
+receipts and133 source hashes still pass. Monitoring snapshot:
+docs/research/tables/transfer-adaptation-2026-11-29/monitoring-20261130T0210Z.json.
+
 **30 November 2026, 00:10 CET — transfer adaptation resumed unchanged;1/9 fits,3/18 rules.**
 The approved implementation is complete and frozen. All211 tests passed;
 183 required raw fingerprints and historical source/prepared artifacts match.
