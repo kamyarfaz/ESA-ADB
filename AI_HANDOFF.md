@@ -1,5 +1,31 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**30 November 2026, 12:10 CET — second masked-source adaptation complete; service resumed.**
+All three short-no-roll sources and masked-pretrained seeds42/43 have completed
+ten-epoch adaptations: 5/9 fits and 10/18 B/C calibration rules before recovery.
+The worker stopped at 09:34:57 CET after saving masked seed43 C calibration.
+Its failure traceback exactly matches the known post-AdamW package inventory
+guard exit. Fresh-process verification passed for all 183 raw files, prepared
+inputs and source checkpoints, 133 frozen source files, source archive, settings,
+runtime and installed service. All ten completed model/calibration receipts,
+frozen tensors, scalers, 990 calibration candidates, selected rules and prediction
+arrays passed replay. Each C history has ten epochs of 57,768 samples; all five
+terminal resume checkpoints match their deployment models, histories and frozen
+provenance exactly. The metadata-only 65-to-81 inventory change was reproduced
+without fitting, with every other runtime field unchanged. Evidence:
+docs/research/tables/transfer-adaptation-2026-11-29/recovery-verification-20261130T110959Z.json.
+After confirming no worker, 22 GiB available RAM, 10,413 MiB free GPU memory and
+663 GiB disk, the same unchanged service resumed at 12:10:26 CET, PID193435.
+See recovery-restart-20261130T111026Z.json in the same directory. The stopped
+interval 09:34:57–12:10:26 was not training time. Next is masked-pretrained seed44.
+No frozen source, settings, packages, manifests or service changed. Historical
+services remain disabled with PID0. No joint freeze or assessment yet. Retain
+every failure and independently apply the documented checks before each recovery.
+At 12:11 CET, masked-pretrained seed44 B calibration is complete (11/18 rules),
+and its C adaptation is running in epoch1/10, batch100/1806, under PID193435.
+All completed receipts and 133 frozen source hashes pass. Snapshot:
+docs/research/tables/transfer-adaptation-2026-11-29/monitoring-20261130T111122Z.json.
+
 **30 November 2026, 09:13 CET — first masked-source adaptation complete; service resumed.**
 The three short-no-roll sources and masked-pretrained seed42 have completed
 their ten-epoch adaptations: 4/9 fits and 8/18 B/C calibration rules before this
