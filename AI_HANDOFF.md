@@ -1,5 +1,31 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**30 November 2026, 09:13 CET — first masked-source adaptation complete; service resumed.**
+The three short-no-roll sources and masked-pretrained seed42 have completed
+their ten-epoch adaptations: 4/9 fits and 8/18 B/C calibration rules before this
+recovery. The worker stopped at 06:32:03 CET after saving masked seed42 C
+calibration. Its failure traceback exactly matches the known post-AdamW package
+inventory guard exit. Fresh-process verification passed for all 183 raw files,
+prepared/source inputs, 133 frozen source files, settings, runtime and service.
+All eight completed model/calibration receipts, source-frozen tensors and target
+scalers passed. All 792 calibration candidates, selected rules and prediction
+arrays replayed; each C history contains ten epochs of 57,768 samples. The
+65-to-81 metadata inventory change was reproduced without fitting and with no
+other runtime differences. Evidence:
+docs/research/tables/transfer-adaptation-2026-11-29/recovery-verification-20261130T081321Z.json.
+After confirming no worker, 22 GiB available RAM, 10,413 MiB free GPU memory and
+663 GiB disk, the SAME unchanged service resumed at 09:13:48 CET, PID4191903.
+See recovery-restart-20261130T081348Z.json in the same evidence directory.
+The stopped interval 06:32:03–09:13:48 was not training time. The next source is
+masked-pretrained seed43. No frozen source, settings, packages, manifests or
+service changed. Historical services remain disabled with PID0. No joint freeze
+or assessment yet; retain every failure and continue the documented checks on
+each interruption before resuming this service.
+At 09:14 CET, masked-pretrained seed43 B calibration is complete (9/18 rules),
+and its C adaptation has started epoch1/10 under the same PID4191903. All
+completed receipts and 133 frozen source hashes pass. Snapshot:
+docs/research/tables/transfer-adaptation-2026-11-29/monitoring-20261130T081433Z.json.
+
 **30 November 2026, 06:11 CET — all three short-no-roll adaptations complete; service resumed.**
 Short-no-roll seeds 42/43/44 completed all ten epochs and both B/C calibrations:
 3/9 adaptations and 6/18 calibration rules before this recovery. The prior worker

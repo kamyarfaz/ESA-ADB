@@ -1,0 +1,178 @@
+{
+  "at": "2026-11-30T08:14:33.378891+00:00",
+  "service": "MainPID=4191903\nResult=success\nNRestarts=0\nExecMainStartTimestamp=Mon 2026-11-30 09:13:48 CET\nActiveState=active\nSubState=running\n",
+  "adaptations_complete": 4,
+  "calibrations_complete": 9,
+  "joint_freeze": false,
+  "assessment_complete": false,
+  "records": [
+    {
+      "source": "short_no_roll_s42_context",
+      "arm": "B",
+      "model_complete": true,
+      "calibrated": true,
+      "assessed": false
+    },
+    {
+      "source": "short_no_roll_s42_context",
+      "arm": "C",
+      "model_complete": true,
+      "calibrated": true,
+      "assessed": false,
+      "progress": {
+        "stage": "adaptation",
+        "epoch": 10,
+        "batch": 0,
+        "batches": 1806,
+        "total_epochs": 10,
+        "at": "2026-11-29T17:52:05.256398+00:00"
+      }
+    },
+    {
+      "source": "short_no_roll_s43_context",
+      "arm": "B",
+      "model_complete": true,
+      "calibrated": true,
+      "assessed": false
+    },
+    {
+      "source": "short_no_roll_s43_context",
+      "arm": "C",
+      "model_complete": true,
+      "calibrated": true,
+      "assessed": false,
+      "progress": {
+        "stage": "adaptation",
+        "epoch": 10,
+        "batch": 0,
+        "batches": 1806,
+        "total_epochs": 10,
+        "at": "2026-11-29T23:28:37.023307+00:00"
+      }
+    },
+    {
+      "source": "short_no_roll_s44_context",
+      "arm": "B",
+      "model_complete": true,
+      "calibrated": true,
+      "assessed": false
+    },
+    {
+      "source": "short_no_roll_s44_context",
+      "arm": "C",
+      "model_complete": true,
+      "calibrated": true,
+      "assessed": false,
+      "progress": {
+        "stage": "adaptation",
+        "epoch": 10,
+        "batch": 0,
+        "batches": 1806,
+        "total_epochs": 10,
+        "at": "2026-11-30T02:30:01.462104+00:00"
+      }
+    },
+    {
+      "source": "pretrain_finetune_s42_context",
+      "arm": "B",
+      "model_complete": true,
+      "calibrated": true,
+      "assessed": false
+    },
+    {
+      "source": "pretrain_finetune_s42_context",
+      "arm": "C",
+      "model_complete": true,
+      "calibrated": true,
+      "assessed": false,
+      "progress": {
+        "stage": "adaptation",
+        "epoch": 10,
+        "batch": 0,
+        "batches": 1806,
+        "total_epochs": 10,
+        "at": "2026-11-30T05:31:54.138518+00:00"
+      }
+    },
+    {
+      "source": "pretrain_finetune_s43_context",
+      "arm": "B",
+      "model_complete": true,
+      "calibrated": true,
+      "assessed": false
+    },
+    {
+      "source": "pretrain_finetune_s43_context",
+      "arm": "C",
+      "model_complete": false,
+      "calibrated": false,
+      "assessed": false,
+      "progress": {
+        "stage": "adaptation",
+        "epoch": 0,
+        "batch": 0,
+        "batches": 1806,
+        "total_epochs": 10,
+        "at": "2026-11-30T08:14:31.005042+00:00"
+      }
+    },
+    {
+      "source": "pretrain_finetune_s44_context",
+      "arm": "B",
+      "model_complete": false,
+      "calibrated": false,
+      "assessed": false
+    },
+    {
+      "source": "pretrain_finetune_s44_context",
+      "arm": "C",
+      "model_complete": false,
+      "calibrated": false,
+      "assessed": false
+    },
+    {
+      "source": "expanded_short_no_roll_s42_context",
+      "arm": "B",
+      "model_complete": false,
+      "calibrated": false,
+      "assessed": false
+    },
+    {
+      "source": "expanded_short_no_roll_s42_context",
+      "arm": "C",
+      "model_complete": false,
+      "calibrated": false,
+      "assessed": false
+    },
+    {
+      "source": "expanded_short_no_roll_s43_context",
+      "arm": "B",
+      "model_complete": false,
+      "calibrated": false,
+      "assessed": false
+    },
+    {
+      "source": "expanded_short_no_roll_s43_context",
+      "arm": "C",
+      "model_complete": false,
+      "calibrated": false,
+      "assessed": false
+    },
+    {
+      "source": "expanded_short_no_roll_s44_context",
+      "arm": "B",
+      "model_complete": false,
+      "calibrated": false,
+      "assessed": false
+    },
+    {
+      "source": "expanded_short_no_roll_s44_context",
+      "arm": "C",
+      "model_complete": false,
+      "calibrated": false,
+      "assessed": false
+    }
+  ],
+  "frozen_source_files_verified": 133,
+  "completed_receipts_verified": true
+}
