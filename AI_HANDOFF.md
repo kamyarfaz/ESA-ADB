@@ -1,5 +1,12 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**1 December 2026, 03:40 CET — Mission 1 to Mission 2 calibration-control/adaptation study verified and published.**
+All nine existing Mission 1 context-arm sources completed the frozen-weight recalibration (B) and limited adaptation (C) comparison. The 18 B/C selections were jointly frozen before assessment. An independent replay confirmed all 18 prediction arrays, all 288 corrected metric rows, and detected/missed event-ID sets for both scopes, both event definitions and annual/pooled periods. The 18 W&B runs are finished and their 288 × 13 numeric metrics match the independent table. Results: `docs/research/transfer-adaptation-results-2026-11-29.md`; compact tables and receipts: `docs/research/tables/transfer-adaptation-2026-11-29/`. Additive workbook copy (historical sheets verified unchanged): `outputs/transfer-adaptation-20261201/ESA_thesis_results_full_and_historical_20261201.xlsx`. W&B group: https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/groups/mission1-mission2-limited-adaptation-20261129-v1.
+
+Key conclusion: limited target adaptation was mixed across source technique and seed; the masked-pretrained family did not improve on this small, reused benchmark. The result is exploratory, uses target labels and only three seeds/six assessment anomalies; it does not establish robust domain generalization. Ten recorded execution stops (one prelaunch loader failure corrected before freeze and nine post-AdamW package-inventory guard exits) and all same-service recoveries are preserved in run logs/results.
+
+Migration remains unresolved: the old destination verification failed, no destination disk is currently mounted, and no new transfer verification has been performed. Do not claim destination-copy verification. The results/report/workbook changed after the old transfer manifest; regenerate it immediately before any migration copy. Preserve the external-drive full copy. The study service has completed; keep historical services unchanged.
+
 **30 November 2026, 21:10 CET — second expanded-input adaptation complete; final run underway.**
 Eight of nine adaptations and 17/18 B/C calibration rules are complete: all
 short-no-roll and masked-pretrained models, plus expanded-input seeds42/43. The

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "verified_at": "2026-12-01T02:41:13Z",
+  "file": "outputs/transfer-adaptation-20261201/ESA_thesis_results_full_and_historical_20261201.xlsx",
+  "sha256": "3f89917c70fd4d3e953d315e0ee630d8000139085ea1c387e9d3ac79600e047b",
+  "size_bytes": 110018,
+  "original_sheets_preserved": 5,
+  "original_values_and_formulas_match": true,
+  "added_sheets": {
+    "M2 Adapt Summary": {
+      "rows": 18,
+      "columns": 14
+    },
+    "M2 Adapt Detail": {
+      "rows": 288,
+      "columns": 23
+    }
+  },
+  "visual_previews_inspected": true
+}

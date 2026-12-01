@@ -1,0 +1,118 @@
+{
+  "group": "mission1-mission2-limited-adaptation-20261129-v1",
+  "entity": "kamyarfaz-politecnico-di-torino",
+  "project": "esa-thesis-finetuning",
+  "runs": [
+    {
+      "name": "short_no_roll-seed42-B",
+      "id": "ta29-snr-s42-b",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-snr-s42-b",
+      "metric_rows": 16
+    },
+    {
+      "name": "short_no_roll-seed42-C",
+      "id": "ta29-snr-s42-c",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-snr-s42-c",
+      "metric_rows": 16
+    },
+    {
+      "name": "short_no_roll-seed43-B",
+      "id": "ta29-snr-s43-b",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-snr-s43-b",
+      "metric_rows": 16
+    },
+    {
+      "name": "short_no_roll-seed43-C",
+      "id": "ta29-snr-s43-c",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-snr-s43-c",
+      "metric_rows": 16
+    },
+    {
+      "name": "short_no_roll-seed44-B",
+      "id": "ta29-snr-s44-b",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-snr-s44-b",
+      "metric_rows": 16
+    },
+    {
+      "name": "short_no_roll-seed44-C",
+      "id": "ta29-snr-s44-c",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-snr-s44-c",
+      "metric_rows": 16
+    },
+    {
+      "name": "pretrain_finetune-seed42-B",
+      "id": "ta29-pretrain-s42-b",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-pretrain-s42-b",
+      "metric_rows": 16
+    },
+    {
+      "name": "pretrain_finetune-seed42-C",
+      "id": "ta29-pretrain-s42-c",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-pretrain-s42-c",
+      "metric_rows": 16
+    },
+    {
+      "name": "pretrain_finetune-seed43-B",
+      "id": "ta29-pretrain-s43-b",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-pretrain-s43-b",
+      "metric_rows": 16
+    },
+    {
+      "name": "pretrain_finetune-seed43-C",
+      "id": "ta29-pretrain-s43-c",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-pretrain-s43-c",
+      "metric_rows": 16
+    },
+    {
+      "name": "pretrain_finetune-seed44-B",
+      "id": "ta29-pretrain-s44-b",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-pretrain-s44-b",
+      "metric_rows": 16
+    },
+    {
+      "name": "pretrain_finetune-seed44-C",
+      "id": "ta29-pretrain-s44-c",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-pretrain-s44-c",
+      "metric_rows": 16
+    },
+    {
+      "name": "expanded_short_no_roll-seed42-B",
+      "id": "ta29-expanded-s42-b",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-expanded-s42-b",
+      "metric_rows": 16
+    },
+    {
+      "name": "expanded_short_no_roll-seed42-C",
+      "id": "ta29-expanded-s42-c",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-expanded-s42-c",
+      "metric_rows": 16
+    },
+    {
+      "name": "expanded_short_no_roll-seed43-B",
+      "id": "ta29-expanded-s43-b",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-expanded-s43-b",
+      "metric_rows": 16
+    },
+    {
+      "name": "expanded_short_no_roll-seed43-C",
+      "id": "ta29-expanded-s43-c",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-expanded-s43-c",
+      "metric_rows": 16
+    },
+    {
+      "name": "expanded_short_no_roll-seed44-B",
+      "id": "ta29-expanded-s44-b",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-expanded-s44-b",
+      "metric_rows": 16
+    },
+    {
+      "name": "expanded_short_no_roll-seed44-C",
+      "id": "ta29-expanded-s44-c",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/ta29-expanded-s44-c",
+      "metric_rows": 16
+    }
+  ],
+  "count": 18,
+  "verified": true,
+  "verification_sha256": "9a4b5c893466b1ce03966c0df2562081decc648b94259b25949b7aa7154981a9"
+}

@@ -1,0 +1,21 @@
+{
+  "observed_at": "2026-12-01T00:16:29+01:00",
+  "study": "transfer_adaptation_20261129_v1",
+  "worker_state": "MainPID=1021582\nNRestarts=0\nActiveState=active\nSubState=running",
+  "fits_complete": 9,
+  "calibration_selections_frozen": 18,
+  "joint_freeze_verified": true,
+  "assessment_outputs_with_metrics": 10,
+  "assessment_score_arrays": 10,
+  "assessment_complete": false,
+  "assessment_started_after_joint_freeze": true,
+  "latest_log_lines": [
+    "Scoring 38400 / 57413",
+    "Scoring 44800 / 57413",
+    "Scoring 51200 / 57413",
+    "Scoring 32 / 57413",
+    "Scoring 6400 / 57413",
+    "Scoring 12800 / 57413"
+  ],
+  "next": "Continue the same sequential assessment; independently verify prediction replay and all 288 metric rows after completion."
+}

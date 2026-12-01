@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-30T23:13:50.315438+00:00",
+  "passed": true,
+  "independent_recovery_verification": true,
+  "calibration_selections": 18,
+  "matched_model_and_calibration_hashes": 18,
+  "matched_frozen_rules": 18,
+  "input_manifest_sha256": "2caaf271ac894f8b221b05f5c91fd5918fd99e18fde9e335d9095bd329a23c45",
+  "assessment_started_after_joint_freeze": true,
+  "assessment_receipts_at_check": 1
+}

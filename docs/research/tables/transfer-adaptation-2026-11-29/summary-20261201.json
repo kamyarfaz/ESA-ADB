@@ -1,0 +1,355 @@
+{
+  "adaptations": 9,
+  "artifacts": {
+    "event_ids_json": "013d1b6a35735a4533403799bf7fa3aba517cbb64ca7237f76354aa009d183ce",
+    "metrics_csv": "4fa5665b73c825549a7284a569f50b74d9f956d68ecb934f6794b3c729af7233",
+    "report": "b3c43957fcbc18944249e20ce6edcd135430475ec5e6519c2d8d656fb2d0e09a",
+    "wandb_evaluations_sha256": "87598bd7f92510228bc34901186b24ee9aa7ebdaf1464f0c3867d5d0e1c4636e",
+    "wandb_verification_sha256": "48da20e0065b4105d81a3d8825ad110683b8ec1582f6d5eeead778aac8b1432f"
+  },
+  "assessment_cases": 18,
+  "event_definitions": [
+    "anomaly_and_rare",
+    "anomaly_only"
+  ],
+  "experiment": "transfer_adaptation_20261129_v1",
+  "metric_rows": 288,
+  "periods": [
+    "2001",
+    "2002",
+    "2003",
+    "pooled"
+  ],
+  "primary_pooled_anomaly_only": {
+    "fixed_base_channels": {
+      "expanded_short_no_roll": {
+        "arms": {
+          "B": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 0,
+                "total": 2
+              },
+              "43": {
+                "detected": 0,
+                "total": 2
+              },
+              "44": {
+                "detected": 0,
+                "total": 2
+              }
+            },
+            "f05_mean": 0.0,
+            "f05_sample_sd": 0.0,
+            "time_fpr_mean": 0.009234411463767899,
+            "tpr_mean": 0.0
+          },
+          "C": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 1,
+                "total": 2
+              },
+              "43": {
+                "detected": 0,
+                "total": 2
+              },
+              "44": {
+                "detected": 1,
+                "total": 2
+              }
+            },
+            "f05_mean": 0.2856827749331943,
+            "f05_sample_sd": 0.2575155602418581,
+            "time_fpr_mean": 0.0028485339649751552,
+            "tpr_mean": 0.3333333333333333
+          }
+        },
+        "declined": 0,
+        "improved": 2,
+        "paired_delta_by_seed": {
+          "42": 0.3570869322846025,
+          "43": 0.0,
+          "44": 0.4999613925149804
+        },
+        "paired_delta_mean": 0.2856827749331943,
+        "tied": 1
+      },
+      "pretrain_finetune": {
+        "arms": {
+          "B": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 0,
+                "total": 2
+              },
+              "43": {
+                "detected": 0,
+                "total": 2
+              },
+              "44": {
+                "detected": 0,
+                "total": 2
+              }
+            },
+            "f05_mean": 0.0,
+            "f05_sample_sd": 0.0,
+            "time_fpr_mean": 0.010913123886379,
+            "tpr_mean": 0.0
+          },
+          "C": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 0,
+                "total": 2
+              },
+              "43": {
+                "detected": 0,
+                "total": 2
+              },
+              "44": {
+                "detected": 0,
+                "total": 2
+              }
+            },
+            "f05_mean": 0.0,
+            "f05_sample_sd": 0.0,
+            "time_fpr_mean": 0.00022140577380912923,
+            "tpr_mean": 0.0
+          }
+        },
+        "declined": 0,
+        "improved": 0,
+        "paired_delta_by_seed": {
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0
+        },
+        "paired_delta_mean": 0.0,
+        "tied": 3
+      },
+      "short_no_roll": {
+        "arms": {
+          "B": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 0,
+                "total": 2
+              },
+              "43": {
+                "detected": 0,
+                "total": 2
+              },
+              "44": {
+                "detected": 0,
+                "total": 2
+              }
+            },
+            "f05_mean": 0.0,
+            "f05_sample_sd": 0.0,
+            "time_fpr_mean": 0.007968883537964266,
+            "tpr_mean": 0.0
+          },
+          "C": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 1,
+                "total": 2
+              },
+              "43": {
+                "detected": 1,
+                "total": 2
+              },
+              "44": {
+                "detected": 0,
+                "total": 2
+              }
+            },
+            "f05_mean": 0.023043854250800966,
+            "f05_sample_sd": 0.020315028614107073,
+            "time_fpr_mean": 0.0020322094401953998,
+            "tpr_mean": 0.3333333333333333
+          }
+        },
+        "declined": 0,
+        "improved": 2,
+        "paired_delta_by_seed": {
+          "42": 0.0307663112101295,
+          "43": 0.0383652515422734,
+          "44": 0.0
+        },
+        "paired_delta_mean": 0.023043854250800966,
+        "tied": 1
+      }
+    },
+    "system_all_channels": {
+      "expanded_short_no_roll": {
+        "arms": {
+          "B": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 0,
+                "total": 6
+              },
+              "43": {
+                "detected": 0,
+                "total": 6
+              },
+              "44": {
+                "detected": 1,
+                "total": 6
+              }
+            },
+            "f05_mean": 0.0020427275081996003,
+            "f05_sample_sd": 0.0035381078302202775,
+            "time_fpr_mean": 0.009234411463767899,
+            "tpr_mean": 0.05555555555555553
+          },
+          "C": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 1,
+                "total": 6
+              },
+              "43": {
+                "detected": 0,
+                "total": 6
+              },
+              "44": {
+                "detected": 1,
+                "total": 6
+              }
+            },
+            "f05_mean": 0.21162236817508354,
+            "f05_sample_sd": 0.18751875884276498,
+            "time_fpr_mean": 0.0028485339649751552,
+            "tpr_mean": 0.11111111111111106
+          }
+        },
+        "declined": 0,
+        "improved": 2,
+        "paired_delta_by_seed": {
+          "42": 0.2777439455134008,
+          "43": 0.0,
+          "44": 0.35099497648725103
+        },
+        "paired_delta_mean": 0.20957964066688395,
+        "tied": 1
+      },
+      "pretrain_finetune": {
+        "arms": {
+          "B": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 1,
+                "total": 6
+              },
+              "43": {
+                "detected": 1,
+                "total": 6
+              },
+              "44": {
+                "detected": 1,
+                "total": 6
+              }
+            },
+            "f05_mean": 0.0365438666498566,
+            "f05_sample_sd": 0.023693462251043882,
+            "time_fpr_mean": 0.010913123886379,
+            "tpr_mean": 0.1666666666666666
+          },
+          "C": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 0,
+                "total": 6
+              },
+              "43": {
+                "detected": 0,
+                "total": 6
+              },
+              "44": {
+                "detected": 0,
+                "total": 6
+              }
+            },
+            "f05_mean": 0.0,
+            "f05_sample_sd": 0.0,
+            "time_fpr_mean": 0.00022140577380912923,
+            "tpr_mean": 0.0
+          }
+        },
+        "declined": 3,
+        "improved": 0,
+        "paired_delta_by_seed": {
+          "42": -0.024175802060091,
+          "43": -0.0215937231347112,
+          "44": -0.0638620747547676
+        },
+        "paired_delta_mean": -0.0365438666498566,
+        "tied": 0
+      },
+      "short_no_roll": {
+        "arms": {
+          "B": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 1,
+                "total": 6
+              },
+              "43": {
+                "detected": 0,
+                "total": 6
+              },
+              "44": {
+                "detected": 1,
+                "total": 6
+              }
+            },
+            "f05_mean": 0.011302371879253198,
+            "f05_sample_sd": 0.009806814995685465,
+            "time_fpr_mean": 0.007968883537964266,
+            "tpr_mean": 0.11111111111111106
+          },
+          "C": {
+            "detected_ids_by_seed": {
+              "42": {
+                "detected": 1,
+                "total": 6
+              },
+              "43": {
+                "detected": 1,
+                "total": 6
+              },
+              "44": {
+                "detected": 0,
+                "total": 6
+              }
+            },
+            "f05_mean": 0.022416683625682735,
+            "f05_sample_sd": 0.01974398068931119,
+            "time_fpr_mean": 0.0020322094401953998,
+            "tpr_mean": 0.11111111111111106
+          }
+        },
+        "declined": 1,
+        "improved": 2,
+        "paired_delta_by_seed": {
+          "42": 0.012468783984998202,
+          "43": 0.0372228018183772,
+          "44": -0.0163486505640868
+        },
+        "paired_delta_mean": 0.011114311746429536,
+        "tied": 0
+      }
+    }
+  },
+  "scopes": [
+    "system_all_channels",
+    "fixed_base_channels"
+  ],
+  "selections": 18,
+  "verification_sha256": "9a4b5c893466b1ce03966c0df2562081decc648b94259b25949b7aa7154981a9",
+  "verified": true,
+  "wandb_group_url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/groups/mission1-mission2-limited-adaptation-20261129-v1"
+}
