@@ -83,3 +83,7 @@ The 288-row file contains all annual 2001, 2002, and 2003 plus continuously pool
 ## Workbook
 
 An additive copy of the approved historical workbook contains a paired 18-row summary and all 288 verified metric rows on new sheets; its original five sheets were checked for identical values and formulas. [Download the updated workbook](../../outputs/transfer-adaptation-20261201/ESA_thesis_results_full_and_historical_20261201.xlsx). Verification and SHA-256 are in `docs/research/tables/transfer-adaptation-2026-11-29/workbook-verification-20261201.json`.
+
+## Release backup
+
+[GitHub Release: verified study backup](https://github.com/kamyarfaz/ESA-ADB/releases/tag/transfer-adaptation-20261129-v1). The 134 MiB archive contains model/checkpoint outputs, calibration and assessment evidence, all failure/recovery records, report and tables; prepared raw arrays are excluded. It was freshly downloaded and its outer SHA-256 and 341 internal file checksums passed. Archive SHA-256: `ff58de32f49b7893794683df7ed9f994f5a40b820d3fc815e21bb98ecee905de`.
