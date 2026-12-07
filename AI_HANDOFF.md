@@ -1,5 +1,30 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**7 December 2026, 17:11 CET — five fits complete; sixth in final epoch.**
+
+The original sole service remains active, PID857597, with no recorded training
+failure/restart. Completed fits5/18 and final source selections5/18. The sixth
+run, short-no-roll seed44 PCA, is training epoch40/40; its final calibration
+and completion receipt are still pending. Masked pretraining/fine-tuning then
+expanded-input runs follow in the unchanged sequence. No joint selection
+freeze or assessment preparation/inference has occurred.
+
+Read-only calibration verification passed all40 grids (3,960 candidate rows)
+for the five completed fits, including both selection levels, checkpoint/history
+and selected-artifact checks, source/service/archive hashes and all raw/prepared
+fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261207T1610Z.json`.
+Checkpoint inference spots and assessment verification remain outstanding.
+Resources checked:22 GiB available RAM,617 GiB free disk; no duplicate worker.
+Twelve-hour follow-up confirmed ACTIVE. The existing worker was left running;
+no frozen source/settings files were changed. Frozen implementation and earlier
+audit evidence are preserved in local Git commit `ae5dde1`.
+
+Continue the same sequence and jointly freeze all18 selections before either
+assessment. Final independent preparation/inference/prediction/864-metric/ID
+verification, W&B/report/workbook publication and fresh-download-verified
+Release backup remain required. Do not claim completion or remove the follow-up.
+
 **7 December 2026, 05:10 CET — four PCA-study fits complete; fifth training.**
 
 The original sole service remains active, PID857597, without a recorded training
