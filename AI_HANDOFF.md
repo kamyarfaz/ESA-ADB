@@ -1,5 +1,29 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**8 December 2026, 05:10 CET — eight fits complete; masked family progressing.**
+
+All six short-no-roll control/PCA fits (seeds42/43/44) and both masked-pretraining
+seed42 fits completed40epochs. Completed fits8/18 and source selections8/18.
+The ninth run, `pretrain_finetune_s43_control`, is in masked pretraining at
+epoch3/40, batch6600/10921. Original sole service PID857597 remains active without
+a recorded training failure/restart; no duplicate worker. Resources checked:
+22 GiB available RAM and615 GiB free disk. No frozen settings/source changed.
+
+Read-only verification passed all56 completed calibration grids (5,544 candidate
+rows), both selection levels, candidate/terminal checkpoint and history checks,
+selected artifact copies, source/service/archive hashes and all raw/prepared
+fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261208T0408Z.json`.
+This covers calibration; checkpoint inference spots and assessment verification
+remain outstanding. Neither assessment split has been prepared/scored, and the
+joint18-selection freeze is pending. No assessment detection results yet.
+
+The12-hour status follow-up remains ACTIVE. Continue the same worker through
+remaining masked and expanded-input runs, then joint freeze and assessment.
+Complete independent preparation/inference/prediction/864-metric/ID checks,
+W&B/report/additive workbook publication and fresh-download-verified Release
+backup before delivery, service disable or removal of the follow-up.
+
 **7 December 2026, 17:11 CET — five fits complete; sixth in final epoch.**
 
 The original sole service remains active, PID857597, with no recorded training
