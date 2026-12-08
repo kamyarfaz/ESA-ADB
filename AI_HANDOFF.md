@@ -1,5 +1,45 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**8 December 2026, 17:09 CET — ten fits complete; calibration audit passed.**
+
+Completed fits 10/18 and source selections 10/18: all six short-no-roll fits,
+plus control/PCA masked-pretraining fits for seeds 42 and 43. The eleventh run,
+`pretrain_finetune_s44_control`, is in masked pretraining at epoch
+5/40, batch 8600/10921. Original sole worker PID 857597 remains
+active with no recorded training failure/restart; no duplicate worker. Resources:
+20.0 GiB available RAM and 614.7 GiB disk free. No frozen files or
+settings changed; no restart was needed.
+
+Read-only calibration verification passed all 64 completed grids (6,336 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261208T1605Z.json`.
+Checkpoint inference spots and assessment verification remain outstanding.
+All 18 selections must be jointly frozen before either assessment is prepared or
+scored; no assessment results are available yet.
+
+Continue seed 44 masked control/PCA, then six expanded-input fits in the same
+worker. The twelve-hour follow-up remains ACTIVE. Compact evidence and the user's
+GitHub publishing preference are being recorded on `codex/pca-transfer-study`
+for an eventual substantive pull request; no GitHub publication occurred here.
+Full independent assessment preparation/inference/prediction/864-metric/ID checks,
+W&B/report/additive workbook publication and fresh-download-verified Release
+backup remain required before delivery, service disable or follow-up removal.
+Migration artifacts remain preserved; destination verification is still unresolved.
+
+**8 December 2026 — user preference for future GitHub publishing.**
+
+The user asks that future GitHub updates use workflows that can earn GitHub
+Achievements. For authorized publication, prefer substantive feature branches
+and pull requests, with accurate attribution and genuine collaboration when
+applicable. Preserve research quality, frozen artifacts and history; do not
+manufacture activity or co-authorship for badges. Check the current achievement
+guidance when publishing. GitHub awards achievements automatically and does not
+publish exact eligibility criteria, so never promise a particular badge.
+Reference: https://docs.github.com/en/account-and-profile/reference/profile-reference#earning-achievements
+This is a future publishing preference; the ongoing PCA study and its twelve-hour
+status schedule continue unchanged.
+
 **8 December 2026, 05:10 CET — eight fits complete; masked family progressing.**
 
 All six short-no-roll control/PCA fits (seeds42/43/44) and both masked-pretraining
