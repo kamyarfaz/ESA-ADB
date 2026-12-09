@@ -1,5 +1,47 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**9 December 2026, 17:39 CET — thirteen fits complete; reboot recovery verified.**
+
+Completed fits 13/18 and source selections 13/18: all six short-no-roll fits,
+all six masked-pretraining fits and expanded-input seed42 control. The fourteenth
+run, `expanded_short_no_roll_s42_pca`, is training epoch 7/40,
+batch 1/10921. Expanded-input seeds43/44 control/PCA follow.
+Neither assessment split is prepared or scored; the joint18-selection freeze
+is still pending. No assessment detection results are available.
+
+One host reboot interrupted training. The user journal shows the original
+service stopping at15:27:14 CET, a new boot, and the same enabled service starting
+at15:28:05. Its log records checkpoint resume at15:29:00 for expanded-input seed42
+control, epoch37 batch9500 (last saved progress15:27:06). That fit subsequently
+completed. Current sole worker is PID3607, replacing original PID857597. No
+assistant restart or settings change was made; no training exception was found.
+The reboot initiator/cause is not established by the available user journal.
+Stopped time must not be reported as training time.
+
+Fresh-process frozen source/runtime/service/input checks and all138 archived
+source hashes passed after the reboot. GPU monitoring now responds and reports
+RTX2080Ti, driver595.112.07, 9,908 MiB free at inspection. The earlier kernel was
+595.99.02 with a driver/library mismatch; driver version is not a field in the
+frozen runtime inventory. Thus captured runtime fields match, but do not claim
+an identical underlying driver across the reboot. No driver/package changes
+were performed by this assistant. Preserve this disclosure in final reporting.
+Recovery evidence: `docs/research/tables/pca-transfer-2026-12-05/recovery-20261209T1636Z.json`.
+Resources checked: 18.7 GiB available RAM and 613.5 GiB disk free;
+no duplicate worker or other running ESA service.
+
+Read-only calibration verification passed all80 completed grids (7,920 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261209T1636Z.json`.
+Checkpoint inference spots and assessment verification remain outstanding.
+
+Twelve-hour follow-up remains ACTIVE. Continue the same worker and freeze all18
+selections before assessment. Complete independent preparation/inference/prediction
+and864-metric/ID checks, W&B/report/additive workbook publication and verified
+Release backup before delivery, service disable or follow-up removal. Compact
+evidence is preserved on `codex/pca-transfer-study`; no GitHub publication here.
+Migration artifacts remain preserved; destination verification is unresolved.
+
 **9 December 2026, 05:11 CET — eleven fits complete; twelfth in fine-tuning.**
 
 Completed fits 11/18 and source selections 11/18. Since the previous update,

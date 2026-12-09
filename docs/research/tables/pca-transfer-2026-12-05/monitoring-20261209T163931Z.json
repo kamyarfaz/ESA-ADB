@@ -1,0 +1,53 @@
+{
+  "checked_at_utc": "2026-12-09T16:39:31.952784+00:00",
+  "checked_at_local": "2026-12-09T17:39:31.952784+01:00",
+  "timezone": "Europe/Rome",
+  "service": "MainPID=3607\nNRestarts=0\nExecMainStartTimestamp=Wed 2026-12-09 15:28:05 CET\nExecMainStatus=0\nMemoryCurrent=3910635520\nActiveState=active\nSubState=running\n",
+  "current": {
+    "job": "expanded_short_no_roll_s42_pca",
+    "epoch": 7,
+    "batch": 1,
+    "batches_per_epoch": 10921,
+    "log_timestamp": "2026-12-09 17:39:28"
+  },
+  "log_tail": [
+    "[2026-12-09 17:39:20] expanded_short_no_roll_s42_pca epoch 6/40 batch 10800/10921 loss 1.89536",
+    "[2026-12-09 17:39:26] expanded_short_no_roll_s42_pca epoch 6/40 batch 10900/10921 loss 3.45533",
+    "[2026-12-09 17:39:28] expanded_short_no_roll_s42_pca epoch 6/40 batch 10921/10921 loss 1.0889",
+    "[2026-12-09 17:39:28] expanded_short_no_roll_s42_pca epoch 7/40 batch 1/10921 loss 2.00901"
+  ],
+  "completed_fits": 13,
+  "completed_selections": 13,
+  "joint_selection_frozen": false,
+  "assessment_prepared": false,
+  "calibration_audit_sha256": "2df96cf387397f1e7a5e4cf736ba3f6c9c8139c26df796a50b1f5936c38356f9",
+  "recovery_audit_sha256": "e33ca419c85410be39c881d2ecdbedfb63e627260af3bb2efd295c5b44820436",
+  "audit_grids": 80,
+  "audit_candidate_rows": 7920,
+  "matching_workers": [
+    {
+      "pid": 3607,
+      "argv": [
+        "/home/k_faz/miniforge3/envs/esa-thesis/bin/python",
+        "-u",
+        "-m",
+        "esa_thesis.pca_transfer_study",
+        "run"
+      ]
+    }
+  ],
+  "available_ram_kib": 19591408,
+  "disk_free_bytes": 658755301376,
+  "failure_log_matches": [],
+  "resume_log_entries": [
+    "[2026-12-09 15:29:00] Resumed expanded_short_no_roll_s42_control epoch 37 batch 9500"
+  ],
+  "observed_interruptions": 1,
+  "interruption_kind": "host reboot; automatic unchanged-service checkpoint recovery",
+  "gpu_monitoring": "NVIDIA GeForce RTX 2080 Ti, 595.112.07, 11264 MiB, 915 MiB, 9908 MiB, 72 %",
+  "automation_id": "mission-1-pca-transfer-study",
+  "automation_status": "ACTIVE",
+  "automation_rrule": "FREQ=HOURLY;INTERVAL=12",
+  "status_interval_hours": 12,
+  "git_branch": "codex/pca-transfer-study"
+}
