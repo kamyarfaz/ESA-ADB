@@ -1,5 +1,33 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**9 December 2026, 05:11 CET — eleven fits complete; twelfth in fine-tuning.**
+
+Completed fits 11/18 and source selections 11/18. Since the previous update,
+masked-pretraining seed44 control completed; its matched PCA run is now in
+fine-tuning at epoch 39/40, batch 8500/10921.
+All six short-no-roll fits and five masked-method fits are complete; the six
+expanded-input fits follow. Original sole worker PID857597 remains active with
+no recorded training failure/restart; no duplicate worker or other running ESA
+service. Resources: 21.5 GiB available RAM and 614.9 GiB free disk.
+No frozen source/settings files were changed; no restart was needed.
+
+Read-only verification passed all 68 completed calibration grids (6,732 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261209T0409Z.json`.
+Checkpoint inference spots and assessment verification remain outstanding.
+The joint 18-selection freeze is pending; neither assessment split is prepared
+or scored, so there are no assessment detection results yet.
+
+The twelve-hour follow-up remains ACTIVE. Compact evidence is recorded on
+`codex/pca-transfer-study` for the eventual substantive pull request; no GitHub
+publication occurred here. Continue the same worker, then jointly freeze all
+selections before assessment. Independent preparation/inference/prediction and
+all 864 metric/ID checks, W&B/report/additive workbook publication and verified
+Release backup remain required before delivery, service disable or removal of
+the follow-up. Migration artifacts remain preserved; destination verification
+is still unresolved.
+
 **8 December 2026, 17:09 CET — ten fits complete; calibration audit passed.**
 
 Completed fits 10/18 and source selections 10/18: all six short-no-roll fits,
