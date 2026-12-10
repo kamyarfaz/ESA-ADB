@@ -1,5 +1,35 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**10 December 2026, 17:47 CET — fifteen fits complete; sixteenth progressing.**
+
+Completed fits 15/18 and source selections 15/18. Expanded-input seed43 control
+completed since the previous check; its matched PCA run is now training epoch
+23/40, batch 8500/10921. The final seed44 expanded-input control/PCA pair
+follows. Same sole worker PID3607 remains active with no new interruption or
+training exception. The9December reboot/driver-change disclosure remains required;
+there has been no further resume. No frozen settings/source were changed.
+Resources: 20.0 GiB available RAM and 612.6 GiB disk free; GPU monitoring
+responds on RTX2080Ti/driver595.112.07. No duplicate or other ESA worker.
+
+Read-only calibration verification passed all96 completed grids (9,504 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261210T1644Z.json`.
+Independent CPU inference verification passed165 deterministic calibration spots
+across all15 selected models; maximum absolute score difference was 7.15255737e-06
+under unchanged rtol5e-5/atol1e-5. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/inference-calibration-20261210T1644Z.json`.
+This covers selected-checkpoint calibration spots only. Full assessment preparation,
+inference, prediction replay and all864 metric/ID checks remain pending.
+
+Neither assessment split is prepared or scored; all18 selections must be jointly
+frozen first. No assessment detection results yet. Twelve-hour follow-up remains
+ACTIVE. Continue the same worker through the remaining three fits, then independent
+assessment verification, W&B/report/additive workbook publication and fresh-download-
+verified Release backup before delivery, service disable or follow-up removal.
+Compact evidence is on `codex/pca-transfer-study`; no GitHub publication here.
+Migration artifacts remain preserved; destination verification is unresolved.
+
 **10 December 2026, 05:44 CET — fourteen fits complete; inference spots passed.**
 
 Completed fits 14/18 and source selections 14/18: both first technique families

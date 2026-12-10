@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-12-10T16:47:20.292571+00:00",
+  "checked_at_local": "2026-12-10T17:47:20.292571+01:00",
+  "timezone": "Europe/Rome",
+  "service": "MainPID=3607\nNRestarts=0\nExecMainStartTimestamp=Wed 2026-12-09 15:28:05 CET\nExecMainStatus=0\nMemoryCurrent=4160253952\nActiveState=active\nSubState=running\n",
+  "current": {
+    "job": "expanded_short_no_roll_s43_pca",
+    "epoch": 23,
+    "batch": 8500,
+    "batches_per_epoch": 10921,
+    "log_timestamp": "2026-12-10 17:47:17"
+  },
+  "log_tail": [
+    "[2026-12-10 17:46:57] expanded_short_no_roll_s43_pca epoch 23/40 batch 8200/10921 loss 0.69213",
+    "[2026-12-10 17:47:04] expanded_short_no_roll_s43_pca epoch 23/40 batch 8300/10921 loss 1.76677",
+    "[2026-12-10 17:47:11] expanded_short_no_roll_s43_pca epoch 23/40 batch 8400/10921 loss 2.98512",
+    "[2026-12-10 17:47:17] expanded_short_no_roll_s43_pca epoch 23/40 batch 8500/10921 loss 1.394"
+  ],
+  "completed_fits": 15,
+  "completed_selections": 15,
+  "joint_selection_frozen": false,
+  "assessment_prepared": false,
+  "calibration_audit_sha256": "5356d64c2a0577ab698e06a7a8c70515b2737e4c652ae8353961d82f34899b03",
+  "inference_audit_sha256": "bc4707541cf1bd4b8c421ab94b5119da714d89d534f317ff2ecf5d4ff1b8d986",
+  "audit_grids": 96,
+  "audit_candidate_rows": 9504,
+  "inference_models": 15,
+  "inference_spots": 165,
+  "max_inference_absolute_difference": 7.152557373046875e-06,
+  "matching_workers": [
+    {
+      "pid": 3607,
+      "argv": [
+        "/home/k_faz/miniforge3/envs/esa-thesis/bin/python",
+        "-u",
+        "-m",
+        "esa_thesis.pca_transfer_study",
+        "run"
+      ]
+    }
+  ],
+  "available_ram_kib": 21002128,
+  "disk_free_bytes": 657748463616,
+  "failure_log_matches": [],
+  "resume_log_entries": [
+    "[2026-12-09 15:29:00] Resumed expanded_short_no_roll_s42_control epoch 37 batch 9500"
+  ],
+  "observed_interruptions": 1,
+  "new_interruptions_since_previous_check": 0,
+  "gpu_monitoring": "NVIDIA GeForce RTX 2080 Ti, 595.112.07, 11264 MiB, 908 MiB, 9915 MiB, 78 %",
+  "automation_id": "mission-1-pca-transfer-study",
+  "automation_status": "ACTIVE",
+  "automation_rrule": "FREQ=HOURLY;INTERVAL=12",
+  "status_interval_hours": 12,
+  "git_branch": "codex/pca-transfer-study"
+}
