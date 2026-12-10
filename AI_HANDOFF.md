@@ -1,5 +1,43 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**10 December 2026, 05:44 CET — fourteen fits complete; inference spots passed.**
+
+Completed fits 14/18 and source selections 14/18: both first technique families
+and expanded-input seed42 control/PCA. The fifteenth run,
+`expanded_short_no_roll_s43_control`, is training epoch 17/40,
+batch 4700/10921. Continue this control, its matched PCA, then seed44
+control/PCA. Same sole worker PID3607 is active, with no new interruption or
+training exception since the previously documented9December reboot. Preserve
+that reboot/driver-change disclosure. No frozen settings/source were changed.
+Resources: 20.4 GiB available RAM and 613.4 GiB disk free; GPU monitoring
+responds on RTX2080Ti/driver595.112.07. No duplicate or other ESA worker.
+
+Read-only calibration verification passed all88 completed grids (8,712 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261210T0440Z.json`.
+
+Added the separate CPU-only `scripts/research/verify_pca_inference_spots.py`.
+Five synthetic self-check groups passed for anchored windows, overlap averaging
+before channel maximum, imputation/scaling/clipping, discarded-subspace residual,
+and control coordinates. This audit then passed154 deterministic calibration
+spots across all14 selected models, using independent scaling, projection/inverse
+and window aggregation with the frozen model architecture. The fixed tolerance
+was rtol5e-5/atol1e-5; maximum observed absolute difference was 7.15255737e-06.
+No assessment values, labels, fitting, GPU work or parameter selection was used.
+Evidence: `docs/research/tables/pca-transfer-2026-12-05/inference-calibration-20261210T0440Z.json`.
+This verifies selected-checkpoint calibration spots only; it is not full-array
+or assessment inference verification. Extend to remaining completed models;
+assessment preparation/inference/prediction/864-metric/ID checks remain pending.
+
+Neither assessment split is prepared or scored; jointly freeze all18 selections
+first. There are no assessment detection results yet. Twelve-hour follow-up is
+ACTIVE. Continue the same worker; retain every seed/failure. Complete independent
+verification, W&B/report/additive workbook publication and fresh-download-verified
+Release backup before delivery, service disable or follow-up removal. Compact
+evidence is on `codex/pca-transfer-study`; no GitHub publication here. Migration
+artifacts remain preserved; destination verification is unresolved.
+
 **9 December 2026, 17:39 CET — thirteen fits complete; reboot recovery verified.**
 
 Completed fits 13/18 and source selections 13/18: all six short-no-roll fits,
