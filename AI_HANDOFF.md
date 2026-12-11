@@ -1,5 +1,36 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**11 December 2026, 05:44 CET — sixteen fits complete; final seed pair underway.**
+
+Completed fits 16/18 and source selections 16/18. Expanded-input seed43 PCA
+completed since the previous check. Run17, `expanded_short_no_roll_s44_control`,
+is training epoch 27/40, batch 10100/10921; its matched PCA run is last.
+Same sole worker PID3607 remains active with no new interruption or training
+exception. Preserve the9December reboot/driver-change disclosure; there has
+been no further resume. No frozen settings/source were changed.
+Resources: 19.7 GiB available RAM and 612.2 GiB disk free; GPU monitoring
+responds on RTX2080Ti/driver595.112.07. No duplicate or other ESA worker.
+
+Read-only calibration verification passed all104 completed grids (10,296 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261211T0442Z.json`.
+Independent CPU inference verification passed176 deterministic calibration spots
+across all16 selected models; maximum absolute score difference was 7.15255737e-06
+under unchanged rtol5e-5/atol1e-5. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/inference-calibration-20261211T0442Z.json`.
+This covers selected-checkpoint calibration spots only. Full assessment preparation,
+inference, prediction replay and all864 metric/ID checks remain pending.
+
+Neither assessment split is prepared or scored; all18 selections must be jointly
+frozen first. No assessment detection results yet. Twelve-hour follow-up remains
+ACTIVE. Continue the same worker through the final control/PCA pair, then verify
+the joint freeze and both assessments independently before W&B/report/additive
+workbook publication and fresh-download-verified Release backup. Delivery,
+service disable and follow-up removal remain pending. Compact evidence is on
+`codex/pca-transfer-study`; no GitHub publication here. Migration artifacts remain
+preserved; destination verification is unresolved.
+
 **10 December 2026, 17:47 CET — fifteen fits complete; sixteenth progressing.**
 
 Completed fits 15/18 and source selections 15/18. Expanded-input seed43 control
