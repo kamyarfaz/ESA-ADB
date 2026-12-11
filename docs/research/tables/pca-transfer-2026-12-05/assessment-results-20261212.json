@@ -1,0 +1,609 @@
+{
+  "checked_at_utc": "2026-12-11T23:04:35.967911+00:00",
+  "passed": true,
+  "protocol_sha256": "40250327f4eb01ddcab25b6903b3116e13df1452f4a7e28f9dca0166aba782f3",
+  "joint_selection_sha256": "415779801ac064ddcc68f0bc3238be931884233f7679465f920ce18e8d348871",
+  "calibration_audit_sha256": "5e62a650476a7eb9e5ca2b5fc705cd948ed8e86910e6b11b12d95e6b7ff77465",
+  "preparation_audit_sha256": {
+    "m1_assessment": "0e56c20c0e9acf71b8059fbba42943a60b315bc3194fd9b64f8e888a99680ea8",
+    "m2_assessment": "3d8f3457b78b568ae678ae33b39f0c7baed8fe63201325867ba73c1f867ae586"
+  },
+  "inference_audit_sha256": {
+    "m1_assessment": "44c446b3811125ceb621c9aae9393bc47de882624f0bd38746b937d0bae8fb7f",
+    "m2_assessment": "0d2f96e2dc14b4699cc1876ce80d336438579d60ed9e823adf89d5ae70f9a09d"
+  },
+  "metric_rows": 864,
+  "assessed_runs": 36,
+  "metrics_sha256": "0d50ba6a4d1130fa301415817220ae02349c1e0194f6a3ce386ae748670ef2de",
+  "self_checks": [
+    "merge-before-duration postprocessing boundaries",
+    "detected/missed IDs and true/missed counts",
+    "out-of-scope event neutrality"
+  ],
+  "reports": [
+    {
+      "job": {
+        "name": "short_no_roll_s42_control",
+        "method": "short_no_roll",
+        "seed": 42,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "8564b396ecad94dd1dfec5faec8434c77cc5747b140221eaa7d93828518c3c57",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s42_pca",
+        "method": "short_no_roll",
+        "seed": 42,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "94e7305690a5cde574c4acb4438487f49aa071cf5716da3136cf5f922e43b175",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s43_control",
+        "method": "short_no_roll",
+        "seed": 43,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "d1e6276746827d5236fc8c1b09108f233bc3caf1c3f4b69892126cdda4b776af",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s43_pca",
+        "method": "short_no_roll",
+        "seed": 43,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "869b42c615b0cb14fdaf2d10fc611f4ba722f4d7990090d90c5124d6a4654505",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s44_control",
+        "method": "short_no_roll",
+        "seed": 44,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "eded6ea268eb2708d5d8fae031f5e08ff170ad7990330c5792b4d5c0a69d121e",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s44_pca",
+        "method": "short_no_roll",
+        "seed": 44,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "35ed4c21d466f2aab781cef837a0fa3d74838fcc89831a0803765208322a8998",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s42_control",
+        "method": "pretrain_finetune",
+        "seed": 42,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "93ee442f1cbc94c9ab602913bd1331a0f0551764e6450ca30317fa2a95ac857f",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s42_pca",
+        "method": "pretrain_finetune",
+        "seed": 42,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "3a9a7193d93004bb9aaaf0746d63d3e60981c7b1a424cab067665d17d18b6eb9",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s43_control",
+        "method": "pretrain_finetune",
+        "seed": 43,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "3b7c922142f9b7fd12e8385370ac0a36e8245ce045aadbd4cc05375e10098b93",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s43_pca",
+        "method": "pretrain_finetune",
+        "seed": 43,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "b1db3e07173347d98f946f926c2effc72035dc4f9ffa7f9d0ac7154e6f0e485c",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s44_control",
+        "method": "pretrain_finetune",
+        "seed": 44,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "dc14e1d1114e0714b5628a941ab4f4cd19e3cdb97439d7cd6c4d61cf4a85f958",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s44_pca",
+        "method": "pretrain_finetune",
+        "seed": 44,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "d223994d81fc2426daa8fa9a73623fe69dd7a584102d5a12d9e29b0aff6a80da",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s42_control",
+        "method": "expanded_short_no_roll",
+        "seed": 42,
+        "arm": "control",
+        "panel": "expanded"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "1253d0b54f4f074977c5c40901a83171f02eb0241cec740f9e97e0f718307630",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s42_pca",
+        "method": "expanded_short_no_roll",
+        "seed": 42,
+        "arm": "pca",
+        "panel": "expanded"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "e133a3c5156a25b9da18d2ff36470d30d423132400087c79bcd91ab54d20c12d",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s43_control",
+        "method": "expanded_short_no_roll",
+        "seed": 43,
+        "arm": "control",
+        "panel": "expanded"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "fbf14e269ac9ce8c07f3022357297be9b1a0b3a3488489eaa2d8c02f3670f2b4",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s43_pca",
+        "method": "expanded_short_no_roll",
+        "seed": 43,
+        "arm": "pca",
+        "panel": "expanded"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "e4b729e1566a33c428313928815e66694c8faa729b342eae83e2355e031ba9a1",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s44_control",
+        "method": "expanded_short_no_roll",
+        "seed": 44,
+        "arm": "control",
+        "panel": "expanded"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "66fc72107c3f5b9792c425645cd41b5ea95f0411eaa5147aa0993c7d3a55a626",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s44_pca",
+        "method": "expanded_short_no_roll",
+        "seed": 44,
+        "arm": "pca",
+        "panel": "expanded"
+      },
+      "split": "m1_assessment",
+      "rows": 32,
+      "assessed_receipt_sha256": "0b9a51c4ff14b29909fd8ee9eeab21e772452a12205a666a0814eefb7ff1ff2e",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s42_control",
+        "method": "short_no_roll",
+        "seed": 42,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "bb18e6bc4cfc2628bcce545bf29d09c608030152a65de6169449c9687e4f6101",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s42_pca",
+        "method": "short_no_roll",
+        "seed": 42,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "c7ea8a0c90cc5c55839282a83faa82bee362dea000be8bae5465baf217cd958f",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s43_control",
+        "method": "short_no_roll",
+        "seed": 43,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "e509eddbd056b385137580cfe77cb279df5179da358b091c3f1b56412e87dfcb",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s43_pca",
+        "method": "short_no_roll",
+        "seed": 43,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "d413668403dbf0e96c30a20774ab00c9c43415532712fa83df5699f044832b9a",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s44_control",
+        "method": "short_no_roll",
+        "seed": 44,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "c417c8d722538fa5f660d76a275b0b25bde362adaca54d93ba0366868b8c540c",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s44_pca",
+        "method": "short_no_roll",
+        "seed": 44,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "823d1e638278280ff8c80f2c9cc7dc5c08dc4622877ef81b26340f5d351dc481",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s42_control",
+        "method": "pretrain_finetune",
+        "seed": 42,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "06efcecae8530601f696170ef5380d166b104f26c1bd03bfb6d6e03e1b7407d6",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s42_pca",
+        "method": "pretrain_finetune",
+        "seed": 42,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "ded350c44184d28bd59df24bdd7c11b020efa6aaf71de239cae9cff7782c132d",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s43_control",
+        "method": "pretrain_finetune",
+        "seed": 43,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "506d3c010735d2256ec16f5c23103488338cf587c540a7c1488b810c0c55e9a4",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s43_pca",
+        "method": "pretrain_finetune",
+        "seed": 43,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "d5b938a352e8e2227629fa3ebc77fdef6b6574bef70630de1118396fc5990153",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s44_control",
+        "method": "pretrain_finetune",
+        "seed": 44,
+        "arm": "control",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "f2d040537f0816c3b8e36beb04c6ef99c7defbc09573c6709d7e2187f434aee5",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s44_pca",
+        "method": "pretrain_finetune",
+        "seed": 44,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "86a6a5bd8d6ec3e0e1d3ed2805a7cd4732e790a2390c0763c6b37d34efea45e1",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s42_control",
+        "method": "expanded_short_no_roll",
+        "seed": 42,
+        "arm": "control",
+        "panel": "expanded"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "d7d7e321262356bde8ac4cc64e708a8831d7c2a0b127225ce459dedea8115902",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s42_pca",
+        "method": "expanded_short_no_roll",
+        "seed": 42,
+        "arm": "pca",
+        "panel": "expanded"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "dc736a328d99157bfa7cf3354c126a9773ebea81b68aae9f4675d2fdf6a2cacd",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s43_control",
+        "method": "expanded_short_no_roll",
+        "seed": 43,
+        "arm": "control",
+        "panel": "expanded"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "a57dcec368e618c04d4d1112c73f266215229ddcba4f221c50c48fbb07f22b57",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s43_pca",
+        "method": "expanded_short_no_roll",
+        "seed": 43,
+        "arm": "pca",
+        "panel": "expanded"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "6b55492e103003db6b2ae956fa880c0dd190c95f434c9dbd33a24ea0f687e2dd",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s44_control",
+        "method": "expanded_short_no_roll",
+        "seed": 44,
+        "arm": "control",
+        "panel": "expanded"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "e08543f371339d1143937639494bcbc7f54dd6591a61bb7a779cc143547081df",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s44_pca",
+        "method": "expanded_short_no_roll",
+        "seed": 44,
+        "arm": "pca",
+        "panel": "expanded"
+      },
+      "split": "m2_assessment",
+      "rows": 16,
+      "assessed_receipt_sha256": "42a5d530039b8f2240ef6d81d5af9ae14e430ea6bbfe44abe3a5198385c3057f",
+      "predictions_equal": true,
+      "metrics_equal": true,
+      "event_ids_equal": true,
+      "coverage_equal": true
+    }
+  ],
+  "verifier_sha256": "c5d194304e8338a38e0d678babb45eb35939c35abeb024c8a7c663bc603e2000",
+  "helper_sha256": "27fb69d968984885504f980f61e69990c344541eca7c63541fd85505e6e099b4",
+  "limitations": [
+    "Corrected reference-parity-tested EventEvaluator reused",
+    "Independent postprocessing and detected/missed ID enumeration",
+    "Checkpoint inference verified at deterministic spots, not every scoring window",
+    "Verification does not establish robust generalization on a reused benchmark"
+  ]
+}

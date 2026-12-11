@@ -1,5 +1,67 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**12 December 2026, 00:08 CET — computation and independent assessment verification complete.**
+
+All18 source fits and18 jointly frozen selections are complete. All18 models were
+assessed on both missions (36 assessments). The service exited normally, status0,
+on11December18:23:23 CET; it is inactive with MainPID0 and remains enabled pending
+verified publication/delivery. Do not restart training or create another worker.
+No additional interruption or training failure was observed after the documented
+9December reboot. Preserve the underlying driver-change disclosure.
+
+The remaining read-only audits passed on this user-requested status check:
+- Every Mission2 assessment value/availability flag:1,837,440 timestamps ×13
+  channels =23,886,720 cells, supplementing the95,734,080 Mission1 cells already
+  verified. Both preparation audits enforce the complete joint-selection gate.
+- All18 checkpoints on each assessment:522 deterministic Mission1 inference
+  spots and324 Mission2 spots, unchanged rtol5e-5/atol1e-5. Together with198 prior
+  calibration spots, this covers1,044 inference spots; it is not full-window
+  neural replay.
+- All36 full prediction arrays independently replayed; all864 corrected metric
+  rows, detected/missed-ID sets, both scopes/definitions and coverage records
+  matched. Final live source/runtime/service/raw/preparation check also passed.
+
+New receipts under `docs/research/tables/pca-transfer-2026-12-05/` and the run's
+`verification/` directory: `assessment-preparation-m2-20261212.json`,
+`inference-assessment-m1-20261212.json`, `inference-assessment-m2-20261212.json`,
+`assessment-results-20261212.json`, and `final-frozen-check-20261212.json`.
+The runner's original `computation_complete.json` remains unchanged with its
+initial `independently_verified:false`; the separate passing assessment audit is
+the verification evidence. Do not rewrite the frozen computation receipt.
+
+**Scientific result: PCA did not solve transfer under the frozen setup.** Every
+Mission2 prediction array from all18 models (nine control/nine PCA, every technique
+and seed) is positive at every timestamp. Corrected F0.5 is0 and nominal-time FPR
+is100% in both scopes and both event definitions. All six whole-system anomalies
+overlap an alarm, but this is continuous alarm saturation, not useful detection.
+Fixed-eight anomaly scope has2 eligible IDs; anomaly-plus-rare counts are362
+whole-system and28 fixed-eight. No target fitting, normalization, threshold tuning,
+new mapping or assessment-based seed selection occurred.
+
+Mission1 whole-system anomaly-only mean F0.5 (control→PCA): short-no-roll
+0.752899→0.740486; masked0.745607→0.755989; expanded0.656480→0.651379.
+Effects vary substantially by seed. These are source results, not successful
+target transfer, and cannot be equated to older different-scope/definition scores.
+
+Local academic report: `docs/research/pca-transfer-results-2026-12-12.md`.
+Compact evidence in the table directory now includes `verified_results.csv`
+(864 rows), `verified_event_ids.csv` (864 ID sets), `paired_changes.csv`
+(432 PCA-minus-control rows), `seed_summary.csv` (288 groups, all3seeds) and
+`compact-results-verification-20261212.json`. The latter links the verified
+metric hash and preserves all18 target saturation diagnostics. Every seed and
+both event definitions/scopes are retained. The report discloses benchmark reuse,
+six target anomalies, unstable target-informed anonymized mapping, changed
+preparation/calibration/representation/score mechanics, compute and reboot.
+
+**Still required:** publish verified W&B evaluations; add approved workbook sheets
+without changing historical content; publish compact report/results via the user's
+preferred meaningful branch/PR workflow; back up essential artifacts to a GitHub
+Release and verify fresh-download outer/internal checksums. Then deliver all links
+and disable the completed service/delete its follow-up. No W&B/workbook/Release
+publication has been performed for this PCA study yet. Twelve-hour automation
+remains ACTIVE. Migration artifacts remain preserved; destination verification
+is unresolved. Do not begin a follow-up experiment without new authorization.
+
 **11 December 2026, 18:00 CET — all eighteen fits frozen; assessment started.**
 
 Completed fits18/18 and source selections18/18. The final expanded-input seed44

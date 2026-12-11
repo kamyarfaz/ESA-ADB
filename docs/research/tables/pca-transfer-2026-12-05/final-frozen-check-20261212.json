@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-11T23:04:14.314424+00:00",
+  "protocol_sha256": "40250327f4eb01ddcab25b6903b3116e13df1452f4a7e28f9dca0166aba782f3",
+  "source_files": 138,
+  "runtime_equal": true,
+  "service_equal": true,
+  "raw_and_preparation_equal": true,
+  "read_only": true,
+  "note": "Captured runtime fields match; preserve prior 9 December underlying driver-change disclosure."
+}
