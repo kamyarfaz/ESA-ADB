@@ -1,0 +1,61 @@
+{
+  "checked_at_utc": "2026-12-11T16:59:56.216777+00:00",
+  "stage": "assessment",
+  "completed_fits": 18,
+  "completed_selections": 18,
+  "joint_selections": 18,
+  "joint_selection_sha256": "415779801ac064ddcc68f0bc3238be931884233f7679465f920ce18e8d348871",
+  "joint_selection_mtime_utc": "2026-12-11T16:57:15.094819+00:00",
+  "service": {
+    "MainPID": "3607",
+    "NRestarts": "0",
+    "ExecMainStartTimestamp": "Wed 2026-12-09 15:28:05 CET",
+    "ExecMainStatus": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "workers": [
+    {
+      "pid": 3607,
+      "argv": [
+        "/home/k_faz/miniforge3/envs/esa-thesis/bin/python",
+        "-u",
+        "-m",
+        "esa_thesis.pca_transfer_study",
+        "run"
+      ]
+    }
+  ],
+  "assessment": {
+    "m1_assessment": {
+      "prepared": true,
+      "completed_models": 2
+    },
+    "m2_assessment": {
+      "prepared": false,
+      "completed_models": 0
+    }
+  },
+  "available_ram_gib": 21.787944793701172,
+  "disk_free_gib": 609.8056983947754,
+  "gpu": {
+    "returncode": 0,
+    "output": "NVIDIA GeForce RTX 2080 Ti, 595.112.07, 10467, 96",
+    "stderr": ""
+  },
+  "log_tail": [
+    "[2026-12-11 17:59:40] Scoring 32/230123 windows",
+    "[2026-12-11 17:59:45] Scoring 16000/230123 windows",
+    "[2026-12-11 17:59:50] Scoring 32000/230123 windows",
+    "[2026-12-11 17:59:55] Scoring 48000/230123 windows"
+  ],
+  "automation": {
+    "id": "mission-1-pca-transfer-study",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=12"
+  },
+  "new_restart_performed": false,
+  "prior_interruption": "Documented 9 December host reboot; preserve recovery-20261209T1636Z.json and driver-change disclosure",
+  "assessment_metrics_verified": false,
+  "destination_copy_verified": false
+}

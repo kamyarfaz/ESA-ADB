@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-11T16:59:30.646281+00:00",
+  "passed": true,
+  "tests": 7,
+  "command": "env OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. /home/k_faz/miniforge3/envs/esa-thesis/bin/python scripts/research/test_pca_assessment_verifiers.py -q",
+  "scope": "Synthetic resampling/postprocessing/scope boundaries, pre-freeze read barriers, rejected failed/mismatched receipts and audit-chain mismatch; not complete assessment verification",
+  "frozen_source_hashes_unchanged": 138,
+  "source_sha256": {
+    "scripts/research/verify_pca_assessment_preparation.py": "9171f774da2d0ea60b2cf25a8429b1ffc9d899f2a59092ad1768866365ec82cf",
+    "scripts/research/verify_pca_assessment_inference.py": "edbf4e232fb8b10bb231098a8f5dddfd076e85a8849d96778952dd04975b180d",
+    "scripts/research/verify_pca_assessment_results.py": "c5d194304e8338a38e0d678babb45eb35939c35abeb024c8a7c663bc603e2000",
+    "scripts/research/test_pca_assessment_verifiers.py": "7bec9d17f049b4fab1deb355d729a0d526d98bc5fc53540fd28dbd59a702f2ca",
+    "scripts/research/verify_pca_inference_spots.py": "2496a4c1542a5e42fdbba8e6419a68c7c91e71aa21676924a77f49ff88bf00bc",
+    "scripts/research/verify_context_expansion_20261113.py": "27fb69d968984885504f980f61e69990c344541eca7c63541fd85505e6e099b4"
+  },
+  "assessment_verification_completed": false
+}

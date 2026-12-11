@@ -1,5 +1,69 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**11 December 2026, 18:00 CET — all eighteen fits frozen; assessment started.**
+
+Completed fits18/18 and source selections18/18. The final expanded-input seed44
+PCA fit finished epoch40, and all18 selections were jointly frozen at17:57:15 CET
+before assessment preparation. Joint selection SHA-256:
+`415779801ac064ddcc68f0bc3238be931884233f7679465f920ce18e8d348871`.
+Mission1 assessment is progressing; the17:59:56 snapshot had2/18 models assessed.
+Mission2 assessment preparation/scoring follows automatically and had not started.
+The same sole worker PID3607 is healthy. No new interruption, restart or training
+exception was observed. Preserve the9December reboot/driver-change disclosure.
+Available RAM21.8GiB, disk609.8GiB; RTX2080Ti/driver595.112.07 monitoring responds.
+No frozen source/settings/service changes or duplicate worker were introduced.
+
+Full source-calibration replay now passed all120 grids (11,880 candidate rows),
+all18 checkpoint/rule selections, checkpoint/history/artifact consistency and
+raw/prepared/live/archive/service hashes. Independent CPU inference passed198
+deterministic calibration spots across all18 selected models, maximum absolute
+score difference7.15255737e-06 under unchanged rtol5e-5/atol1e-5. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261211T1659Z.json` and
+`inference-calibration-20261211T1659Z.json` in the same directory. The earlier
+17-fit checks from this heartbeat are retained as `*20261211T1647Z.json`.
+
+Added separate read-only assessment auditors (not part of the frozen runner):
+`scripts/research/verify_pca_assessment_preparation.py`,
+`scripts/research/verify_pca_assessment_inference.py`, and
+`scripts/research/verify_pca_assessment_results.py`.
+Seven tests in `scripts/research/test_pca_assessment_verifiers.py` passed:
+resampling/postprocessing/scope boundaries, pre-freeze read barriers, failed or
+mismatched receipts, and mismatched preparation/calibration audit chains.
+All138 frozen source hashes remain unchanged. The final test receipt is
+`assessment-verifier-tests-20261211-r2.json`; the initial six-test receipt is
+preserved. These tests are not a completed assessment verification.
+
+The new independent pandas-forward-reindex preparation check verified every
+Mission1 assessment value and availability flag:7,364,160 timestamps ×13 channels
+=95,734,080 cells, exact float32 equality including missing values. It also checked
+split-contained600s age limits, feature order, timestamps, annotation masks,
+coverage counts and complete receipts after the joint-selection hash gate.
+Evidence: `assessment-preparation-m1-20261211T1659Z.json` in the same table folder.
+
+Next verification steps, using the research Python and OMP/MKL threads1:
+1. When Mission2 preparation is complete, run the preparation auditor with
+   `--split m2_assessment --output <new verification receipt>`.
+2. Once all18 models for each split have `assessed.json`, run the inference auditor
+   with `--split <m1_assessment or m2_assessment> --calibration-audit <full18 receipt>
+   --preparation-audit <that split receipt> --output <new receipt>`. It independently
+   checks deterministic year/boundary/missing-data spots with source scaling/PCA.
+3. After `computation_complete.json`, run the results auditor with
+   `--calibration-audit <full18 receipt> --preparation-audits <m1> <m2>
+   --inference-audits <m1> <m2> --output <new receipt>`. It checks all36 assessment
+   prediction arrays,864 metric rows, detected/missed IDs, coverage and hash chains.
+   All three auditors require the complete joint freeze; none fits or selects.
+4. Investigate any verification failure without modifying the frozen experiment.
+   Preserve failed receipts/logs. Publish only after all checks pass.
+
+Assessment inference/prediction/metric verification, paired result reporting,
+W&B, academic report, additive approved workbook and fresh-download-verified
+Release backup remain pending. No verified detection results are available yet.
+Twelve-hour follow-up remains ACTIVE; do not disable the service or remove the
+follow-up until verified delivery. Compact audit work stays on
+`codex/pca-transfer-study`, with no GitHub publication this heartbeat. Monitoring
+receipt: `monitoring-20261211T1701Z.json` (internal timestamp records actual check).
+Migration artifacts remain preserved; destination verification is unresolved.
+
 **11 December 2026, 05:44 CET — sixteen fits complete; final seed pair underway.**
 
 Completed fits 16/18 and source selections 16/18. Expanded-input seed43 PCA
