@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-12T04:57:16.767400+00:00",
+  "frozen_source_runtime_service_inputs_preparation_equal": true,
+  "completed_receipts": 59,
+  "completed_file_hashes": 292,
+  "note": "Read-only final delivery check under original service OMP/MKL threads=2. Initial audit shell used 8 threads and was correctly rejected; no study setting changed. Original 9 December underlying driver-change disclosure remains applicable."
+}

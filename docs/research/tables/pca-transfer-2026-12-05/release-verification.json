@@ -1,0 +1,35 @@
+{
+  "verified": true,
+  "checked_at_utc": "2026-12-12T04:59:39.351734+00:00",
+  "release_url": "https://github.com/kamyarfaz/ESA-ADB/releases/tag/pca-transfer-20261205-v1",
+  "download_directory": "/home/k_faz/project-backups/pca-transfer-20261205-v1/fresh-download-20261212",
+  "assets": [
+    {
+      "name": "pca-transfer-part-01-20261212.tar.gz",
+      "bytes": 406488632,
+      "sha256": "efc4502f84f3c95693d018c44942f2c7d42cc57b0b01b994be97c6957702c16f",
+      "members": 342,
+      "download_sha256_verified": true,
+      "all_member_hashes_verified": true
+    },
+    {
+      "name": "pca-transfer-part-02-20261212.tar.gz",
+      "bytes": 635169712,
+      "sha256": "18a92f135f1a15ebed880843dbabfe2ad4e6b5adcb5037b8744024e001f5f1ca",
+      "members": 449,
+      "download_sha256_verified": true,
+      "all_member_hashes_verified": true
+    },
+    {
+      "name": "pca-transfer-part-03-20261212.tar.gz",
+      "bytes": 223961050,
+      "sha256": "3400a65a66f96d3e3ef07e32a1e0c667caebb98b7bfbfcb105827e9e09e4d13a",
+      "members": 196,
+      "download_sha256_verified": true,
+      "all_member_hashes_verified": true
+    }
+  ],
+  "member_count": 987,
+  "manifest_sha256": "3db6a4b427f279025b1e8fe16bcbf54e4eebb60dc3fc8ac725e38e117a6a7404",
+  "checksums_sha256": "8e72dee87665cd46cda0f6cb893d5a7a303ae49a49e9a3d82e5ba99538041edd"
+}
