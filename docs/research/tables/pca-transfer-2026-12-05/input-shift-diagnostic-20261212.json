@@ -1,0 +1,368 @@
+{
+  "created_at_utc": "2026-12-11T23:27:09.974673+00:00",
+  "diagnostic": "Post-hoc descriptive; all finite assessment readings, not nominal-only. No fitting, tuning, or causal ablation.",
+  "formula": "float64 z=(target_value-source_training_median)/source_training_IQR_scale; clipping at +/-10",
+  "input_sha256": {
+    "results_longrun/pca_transfer_20261205_v1/prepared/m2_assessment/values.npy": "8f02b8914712dcdb2efdfebcf94f816ea734a71dc174a62d0ce057f11514bece",
+    "results_longrun/pca_transfer_20261205_v1/prepared/m2_assessment/metadata.json": "908db59209877957ce77ddbe7007d25e1f8ce5b13ca3d9db8057922440019979",
+    "results_longrun/pca_transfer_20261205_v1/projections/base.npz": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+    "results_longrun/pca_transfer_20261205_v1/projections/expanded.npz": "8d4589b2d874b61bc1776c4d6d9a7b5a58828da65c64e08360fc6a10c2571f82",
+    "docs/research/tables/pca-transfer-2026-12-05/compact-results-verification-20261212.json": "d013ba9091cb523f4fdedcd1d10027006ebf85b0ddcb638bdafc5820d6ba9a9f"
+  },
+  "panels": {
+    "base": [
+      {
+        "source": "channel_40",
+        "target": "channel_59",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7833181619644165,
+        "source_iqr_scale": 0.12135881185531616,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -1.676808134129445,
+          -0.8595009093530014,
+          0.7354300922908574
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 0.0
+      },
+      {
+        "source": "channel_41",
+        "target": "channel_76",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.8110092282295227,
+        "source_iqr_scale": 0.009418129920959473,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -23.968134928169103,
+          -13.916707803303588,
+          -4.66300867033732
+        ],
+        "clipped_low_fraction": 0.834430273927646,
+        "clipped_high_fraction": 0.00011483724405853326
+      },
+      {
+        "source": "channel_42",
+        "target": "channel_81",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.784737765789032,
+        "source_iqr_scale": 0.011245191097259521,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -19.410886077291256,
+          -12.163990819609568,
+          -4.627218903547595
+        ],
+        "clipped_low_fraction": 0.7538831043935859,
+        "clipped_high_fraction": 5.0615467760396174e-05
+      },
+      {
+        "source": "channel_43",
+        "target": "channel_77",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7726908326148987,
+        "source_iqr_scale": 0.008703351020812988,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -21.533845142379707,
+          -10.656925858455807,
+          -0.6432494623950472
+        ],
+        "clipped_low_fraction": 0.5603344539489045,
+        "clipped_high_fraction": 0.00018123602972270887
+      },
+      {
+        "source": "channel_44",
+        "target": "channel_85",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7976043820381165,
+        "source_iqr_scale": 0.009445786476135254,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -22.478823024597094,
+          -12.456825725355579,
+          -3.150680868786047
+        ],
+        "clipped_low_fraction": 0.7228438491049498,
+        "clipped_high_fraction": 0.00014749238454911143
+      },
+      {
+        "source": "channel_45",
+        "target": "channel_73",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.8134627938270569,
+        "source_iqr_scale": 0.010175764560699463,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -26.67408813209857,
+          -18.503634585083265,
+          -10.545398632857118
+        ],
+        "clipped_low_fraction": 0.9932643330214768,
+        "clipped_high_fraction": 3.809766390567454e-06
+      },
+      {
+        "source": "channel_46",
+        "target": "channel_84",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7686724066734314,
+        "source_iqr_scale": 0.010977506637573242,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -16.706725235106315,
+          -8.083123384662164,
+          -0.07548921660187216
+        ],
+        "clipped_low_fraction": 0.29047074017774194,
+        "clipped_high_fraction": 0.00016436420713591016
+      },
+      {
+        "source": "channel_47",
+        "target": "channel_86",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.001780990045517683,
+        "source_iqr_scale": 5.567062180489302e-05,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          10975.495055488524,
+          12653.436465798284,
+          15869.969958616248
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 1.0
+      },
+      {
+        "source": "channel_33",
+        "target": "channel_87",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7796401977539062,
+        "source_iqr_scale": 0.12135875225067139,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -1.321360547959738,
+          -0.5512970626631213,
+          0.8343537672231985
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 0.0
+      },
+      {
+        "source": "channel_49",
+        "target": "channel_90",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.0017911101458594203,
+        "source_iqr_scale": 5.3135561756789684e-05,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          11254.736792636784,
+          13011.15442421746,
+          16421.049229785007
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 1.0
+      }
+    ],
+    "expanded": [
+      {
+        "source": "channel_40",
+        "target": "channel_59",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7833181619644165,
+        "source_iqr_scale": 0.12135881185531616,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -1.676808134129445,
+          -0.8595009093530014,
+          0.7354300922908574
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 0.0
+      },
+      {
+        "source": "channel_41",
+        "target": "channel_76",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.8110092282295227,
+        "source_iqr_scale": 0.009418129920959473,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -23.968134928169103,
+          -13.916707803303588,
+          -4.66300867033732
+        ],
+        "clipped_low_fraction": 0.834430273927646,
+        "clipped_high_fraction": 0.00011483724405853326
+      },
+      {
+        "source": "channel_42",
+        "target": "channel_81",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.784737765789032,
+        "source_iqr_scale": 0.011245191097259521,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -19.410886077291256,
+          -12.163990819609568,
+          -4.627218903547595
+        ],
+        "clipped_low_fraction": 0.7538831043935859,
+        "clipped_high_fraction": 5.0615467760396174e-05
+      },
+      {
+        "source": "channel_43",
+        "target": "channel_77",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7726908326148987,
+        "source_iqr_scale": 0.008703351020812988,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -21.533845142379707,
+          -10.656925858455807,
+          -0.6432494623950472
+        ],
+        "clipped_low_fraction": 0.5603344539489045,
+        "clipped_high_fraction": 0.00018123602972270887
+      },
+      {
+        "source": "channel_44",
+        "target": "channel_85",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7976043820381165,
+        "source_iqr_scale": 0.009445786476135254,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -22.478823024597094,
+          -12.456825725355579,
+          -3.150680868786047
+        ],
+        "clipped_low_fraction": 0.7228438491049498,
+        "clipped_high_fraction": 0.00014749238454911143
+      },
+      {
+        "source": "channel_45",
+        "target": "channel_73",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.8134627938270569,
+        "source_iqr_scale": 0.010175764560699463,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -26.67408813209857,
+          -18.503634585083265,
+          -10.545398632857118
+        ],
+        "clipped_low_fraction": 0.9932643330214768,
+        "clipped_high_fraction": 3.809766390567454e-06
+      },
+      {
+        "source": "channel_46",
+        "target": "channel_84",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7686724066734314,
+        "source_iqr_scale": 0.010977506637573242,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -16.706725235106315,
+          -8.083123384662164,
+          -0.07548921660187216
+        ],
+        "clipped_low_fraction": 0.29047074017774194,
+        "clipped_high_fraction": 0.00016436420713591016
+      },
+      {
+        "source": "channel_47",
+        "target": "channel_86",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.001780990045517683,
+        "source_iqr_scale": 5.567062180489302e-05,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          10975.495055488524,
+          12653.436465798284,
+          15869.969958616248
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 1.0
+      },
+      {
+        "source": "channel_33",
+        "target": "channel_87",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.7796401977539062,
+        "source_iqr_scale": 0.12135875225067139,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          -1.321360547959738,
+          -0.5512970626631213,
+          0.8343537672231985
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 0.0
+      },
+      {
+        "source": "channel_49",
+        "target": "channel_90",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.0017911101458594203,
+        "source_iqr_scale": 5.3135561756789684e-05,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          11254.736792636784,
+          13011.15442421746,
+          16421.049229785007
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 1.0
+      },
+      {
+        "source": "channel_14",
+        "target": "channel_58",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.23685956001281738,
+        "source_iqr_scale": 0.0859864205121994,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          4.282838897687546,
+          5.411597810985658,
+          7.5024354248914
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 0.0
+      },
+      {
+        "source": "channel_21",
+        "target": "channel_89",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.2428947538137436,
+        "source_iqr_scale": 0.08750024437904358,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          4.375697755567825,
+          5.444218723231203,
+          7.366438625609286
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 0.0
+      },
+      {
+        "source": "channel_29",
+        "target": "channel_91",
+        "finite_count": 1837383,
+        "unavailable_fraction": 3.10214211076687e-05,
+        "source_median": 0.2625007629394531,
+        "source_iqr_scale": 0.0814717561006546,
+        "preclip_scaled_quantiles_p01_p50_p99": [
+          4.352651140553495,
+          5.5262674173114945,
+          7.590306095480603
+        ],
+        "clipped_low_fraction": 0.0,
+        "clipped_high_fraction": 0.0
+      }
+    ]
+  },
+  "model_count": 18,
+  "minimum_target_score_to_source_threshold_ratio_range": [
+    6.001987105936641,
+    57.63476427833282
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-12-11T04:44:58.619121+00:00",
+  "checked_at_local": "2026-12-11T05:44:58.619121+01:00",
+  "timezone": "Europe/Rome",
+  "service": "MainPID=3607\nNRestarts=0\nExecMainStartTimestamp=Wed 2026-12-09 15:28:05 CET\nExecMainStatus=0\nMemoryCurrent=4278517760\nActiveState=active\nSubState=running\n",
+  "current": {
+    "job": "expanded_short_no_roll_s44_control",
+    "epoch": 27,
+    "batch": 10100,
+    "batches_per_epoch": 10921,
+    "log_timestamp": "2026-12-11 05:44:50"
+  },
+  "log_tail": [
+    "[2026-12-11 05:44:19] expanded_short_no_roll_s44_control epoch 27/40 batch 9800/10921 loss 1.16812",
+    "[2026-12-11 05:44:29] expanded_short_no_roll_s44_control epoch 27/40 batch 9900/10921 loss 0.984715",
+    "[2026-12-11 05:44:40] expanded_short_no_roll_s44_control epoch 27/40 batch 10000/10921 loss 1.38249",
+    "[2026-12-11 05:44:50] expanded_short_no_roll_s44_control epoch 27/40 batch 10100/10921 loss 0.76139"
+  ],
+  "completed_fits": 16,
+  "completed_selections": 16,
+  "joint_selection_frozen": false,
+  "assessment_prepared": false,
+  "calibration_audit_sha256": "551ed5b13cc0539d3b8b2e5648872fcc287e6c16988cdd85f5498672755a56c4",
+  "inference_audit_sha256": "a553fe97bc3cf1531901410b43dd679f5973e073cd715285b107ddf0b67ff49c",
+  "audit_grids": 104,
+  "audit_candidate_rows": 10296,
+  "inference_models": 16,
+  "inference_spots": 176,
+  "max_inference_absolute_difference": 7.152557373046875e-06,
+  "matching_workers": [
+    {
+      "pid": 3607,
+      "argv": [
+        "/home/k_faz/miniforge3/envs/esa-thesis/bin/python",
+        "-u",
+        "-m",
+        "esa_thesis.pca_transfer_study",
+        "run"
+      ]
+    }
+  ],
+  "available_ram_kib": 20646204,
+  "disk_free_bytes": 657309331456,
+  "failure_log_matches": [],
+  "resume_log_entries": [
+    "[2026-12-09 15:29:00] Resumed expanded_short_no_roll_s42_control epoch 37 batch 9500"
+  ],
+  "observed_interruptions": 1,
+  "new_interruptions_since_previous_check": 0,
+  "gpu_monitoring": "NVIDIA GeForce RTX 2080 Ti, 595.112.07, 11264 MiB, 1428 MiB, 9395 MiB, 88 %",
+  "automation_id": "mission-1-pca-transfer-study",
+  "automation_status": "ACTIVE",
+  "automation_rrule": "FREQ=HOURLY;INTERVAL=12",
+  "status_interval_hours": 12,
+  "git_branch": "codex/pca-transfer-study"
+}

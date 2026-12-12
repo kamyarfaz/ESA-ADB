@@ -1,0 +1,25 @@
+{
+  "verified": true,
+  "branch": "codex/pca-transfer-study",
+  "pull_request": "https://github.com/kamyarfaz/ESA-ADB/pull/1",
+  "files": [
+    {
+      "path": "docs/research/pca-transfer-results-2026-12-12.md",
+      "github_blob_sha": "b042a1355fffff101ce2e45ac459c1a10f1fee05",
+      "sha256": "42b43c02dc09df844de251f9702c8ca0e4eb0a534b02aebc9825b177c269c8c7",
+      "bytes": 15838
+    },
+    {
+      "path": "ESA_thesis_results_full_and_historical.xlsx",
+      "github_blob_sha": "6faf59ddd7635b00afde1c772d5a5bab4bccf0bc",
+      "sha256": "92bd1c9d8814109c41ece31b8c1df9ccdcb8b527e98dec7f7b32d2b24e7e9d87",
+      "bytes": 173981
+    },
+    {
+      "path": "outputs/pca-transfer-20261212/ESA_thesis_results_full_and_historical_20261212.xlsx",
+      "github_blob_sha": "6faf59ddd7635b00afde1c772d5a5bab4bccf0bc",
+      "sha256": "92bd1c9d8814109c41ece31b8c1df9ccdcb8b527e98dec7f7b32d2b24e7e9d87",
+      "bytes": 173981
+    }
+  ]
+}

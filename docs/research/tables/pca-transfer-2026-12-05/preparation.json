@@ -1,0 +1,38 @@
+{
+  "files": {
+    "inputs.json": "9ee1a6658d8cf1bba1dc42c7c6b8066e30f0008fe2b6d8111bb7efbcd6d31976",
+    "prepared/m1_calibration/all_annotations.npy": "7d99155e99dbc83720b36be3fcf8682e3f63162a7524ef78b5630b6b37a4e207",
+    "prepared/m1_calibration/complete.json": "224b32079a1bbd1c8e40c513411ef02946959ae765c7c8a399bad4942ab5c463",
+    "prepared/m1_calibration/excluded_columns.npy": "90c6e9d7cc72419ea5f3cf2952640b9e17849e2bdbb67430c1575b951b66c280",
+    "prepared/m1_calibration/metadata.json": "0f4172aebfc220f8ab7e7faa24e8dcde383658142fa8708e58e4e22651ea1ab1",
+    "prepared/m1_calibration/times.npy": "619c86537a4b66622ce3a93faeafef93e98b6c83cc14e190c28585f103668c2e",
+    "prepared/m1_calibration/values.npy": "2cb6cb70c165e352369cb32788a732faabeb14433eb5becb658fcfe12471b96c",
+    "prepared/m1_train/all_annotations.npy": "9409a7576060ed726df166fecde4933dee2b4929f1db428488893621b69f0cea",
+    "prepared/m1_train/complete.json": "8e66123a082b4b34f1d5e02d3e418cbef4cc466ba053b16c8d7422cacedb5c30",
+    "prepared/m1_train/excluded_columns.npy": "20b557f9b1e54b6b1cde093c529d07a95ecf73a0008dc9a87593297e1f22777e",
+    "prepared/m1_train/metadata.json": "4b95abae7f9ce93eddfc46f048e58f5e09894cdd84d68774dbebbc50c25c9c01",
+    "prepared/m1_train/times.npy": "df58c6c40d2a70a489f3882cdb7c218022d7034ef35f8e6dfe67df4164023b52",
+    "prepared/m1_train/values.npy": "a5a7f5c3441fb751fe706ec06e3f0ba6a2dd8e6cb5f38158a3ac6bf5dd1c351a",
+    "projections/base.npz": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+    "projections/expanded.npz": "8d4589b2d874b61bc1776c4d6d9a7b5a58828da65c64e08360fc6a10c2571f82"
+  },
+  "projections": {
+    "base": {
+      "input_channels": 10,
+      "components": 4,
+      "retained_variance": 0.9627655861313468,
+      "fit_rows": 5615090,
+      "windows": 349462,
+      "sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2"
+    },
+    "expanded": {
+      "input_channels": 13,
+      "components": 5,
+      "retained_variance": 0.9737330700213332,
+      "fit_rows": 5615036,
+      "windows": 349459,
+      "sha256": "8d4589b2d874b61bc1776c4d6d9a7b5a58828da65c64e08360fc6a10c2571f82"
+    }
+  },
+  "assessment_used": false
+}

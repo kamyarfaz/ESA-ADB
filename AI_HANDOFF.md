@@ -1,5 +1,536 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**12 December 2026 — verified PCA results publication underway.**
+
+All18 W&B evaluation runs are finished. Freshly downloaded tables match all864
+metric rows and864 event-ID sets;1,872 pooled numeric summaries also match.
+Group: https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/groups/source-only-pca-transfer-20261205-v1-evaluation.
+Evidence: `docs/research/tables/pca-transfer-2026-12-05/wandb-cloud-verification.json`.
+
+The approved workbook now preserves all seven historical sheets, including the
+December1 adaptation sheets, and adds PCA Summary, PCA Detail and PCA Paired.
+All864 detailed scope/metric rows and72 paired comparisons match saved metrics.
+Historical values, formulas, types, styles and layouts match; formula propagation
+and restoration passed in an in-memory copy. Visual previews and saved formula/
+worksheet-order checks passed. Deliverable:
+`outputs/pca-transfer-20261212/ESA_thesis_results_full_and_historical_20261212.xlsx`.
+The root `ESA_thesis_results_full_and_historical.xlsx` is updated to this same
+file; its prior version is preserved in the task output directory.
+
+No new training or study parameter changes occurred. GitHub publication and
+fresh-download Release verification are being completed before service/follow-up
+cleanup. The report's release links designate this delivery's planned location;
+do not treat them as verified until `release-verification.json` is present and
+passing. Preserve all prior evidence and the unresolved migration disclosure.
+
+**12 December 2026 — descriptive input-shift diagnostic added.**
+
+In response to the user's question about failed Mission 2 transfer, a read-only
+post-hoc diagnostic checked the target preparation hash and applied the saved
+source scalers descriptively. Both panels clip every finite channel86/90 reading
+to +10 in source positions47/49; channel73→source45 clips99.3268%, channel76→41
+83.4545%, and channel81→42 75.3934%. These are all finite assessment readings,
+not nominal-only statistics. Across18 models, minimum target score/source
+threshold ranges6.002–57.635, explaining continuous alarms. This strongly
+supports distribution/scaling mismatch but is not a causal isolation or proof
+that normalization alone would fix transfer. No target fitting, tuning, new
+mapping, model/service restart or frozen-file modification occurred.
+
+New evidence: `docs/research/tables/pca-transfer-2026-12-05/input-shift-diagnostic-20261212.json`;
+reproducer: `scripts/research/diagnose_pca_transfer_input_shift.py`. The local
+academic report includes the diagnostic and limitations. Publication/Release
+delivery remains pending as below; service/follow-up lifecycle is unchanged.
+Migration destination verification remains unresolved; regenerate the transfer
+manifest before a future copy because documentation has changed.
+
+**12 December 2026, 00:08 CET — computation and independent assessment verification complete.**
+
+All18 source fits and18 jointly frozen selections are complete. All18 models were
+assessed on both missions (36 assessments). The service exited normally, status0,
+on11December18:23:23 CET; it is inactive with MainPID0 and remains enabled pending
+verified publication/delivery. Do not restart training or create another worker.
+No additional interruption or training failure was observed after the documented
+9December reboot. Preserve the underlying driver-change disclosure.
+
+The remaining read-only audits passed on this user-requested status check:
+- Every Mission2 assessment value/availability flag:1,837,440 timestamps ×13
+  channels =23,886,720 cells, supplementing the95,734,080 Mission1 cells already
+  verified. Both preparation audits enforce the complete joint-selection gate.
+- All18 checkpoints on each assessment:522 deterministic Mission1 inference
+  spots and324 Mission2 spots, unchanged rtol5e-5/atol1e-5. Together with198 prior
+  calibration spots, this covers1,044 inference spots; it is not full-window
+  neural replay.
+- All36 full prediction arrays independently replayed; all864 corrected metric
+  rows, detected/missed-ID sets, both scopes/definitions and coverage records
+  matched. Final live source/runtime/service/raw/preparation check also passed.
+
+New receipts under `docs/research/tables/pca-transfer-2026-12-05/` and the run's
+`verification/` directory: `assessment-preparation-m2-20261212.json`,
+`inference-assessment-m1-20261212.json`, `inference-assessment-m2-20261212.json`,
+`assessment-results-20261212.json`, and `final-frozen-check-20261212.json`.
+The runner's original `computation_complete.json` remains unchanged with its
+initial `independently_verified:false`; the separate passing assessment audit is
+the verification evidence. Do not rewrite the frozen computation receipt.
+
+**Scientific result: PCA did not solve transfer under the frozen setup.** Every
+Mission2 prediction array from all18 models (nine control/nine PCA, every technique
+and seed) is positive at every timestamp. Corrected F0.5 is0 and nominal-time FPR
+is100% in both scopes and both event definitions. All six whole-system anomalies
+overlap an alarm, but this is continuous alarm saturation, not useful detection.
+Fixed-eight anomaly scope has2 eligible IDs; anomaly-plus-rare counts are362
+whole-system and28 fixed-eight. No target fitting, normalization, threshold tuning,
+new mapping or assessment-based seed selection occurred.
+
+Mission1 whole-system anomaly-only mean F0.5 (control→PCA): short-no-roll
+0.752899→0.740486; masked0.745607→0.755989; expanded0.656480→0.651379.
+Effects vary substantially by seed. These are source results, not successful
+target transfer, and cannot be equated to older different-scope/definition scores.
+
+Local academic report: `docs/research/pca-transfer-results-2026-12-12.md`.
+Compact evidence in the table directory now includes `verified_results.csv`
+(864 rows), `verified_event_ids.csv` (864 ID sets), `paired_changes.csv`
+(432 PCA-minus-control rows), `seed_summary.csv` (288 groups, all3seeds) and
+`compact-results-verification-20261212.json`. The latter links the verified
+metric hash and preserves all18 target saturation diagnostics. Every seed and
+both event definitions/scopes are retained. The report discloses benchmark reuse,
+six target anomalies, unstable target-informed anonymized mapping, changed
+preparation/calibration/representation/score mechanics, compute and reboot.
+
+**Still required:** publish verified W&B evaluations; add approved workbook sheets
+without changing historical content; publish compact report/results via the user's
+preferred meaningful branch/PR workflow; back up essential artifacts to a GitHub
+Release and verify fresh-download outer/internal checksums. Then deliver all links
+and disable the completed service/delete its follow-up. No W&B/workbook/Release
+publication has been performed for this PCA study yet. Twelve-hour automation
+remains ACTIVE. Migration artifacts remain preserved; destination verification
+is unresolved. Do not begin a follow-up experiment without new authorization.
+
+**11 December 2026, 18:00 CET — all eighteen fits frozen; assessment started.**
+
+Completed fits18/18 and source selections18/18. The final expanded-input seed44
+PCA fit finished epoch40, and all18 selections were jointly frozen at17:57:15 CET
+before assessment preparation. Joint selection SHA-256:
+`415779801ac064ddcc68f0bc3238be931884233f7679465f920ce18e8d348871`.
+Mission1 assessment is progressing; the17:59:56 snapshot had2/18 models assessed.
+Mission2 assessment preparation/scoring follows automatically and had not started.
+The same sole worker PID3607 is healthy. No new interruption, restart or training
+exception was observed. Preserve the9December reboot/driver-change disclosure.
+Available RAM21.8GiB, disk609.8GiB; RTX2080Ti/driver595.112.07 monitoring responds.
+No frozen source/settings/service changes or duplicate worker were introduced.
+
+Full source-calibration replay now passed all120 grids (11,880 candidate rows),
+all18 checkpoint/rule selections, checkpoint/history/artifact consistency and
+raw/prepared/live/archive/service hashes. Independent CPU inference passed198
+deterministic calibration spots across all18 selected models, maximum absolute
+score difference7.15255737e-06 under unchanged rtol5e-5/atol1e-5. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261211T1659Z.json` and
+`inference-calibration-20261211T1659Z.json` in the same directory. The earlier
+17-fit checks from this heartbeat are retained as `*20261211T1647Z.json`.
+
+Added separate read-only assessment auditors (not part of the frozen runner):
+`scripts/research/verify_pca_assessment_preparation.py`,
+`scripts/research/verify_pca_assessment_inference.py`, and
+`scripts/research/verify_pca_assessment_results.py`.
+Seven tests in `scripts/research/test_pca_assessment_verifiers.py` passed:
+resampling/postprocessing/scope boundaries, pre-freeze read barriers, failed or
+mismatched receipts, and mismatched preparation/calibration audit chains.
+All138 frozen source hashes remain unchanged. The final test receipt is
+`assessment-verifier-tests-20261211-r2.json`; the initial six-test receipt is
+preserved. These tests are not a completed assessment verification.
+
+The new independent pandas-forward-reindex preparation check verified every
+Mission1 assessment value and availability flag:7,364,160 timestamps ×13 channels
+=95,734,080 cells, exact float32 equality including missing values. It also checked
+split-contained600s age limits, feature order, timestamps, annotation masks,
+coverage counts and complete receipts after the joint-selection hash gate.
+Evidence: `assessment-preparation-m1-20261211T1659Z.json` in the same table folder.
+
+Next verification steps, using the research Python and OMP/MKL threads1:
+1. When Mission2 preparation is complete, run the preparation auditor with
+   `--split m2_assessment --output <new verification receipt>`.
+2. Once all18 models for each split have `assessed.json`, run the inference auditor
+   with `--split <m1_assessment or m2_assessment> --calibration-audit <full18 receipt>
+   --preparation-audit <that split receipt> --output <new receipt>`. It independently
+   checks deterministic year/boundary/missing-data spots with source scaling/PCA.
+3. After `computation_complete.json`, run the results auditor with
+   `--calibration-audit <full18 receipt> --preparation-audits <m1> <m2>
+   --inference-audits <m1> <m2> --output <new receipt>`. It checks all36 assessment
+   prediction arrays,864 metric rows, detected/missed IDs, coverage and hash chains.
+   All three auditors require the complete joint freeze; none fits or selects.
+4. Investigate any verification failure without modifying the frozen experiment.
+   Preserve failed receipts/logs. Publish only after all checks pass.
+
+Assessment inference/prediction/metric verification, paired result reporting,
+W&B, academic report, additive approved workbook and fresh-download-verified
+Release backup remain pending. No verified detection results are available yet.
+Twelve-hour follow-up remains ACTIVE; do not disable the service or remove the
+follow-up until verified delivery. Compact audit work stays on
+`codex/pca-transfer-study`, with no GitHub publication this heartbeat. Monitoring
+receipt: `monitoring-20261211T1701Z.json` (internal timestamp records actual check).
+Migration artifacts remain preserved; destination verification is unresolved.
+
+**11 December 2026, 05:44 CET — sixteen fits complete; final seed pair underway.**
+
+Completed fits 16/18 and source selections 16/18. Expanded-input seed43 PCA
+completed since the previous check. Run17, `expanded_short_no_roll_s44_control`,
+is training epoch 27/40, batch 10100/10921; its matched PCA run is last.
+Same sole worker PID3607 remains active with no new interruption or training
+exception. Preserve the9December reboot/driver-change disclosure; there has
+been no further resume. No frozen settings/source were changed.
+Resources: 19.7 GiB available RAM and 612.2 GiB disk free; GPU monitoring
+responds on RTX2080Ti/driver595.112.07. No duplicate or other ESA worker.
+
+Read-only calibration verification passed all104 completed grids (10,296 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261211T0442Z.json`.
+Independent CPU inference verification passed176 deterministic calibration spots
+across all16 selected models; maximum absolute score difference was 7.15255737e-06
+under unchanged rtol5e-5/atol1e-5. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/inference-calibration-20261211T0442Z.json`.
+This covers selected-checkpoint calibration spots only. Full assessment preparation,
+inference, prediction replay and all864 metric/ID checks remain pending.
+
+Neither assessment split is prepared or scored; all18 selections must be jointly
+frozen first. No assessment detection results yet. Twelve-hour follow-up remains
+ACTIVE. Continue the same worker through the final control/PCA pair, then verify
+the joint freeze and both assessments independently before W&B/report/additive
+workbook publication and fresh-download-verified Release backup. Delivery,
+service disable and follow-up removal remain pending. Compact evidence is on
+`codex/pca-transfer-study`; no GitHub publication here. Migration artifacts remain
+preserved; destination verification is unresolved.
+
+**10 December 2026, 17:47 CET — fifteen fits complete; sixteenth progressing.**
+
+Completed fits 15/18 and source selections 15/18. Expanded-input seed43 control
+completed since the previous check; its matched PCA run is now training epoch
+23/40, batch 8500/10921. The final seed44 expanded-input control/PCA pair
+follows. Same sole worker PID3607 remains active with no new interruption or
+training exception. The9December reboot/driver-change disclosure remains required;
+there has been no further resume. No frozen settings/source were changed.
+Resources: 20.0 GiB available RAM and 612.6 GiB disk free; GPU monitoring
+responds on RTX2080Ti/driver595.112.07. No duplicate or other ESA worker.
+
+Read-only calibration verification passed all96 completed grids (9,504 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261210T1644Z.json`.
+Independent CPU inference verification passed165 deterministic calibration spots
+across all15 selected models; maximum absolute score difference was 7.15255737e-06
+under unchanged rtol5e-5/atol1e-5. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/inference-calibration-20261210T1644Z.json`.
+This covers selected-checkpoint calibration spots only. Full assessment preparation,
+inference, prediction replay and all864 metric/ID checks remain pending.
+
+Neither assessment split is prepared or scored; all18 selections must be jointly
+frozen first. No assessment detection results yet. Twelve-hour follow-up remains
+ACTIVE. Continue the same worker through the remaining three fits, then independent
+assessment verification, W&B/report/additive workbook publication and fresh-download-
+verified Release backup before delivery, service disable or follow-up removal.
+Compact evidence is on `codex/pca-transfer-study`; no GitHub publication here.
+Migration artifacts remain preserved; destination verification is unresolved.
+
+**10 December 2026, 05:44 CET — fourteen fits complete; inference spots passed.**
+
+Completed fits 14/18 and source selections 14/18: both first technique families
+and expanded-input seed42 control/PCA. The fifteenth run,
+`expanded_short_no_roll_s43_control`, is training epoch 17/40,
+batch 4700/10921. Continue this control, its matched PCA, then seed44
+control/PCA. Same sole worker PID3607 is active, with no new interruption or
+training exception since the previously documented9December reboot. Preserve
+that reboot/driver-change disclosure. No frozen settings/source were changed.
+Resources: 20.4 GiB available RAM and 613.4 GiB disk free; GPU monitoring
+responds on RTX2080Ti/driver595.112.07. No duplicate or other ESA worker.
+
+Read-only calibration verification passed all88 completed grids (8,712 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261210T0440Z.json`.
+
+Added the separate CPU-only `scripts/research/verify_pca_inference_spots.py`.
+Five synthetic self-check groups passed for anchored windows, overlap averaging
+before channel maximum, imputation/scaling/clipping, discarded-subspace residual,
+and control coordinates. This audit then passed154 deterministic calibration
+spots across all14 selected models, using independent scaling, projection/inverse
+and window aggregation with the frozen model architecture. The fixed tolerance
+was rtol5e-5/atol1e-5; maximum observed absolute difference was 7.15255737e-06.
+No assessment values, labels, fitting, GPU work or parameter selection was used.
+Evidence: `docs/research/tables/pca-transfer-2026-12-05/inference-calibration-20261210T0440Z.json`.
+This verifies selected-checkpoint calibration spots only; it is not full-array
+or assessment inference verification. Extend to remaining completed models;
+assessment preparation/inference/prediction/864-metric/ID checks remain pending.
+
+Neither assessment split is prepared or scored; jointly freeze all18 selections
+first. There are no assessment detection results yet. Twelve-hour follow-up is
+ACTIVE. Continue the same worker; retain every seed/failure. Complete independent
+verification, W&B/report/additive workbook publication and fresh-download-verified
+Release backup before delivery, service disable or follow-up removal. Compact
+evidence is on `codex/pca-transfer-study`; no GitHub publication here. Migration
+artifacts remain preserved; destination verification is unresolved.
+
+**9 December 2026, 17:39 CET — thirteen fits complete; reboot recovery verified.**
+
+Completed fits 13/18 and source selections 13/18: all six short-no-roll fits,
+all six masked-pretraining fits and expanded-input seed42 control. The fourteenth
+run, `expanded_short_no_roll_s42_pca`, is training epoch 7/40,
+batch 1/10921. Expanded-input seeds43/44 control/PCA follow.
+Neither assessment split is prepared or scored; the joint18-selection freeze
+is still pending. No assessment detection results are available.
+
+One host reboot interrupted training. The user journal shows the original
+service stopping at15:27:14 CET, a new boot, and the same enabled service starting
+at15:28:05. Its log records checkpoint resume at15:29:00 for expanded-input seed42
+control, epoch37 batch9500 (last saved progress15:27:06). That fit subsequently
+completed. Current sole worker is PID3607, replacing original PID857597. No
+assistant restart or settings change was made; no training exception was found.
+The reboot initiator/cause is not established by the available user journal.
+Stopped time must not be reported as training time.
+
+Fresh-process frozen source/runtime/service/input checks and all138 archived
+source hashes passed after the reboot. GPU monitoring now responds and reports
+RTX2080Ti, driver595.112.07, 9,908 MiB free at inspection. The earlier kernel was
+595.99.02 with a driver/library mismatch; driver version is not a field in the
+frozen runtime inventory. Thus captured runtime fields match, but do not claim
+an identical underlying driver across the reboot. No driver/package changes
+were performed by this assistant. Preserve this disclosure in final reporting.
+Recovery evidence: `docs/research/tables/pca-transfer-2026-12-05/recovery-20261209T1636Z.json`.
+Resources checked: 18.7 GiB available RAM and 613.5 GiB disk free;
+no duplicate worker or other running ESA service.
+
+Read-only calibration verification passed all80 completed grids (7,920 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261209T1636Z.json`.
+Checkpoint inference spots and assessment verification remain outstanding.
+
+Twelve-hour follow-up remains ACTIVE. Continue the same worker and freeze all18
+selections before assessment. Complete independent preparation/inference/prediction
+and864-metric/ID checks, W&B/report/additive workbook publication and verified
+Release backup before delivery, service disable or follow-up removal. Compact
+evidence is preserved on `codex/pca-transfer-study`; no GitHub publication here.
+Migration artifacts remain preserved; destination verification is unresolved.
+
+**9 December 2026, 05:11 CET — eleven fits complete; twelfth in fine-tuning.**
+
+Completed fits 11/18 and source selections 11/18. Since the previous update,
+masked-pretraining seed44 control completed; its matched PCA run is now in
+fine-tuning at epoch 39/40, batch 8500/10921.
+All six short-no-roll fits and five masked-method fits are complete; the six
+expanded-input fits follow. Original sole worker PID857597 remains active with
+no recorded training failure/restart; no duplicate worker or other running ESA
+service. Resources: 21.5 GiB available RAM and 614.9 GiB free disk.
+No frozen source/settings files were changed; no restart was needed.
+
+Read-only verification passed all 68 completed calibration grids (6,732 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261209T0409Z.json`.
+Checkpoint inference spots and assessment verification remain outstanding.
+The joint 18-selection freeze is pending; neither assessment split is prepared
+or scored, so there are no assessment detection results yet.
+
+The twelve-hour follow-up remains ACTIVE. Compact evidence is recorded on
+`codex/pca-transfer-study` for the eventual substantive pull request; no GitHub
+publication occurred here. Continue the same worker, then jointly freeze all
+selections before assessment. Independent preparation/inference/prediction and
+all 864 metric/ID checks, W&B/report/additive workbook publication and verified
+Release backup remain required before delivery, service disable or removal of
+the follow-up. Migration artifacts remain preserved; destination verification
+is still unresolved.
+
+**8 December 2026, 17:09 CET — ten fits complete; calibration audit passed.**
+
+Completed fits 10/18 and source selections 10/18: all six short-no-roll fits,
+plus control/PCA masked-pretraining fits for seeds 42 and 43. The eleventh run,
+`pretrain_finetune_s44_control`, is in masked pretraining at epoch
+5/40, batch 8600/10921. Original sole worker PID 857597 remains
+active with no recorded training failure/restart; no duplicate worker. Resources:
+20.0 GiB available RAM and 614.7 GiB disk free. No frozen files or
+settings changed; no restart was needed.
+
+Read-only calibration verification passed all 64 completed grids (6,336 candidate
+rows), both selection levels, checkpoint/history and selected-artifact checks,
+source/service/archive hashes and all raw/prepared fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261208T1605Z.json`.
+Checkpoint inference spots and assessment verification remain outstanding.
+All 18 selections must be jointly frozen before either assessment is prepared or
+scored; no assessment results are available yet.
+
+Continue seed 44 masked control/PCA, then six expanded-input fits in the same
+worker. The twelve-hour follow-up remains ACTIVE. Compact evidence and the user's
+GitHub publishing preference are being recorded on `codex/pca-transfer-study`
+for an eventual substantive pull request; no GitHub publication occurred here.
+Full independent assessment preparation/inference/prediction/864-metric/ID checks,
+W&B/report/additive workbook publication and fresh-download-verified Release
+backup remain required before delivery, service disable or follow-up removal.
+Migration artifacts remain preserved; destination verification is still unresolved.
+
+**8 December 2026 — user preference for future GitHub publishing.**
+
+The user asks that future GitHub updates use workflows that can earn GitHub
+Achievements. For authorized publication, prefer substantive feature branches
+and pull requests, with accurate attribution and genuine collaboration when
+applicable. Preserve research quality, frozen artifacts and history; do not
+manufacture activity or co-authorship for badges. Check the current achievement
+guidance when publishing. GitHub awards achievements automatically and does not
+publish exact eligibility criteria, so never promise a particular badge.
+Reference: https://docs.github.com/en/account-and-profile/reference/profile-reference#earning-achievements
+This is a future publishing preference; the ongoing PCA study and its twelve-hour
+status schedule continue unchanged.
+
+**8 December 2026, 05:10 CET — eight fits complete; masked family progressing.**
+
+All six short-no-roll control/PCA fits (seeds42/43/44) and both masked-pretraining
+seed42 fits completed40epochs. Completed fits8/18 and source selections8/18.
+The ninth run, `pretrain_finetune_s43_control`, is in masked pretraining at
+epoch3/40, batch6600/10921. Original sole service PID857597 remains active without
+a recorded training failure/restart; no duplicate worker. Resources checked:
+22 GiB available RAM and615 GiB free disk. No frozen settings/source changed.
+
+Read-only verification passed all56 completed calibration grids (5,544 candidate
+rows), both selection levels, candidate/terminal checkpoint and history checks,
+selected artifact copies, source/service/archive hashes and all raw/prepared
+fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261208T0408Z.json`.
+This covers calibration; checkpoint inference spots and assessment verification
+remain outstanding. Neither assessment split has been prepared/scored, and the
+joint18-selection freeze is pending. No assessment detection results yet.
+
+The12-hour status follow-up remains ACTIVE. Continue the same worker through
+remaining masked and expanded-input runs, then joint freeze and assessment.
+Complete independent preparation/inference/prediction/864-metric/ID checks,
+W&B/report/additive workbook publication and fresh-download-verified Release
+backup before delivery, service disable or removal of the follow-up.
+
+**7 December 2026, 17:11 CET — five fits complete; sixth in final epoch.**
+
+The original sole service remains active, PID857597, with no recorded training
+failure/restart. Completed fits5/18 and final source selections5/18. The sixth
+run, short-no-roll seed44 PCA, is training epoch40/40; its final calibration
+and completion receipt are still pending. Masked pretraining/fine-tuning then
+expanded-input runs follow in the unchanged sequence. No joint selection
+freeze or assessment preparation/inference has occurred.
+
+Read-only calibration verification passed all40 grids (3,960 candidate rows)
+for the five completed fits, including both selection levels, checkpoint/history
+and selected-artifact checks, source/service/archive hashes and all raw/prepared
+fingerprints. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261207T1610Z.json`.
+Checkpoint inference spots and assessment verification remain outstanding.
+Resources checked:22 GiB available RAM,617 GiB free disk; no duplicate worker.
+Twelve-hour follow-up confirmed ACTIVE. The existing worker was left running;
+no frozen source/settings files were changed. Frozen implementation and earlier
+audit evidence are preserved in local Git commit `ae5dde1`.
+
+Continue the same sequence and jointly freeze all18 selections before either
+assessment. Final independent preparation/inference/prediction/864-metric/ID
+verification, W&B/report/workbook publication and fresh-download-verified
+Release backup remain required. Do not claim completion or remove the follow-up.
+
+**7 December 2026, 05:10 CET — four PCA-study fits complete; fifth training.**
+
+The original sole service remains active, PID857597, without a recorded training
+failure/restart. Completed fits4/18 and source selections4/18: short-no-roll
+control/PCA for seeds42 and43. Seed44 control is training epoch18/40.
+The source-only joint freeze is still pending; neither assessment split has
+been prepared or scored. No Mission2 detection result is available.
+Resources:23 GiB available RAM,617 GiB free disk; no duplicate worker.
+
+Incremental read-only verification passed all32 calibration grids (3,168
+candidate rows), both selection levels, candidate/terminal weights and history,
+selected artifact copies, source/service/archive hashes and all32 raw input
+plus prepared fingerprints across the four completed fits. Evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261207T0408Z.json`.
+This receipt does not yet verify checkpoint inference spots or assessment.
+Compact frozen/preparation/preflight receipts are now preserved in that same
+table directory. No frozen scientific files were changed, and the training
+worker was left running. Twelve-hour status automation remains ACTIVE.
+Next: complete seed44 control/PCA, then masked and expanded-input runs in the
+same worker; finish all18 source selections before any assessment. Final
+independent inference, preparation,864-row/ID verification and publication
+remain required before delivery or disabling the service/follow-up.
+
+**6 December 2026, 05:06 CET — PCA study progressing; first fit independently audited.**
+
+The same sole worker remains active (PID857597, started5December16:55:04 CET).
+Short-no-roll seed42 control completed all40epochs; the matched PCA fit is
+training epoch18/40. Completed fits1/18 and final source selections1/18.
+No training interruption/traceback was found. No joint selection freeze or
+assessment preparation/inference has occurred; there are no detection results.
+Resources checked:21 GiB available RAM and655 GiB disk; no duplicate worker.
+
+A separate read-only CPU audit checked the completed fit's eight calibration
+grids (792 candidate rows), duration-cap and tie-breaking rules, earliest-best
+checkpoint selection, selected artifact copies, terminal checkpoint/history,
+finite candidate weights, source/archived-source/service hashes and all raw and
+prepared fingerprints. All passed. It uses independent interval postprocessing
+and ID enumeration with the corrected reference-parity-tested event evaluator.
+This is incremental calibration verification, not full inference/assessment
+verification. Script: `scripts/research/verify_pca_calibration.py`; evidence:
+`docs/research/tables/pca-transfer-2026-12-05/calibration-20261206T0403Z.json`.
+No frozen source/settings files were edited or new training worker launched.
+
+The user changed the requested progress-message interval to **12 hours**.
+Heartbeat `mission-1-pca-transfer-study` was updated in place and is ACTIVE at
+that interval, confirmed from its saved schedule. Continue all18 frozen fits,
+then jointly freeze source selections before either mission's assessment.
+Finish independent inference, preparation, prediction/864-row/ID verification
+and publication before claiming completion or removing the follow-up.
+
+**5 December 2026, 16:55 CET — source-only PCA transfer frozen and running.**
+
+The supervisor requested PCA fitted on Mission 1, a new instance of the existing
+Transformer trained on those components, and unchanged PCA/model application
+to Mission 2. The user explicitly approved **"Continue on the current machine
+after input verification"**. This overrides the migration training restriction
+for this study only. The destination copy remains unverified; preserve its
+artifacts and regenerate the transfer manifest immediately before any copy.
+Read `docs/research/pca-transfer-protocol-2026-12-05.md` and the literature/rationale
+in `docs/research/mission1-mission2-pca-plan-2026-12-05.md`.
+
+The implemented design has 18 fresh Mission 1 fits: three techniques, seeds
+42/43/44, matched no-PCA/PCA arms. Preserve the historical ordered 10/13-input
+map. Fit scaler/PCA/model and alarm rules only on Mission 1 (train2000–2005,
+calibrate2006); jointly freeze all18 selections before assessment of Mission1
+2007–2013 and Mission2 October2001–June2003. No target fitting, normalization,
+threshold tuning or new map. Inverse PCA reconstruction is scored in original
+scaled channels, preserving discarded-space residual. Full expected output is
+864 metric rows across both definitions/scopes and annual/pooled periods.
+
+All224 thesis tests passed (22.589 seconds). All32 selected raw fingerprints
+match the original extraction receipt. Independent full preparation verified
+6,312,960 training and1,051,200 calibration rows, exclusions, source medians/IQRs,
+nominal windows and PCA covariance eigenspaces. Base10→4 components retains
+96.2766% variance; expanded13→5 retains97.3733%. These are compression statistics,
+not detection results. Six full-batch actual GPU configurations passed finite
+forward/backward and bitwise resume tests; runtime inventory remained stable
+after AdamW. Hardware is RTX2080Ti, PyTorch2.6.0+cu124. NVML reports a driver/library
+mismatch but tested CUDA computation works; no driver/package changes were made.
+A first independent-verifier attempt failed on its timezone comparison, fixed
+before freeze; preserve `preparation-verification-attempt1.log` as provenance.
+
+Study output: `results_longrun/pca_transfer_20261205_v1`; intended sole service:
+`esa-pca-transfer.service`; log:
+`/home/k_faz/project-backups/run-logs/pca-transfer-20261205.log`.
+The source/settings/runtime/service/input freeze passed for all138 source files
+and18 jobs. The sole service started at16:55:04 CET, PID857597, and logged
+first-run `short_no_roll_s42_control` epoch1/40, batch100/10921 at16:55:19.
+Completed fits0/18, selections0/18; no assessment or detection results yet.
+Prelaunch resources:23 GiB available RAM,656 GiB free disk, no experiment worker;
+actual CUDA checks passed. Historical services remain unchanged. Preserve all
+frozen files; resume only this same service after cause/resource/fingerprint checks.
+Heartbeat `mission-1-pca-transfer-study` was initially ACTIVE every3hours in this chat,
+including healthy status. Initial automation call lacked the destination and
+created nothing; the corrected thread-directed call succeeded.
+
+Continue independent calibration, inference, prediction/864-metric/ID checks
+before W&B, academic report, additive workbook, compact Git results and essential
+GitHub Release backup with fresh-download checksums. Report all seeds/failures.
+Disclose the unstable anonymized target-informed mapping, source-only learning
+conditional on that map, benchmark reuse/six target anomalies, additional compute,
+changed representation/preparation/calibration and score coverage. Do not claim
+robust generalization. Dynamic PCA/CORAL/kernel PCA/TS2Vec were reviewed, not run.
+
 **1 December 2026, 03:45 CET — Mission 1 to Mission 2 calibration-control/adaptation study verified and published.**
 All nine existing Mission 1 context-arm sources completed the frozen-weight recalibration (B) and limited adaptation (C) comparison. The 18 B/C selections were jointly frozen before assessment. An independent replay confirmed all 18 prediction arrays, all 288 corrected metric rows, and detected/missed event-ID sets for both scopes, both event definitions and annual/pooled periods. The 18 W&B runs are finished and their 288 × 13 numeric metrics match the independent table. Results: `docs/research/transfer-adaptation-results-2026-11-29.md`; compact tables and receipts: `docs/research/tables/transfer-adaptation-2026-11-29/`. Additive workbook copy (historical sheets verified unchanged): `outputs/transfer-adaptation-20261201/ESA_thesis_results_full_and_historical_20261201.xlsx`. W&B group: https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/groups/mission1-mission2-limited-adaptation-20261129-v1. GitHub Release backup: https://github.com/kamyarfaz/ESA-ADB/releases/tag/transfer-adaptation-20261129-v1 (fresh-download outer and internal SHA-256 checks passed). Compact results committed as `52c73de` on `main`. The completed service is now inactive and disabled; its unit file and results remain preserved.
 

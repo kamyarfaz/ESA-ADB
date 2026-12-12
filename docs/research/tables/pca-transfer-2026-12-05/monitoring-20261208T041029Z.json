@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-08T04:10:29.503944+00:00",
+  "service": "MainPID=857597\nExecMainStartTimestamp=Sat 2026-12-05 16:55:04 CET\nExecMainStatus=0\nMemoryCurrent=2884087808\nActiveState=active\nSubState=running\n",
+  "current": {
+    "job": "pretrain_finetune_s43_control",
+    "epoch": 3,
+    "batch": 6600,
+    "batches_per_epoch": 10921
+  },
+  "log_tail": [
+    "[2026-12-08 05:10:17] pretrain_finetune_s43_control epoch 3/40 batch 6300/10921 loss 0.0251035",
+    "[2026-12-08 05:10:21] pretrain_finetune_s43_control epoch 3/40 batch 6400/10921 loss 0.0261839",
+    "[2026-12-08 05:10:24] pretrain_finetune_s43_control epoch 3/40 batch 6500/10921 loss 0.0266558",
+    "[2026-12-08 05:10:27] pretrain_finetune_s43_control epoch 3/40 batch 6600/10921 loss 0.025522"
+  ],
+  "completed_fits": 8,
+  "completed_selections": 8,
+  "joint_selection_frozen": false,
+  "assessment_prepared": false,
+  "calibration_audit_sha256": "32362c2d084782ad0169d9cb650badb457a3697f930a3225c749a8df87b0a745",
+  "audit_grids": 56,
+  "audit_candidate_rows": 5544,
+  "automation_id": "mission-1-pca-transfer-study",
+  "status_interval_hours": 12
+}

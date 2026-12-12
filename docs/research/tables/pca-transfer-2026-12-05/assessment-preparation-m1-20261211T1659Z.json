@@ -1,0 +1,98 @@
+{
+  "checked_at_utc": "2026-12-11T16:58:01.737964+00:00",
+  "passed": true,
+  "split": "m1_assessment",
+  "mission": 1,
+  "bounds": [
+    "2007-01-01",
+    "2014-01-01"
+  ],
+  "rows": 7364160,
+  "channels": 13,
+  "checked_cells": 95734080,
+  "records": [
+    {
+      "channel": "channel_40",
+      "checked_rows": 7364160,
+      "available_rows": 7362646
+    },
+    {
+      "channel": "channel_41",
+      "checked_rows": 7364160,
+      "available_rows": 7364159
+    },
+    {
+      "channel": "channel_42",
+      "checked_rows": 7364160,
+      "available_rows": 7364159
+    },
+    {
+      "channel": "channel_43",
+      "checked_rows": 7364160,
+      "available_rows": 7364159
+    },
+    {
+      "channel": "channel_44",
+      "checked_rows": 7364160,
+      "available_rows": 7364159
+    },
+    {
+      "channel": "channel_45",
+      "checked_rows": 7364160,
+      "available_rows": 7364159
+    },
+    {
+      "channel": "channel_46",
+      "checked_rows": 7364160,
+      "available_rows": 7364159
+    },
+    {
+      "channel": "channel_47",
+      "checked_rows": 7364160,
+      "available_rows": 7362682
+    },
+    {
+      "channel": "channel_33",
+      "checked_rows": 7364160,
+      "available_rows": 7362646
+    },
+    {
+      "channel": "channel_49",
+      "checked_rows": 7364160,
+      "available_rows": 7362682
+    },
+    {
+      "channel": "channel_14",
+      "checked_rows": 7364160,
+      "available_rows": 7362646
+    },
+    {
+      "channel": "channel_21",
+      "checked_rows": 7364160,
+      "available_rows": 7362646
+    },
+    {
+      "channel": "channel_29",
+      "checked_rows": 7364160,
+      "available_rows": 7362646
+    }
+  ],
+  "files": {
+    "values.npy": "aa50ed0f3b54ac92ac4508dd45e475a80e129367e14cc25c1fb17d498651433f",
+    "excluded_columns.npy": "de2fc4d0fe12b512a30278135dccf321a98a25858608adc8c3c51dada2678e17",
+    "times.npy": "c71b96dfe422a903ccc2ac6e0d86e14c36d583e8a9954aa8953520193b3064c9",
+    "all_annotations.npy": "7b4effa42c2edcb14277225f7cb2f534707bc44986c568e05390bfa14d81d6c3",
+    "metadata.json": "87c6e9b6aa77ae1fa3ff94fc1caca057e97abfbec53a5d89b3e283ced46b639d"
+  },
+  "preparation_receipt_sha256": "30146d7fb45719966c78961d1faf9b0cae8788c17b26afec744b8dcc07274569",
+  "protocol_sha256": "40250327f4eb01ddcab25b6903b3116e13df1452f4a7e28f9dca0166aba782f3",
+  "joint_selection_sha256": "415779801ac064ddcc68f0bc3238be931884233f7679465f920ce18e8d348871",
+  "joint_selection_count": 18,
+  "verifier_sha256": "9171f774da2d0ea60b2cf25a8429b1ffc9d899f2a59092ad1768866365ec82cf",
+  "self_checks": [
+    "split boundaries and no future fill",
+    "exact600s age boundary",
+    "observed nonfinite values remain unavailable"
+  ],
+  "scope": "Every prepared assessment value, availability flag and timestamp; no input creation or fitting"
+}

@@ -1,0 +1,35 @@
+{
+  "verified": true,
+  "checked_at_utc": "2026-12-12T05:00:31.045691+00:00",
+  "fresh_download_directory": "/home/k_faz/project-backups/pca-transfer-20261205-v1/fresh-publication-download-20261212",
+  "assets": [
+    {
+      "name": "release-verification.json",
+      "sha256": "c3ea50179db68f45043cf80f21c5bbdb50a9fbeaad61bfb4c6bff94b502990ca"
+    },
+    {
+      "name": "delivery-integrity-20261212.json",
+      "sha256": "f1e8f795a52ca228f3ca188621f240794b9b102e3d17f31e68fbdc569e33af5e"
+    },
+    {
+      "name": "github-publication-verification.json",
+      "sha256": "54d5ccac657d61b16226d5f476342451761c4ceb6dd75d4786d62c29b9d6cecd"
+    },
+    {
+      "name": "wandb-cloud-verification.json",
+      "sha256": "e846bcf57a090c60cd63aeb46ad39174c528ec00165f7c535fbb1cd77c20fb96"
+    },
+    {
+      "name": "workbook-delivery-checks-20261212.json",
+      "sha256": "401046d0d338cbcdd44559e2f27ddf9b8e4cdd23009e2a7fdd0f446b8add0cf0"
+    },
+    {
+      "name": "pca-transfer-results-2026-12-12.md",
+      "sha256": "42b43c02dc09df844de251f9702c8ca0e4eb0a534b02aebc9825b177c269c8c7"
+    },
+    {
+      "name": "ESA_thesis_results_full_and_historical_20261212.xlsx",
+      "sha256": "92bd1c9d8814109c41ece31b8c1df9ccdcb8b527e98dec7f7b32d2b24e7e9d87"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-12-12T04:51:32.285103+00:00",
+  "file": "outputs/pca-transfer-20261212/ESA_thesis_results_full_and_historical_20261212.xlsx",
+  "sha256": "92bd1c9d8814109c41ece31b8c1df9ccdcb8b527e98dec7f7b32d2b24e7e9d87",
+  "source_file": "outputs/transfer-adaptation-20261201/ESA_thesis_results_full_and_historical_20261201.xlsx",
+  "source_sha256": "3f89917c70fd4d3e953d315e0ee630d8000139085ea1c387e9d3ac79600e047b",
+  "historical_sheets_preserved": 7,
+  "historical_values_formulas_types_styles_unchanged": true,
+  "detail_scope_metric_rows": 864,
+  "pooled_scope_metric_rows": 144,
+  "paired_rows": 72,
+  "paired_cached_values_match": true,
+  "formula_errors": 0,
+  "visual_previews_inspected": true
+}

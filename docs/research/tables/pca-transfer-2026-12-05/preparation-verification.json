@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "splits": [
+    {
+      "split": "m1_train",
+      "rows": 6312960,
+      "channels": 13,
+      "all_rows_checked": true
+    },
+    {
+      "split": "m1_calibration",
+      "rows": 1051200,
+      "channels": 13,
+      "all_rows_checked": true
+    }
+  ],
+  "projections": [
+    {
+      "panel": "base",
+      "fit_rows": 5615090,
+      "components": 4,
+      "retained_variance": 0.9627655861313469,
+      "nominal_windows": 349462,
+      "sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2"
+    },
+    {
+      "panel": "expanded",
+      "fit_rows": 5615036,
+      "components": 5,
+      "retained_variance": 0.9737330700213347,
+      "nominal_windows": 349459,
+      "sha256": "8d4589b2d874b61bc1776c4d6d9a7b5a58828da65c64e08360fc6a10c2571f82"
+    }
+  ],
+  "preparation_sha256": "6fdf4865ad001693aa5eaa0f700af6ffc25bd1768417512f4dcb9a8a42610b88",
+  "verifier_sha256": "11eef85232067ecd9dd99a38c7723fca75bef1a1810a9ac0ca5f9693e4fc34b8",
+  "assessment_used": false,
+  "scope": "Full selected-input fingerprints, all prepared rows, masks and PCA eigenspaces; not full-project migration"
+}

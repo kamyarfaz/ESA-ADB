@@ -1,0 +1,46 @@
+{
+  "checked_at_utc": "2026-12-08T16:09:12.963647+00:00",
+  "checked_at_local": "2026-12-08T17:09:12.963647+01:00",
+  "timezone": "Europe/Rome",
+  "service": "MainPID=857597\nNRestarts=0\nExecMainStartTimestamp=Sat 2026-12-05 16:55:04 CET\nExecMainStatus=0\nMemoryCurrent=3010723840\nActiveState=active\nSubState=running\n",
+  "current": {
+    "job": "pretrain_finetune_s44_control",
+    "epoch": 5,
+    "batch": 8600,
+    "batches_per_epoch": 10921,
+    "log_timestamp": "2026-12-08 17:09:11"
+  },
+  "log_tail": [
+    "[2026-12-08 17:09:01] pretrain_finetune_s44_control epoch 5/40 batch 8300/10921 loss 0.0247805",
+    "[2026-12-08 17:09:04] pretrain_finetune_s44_control epoch 5/40 batch 8400/10921 loss 0.0255252",
+    "[2026-12-08 17:09:08] pretrain_finetune_s44_control epoch 5/40 batch 8500/10921 loss 0.0247882",
+    "[2026-12-08 17:09:11] pretrain_finetune_s44_control epoch 5/40 batch 8600/10921 loss 0.0264625"
+  ],
+  "completed_fits": 10,
+  "completed_selections": 10,
+  "joint_selection_frozen": false,
+  "assessment_prepared": false,
+  "calibration_audit_sha256": "43e8d8869c622038f670029af8379773471645fb917b331dda4f5da37c2f3691",
+  "audit_grids": 64,
+  "audit_candidate_rows": 6336,
+  "matching_workers": [
+    {
+      "pid": 857597,
+      "argv": [
+        "/home/k_faz/miniforge3/envs/esa-thesis/bin/python",
+        "-u",
+        "-m",
+        "esa_thesis.pca_transfer_study",
+        "run"
+      ]
+    }
+  ],
+  "available_ram_kib": 20991816,
+  "disk_free_bytes": 659993645056,
+  "failure_log_matches": [],
+  "automation_id": "mission-1-pca-transfer-study",
+  "automation_status": "ACTIVE",
+  "automation_rrule": "FREQ=HOURLY;INTERVAL=12",
+  "status_interval_hours": 12,
+  "git_branch": "codex/pca-transfer-study"
+}

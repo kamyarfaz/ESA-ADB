@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-07T16:11:37.446796+00:00",
+  "service": "MainPID=857597\nExecMainStartTimestamp=Sat 2026-12-05 16:55:04 CET\nExecMainStatus=0\nMemoryCurrent=2874302464\nActiveState=active\nSubState=running\n",
+  "log_tail": [
+    "[2026-12-07 17:11:17] short_no_roll_s44_pca epoch 40/40 batch 3100/10921 loss 1.22953",
+    "[2026-12-07 17:11:23] short_no_roll_s44_pca epoch 40/40 batch 3200/10921 loss 1.4182",
+    "[2026-12-07 17:11:29] short_no_roll_s44_pca epoch 40/40 batch 3300/10921 loss 0.944257",
+    "[2026-12-07 17:11:35] short_no_roll_s44_pca epoch 40/40 batch 3400/10921 loss 0.633287"
+  ],
+  "completed_fits": 5,
+  "completed_selections": 5,
+  "joint_selection_frozen": false,
+  "assessment_prepared": false,
+  "calibration_audit_sha256": "1047e6e522d92c125502f168d7d2cd7f157c12f1b2cf33cfc471ca6998adab47",
+  "audit_grids": 40,
+  "audit_candidate_rows": 3960,
+  "automation_id": "mission-1-pca-transfer-study",
+  "status_interval_hours": 12
+}

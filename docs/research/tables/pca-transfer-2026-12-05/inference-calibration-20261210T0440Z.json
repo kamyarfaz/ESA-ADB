@@ -1,0 +1,2745 @@
+{
+  "checked_at_utc": "2026-12-10T04:43:25.381113+00:00",
+  "passed": true,
+  "scope": "Selected completed models; Mission1 2006 calibration inference spots only",
+  "calibration_audit_sha256": "92db2e51a0e9d4486f7303d3ab9b8461d3899b971ffd44fb53360e24ded165c7",
+  "protocol_sha256": "40250327f4eb01ddcab25b6903b3116e13df1452f4a7e28f9dca0166aba782f3",
+  "verifier_sha256": "2496a4c1542a5e42fdbba8e6419a68c7c91e71aa21676924a77f49ff88bf00bc",
+  "completed_models": 14,
+  "spot_count": 154,
+  "window_count": 588,
+  "rtol": 5e-05,
+  "atol": 1e-05,
+  "self_checks": [
+    "anchored final window, no duplicate anchor, short split rejection",
+    "overlap average precedes channel maximum; endpoint coverage",
+    "source-median imputation and source scaling/clipping",
+    "inverse PCA retains physical discarded-subspace residual",
+    "control coordinates remain physical"
+  ],
+  "reports": [
+    {
+      "job": {
+        "name": "short_no_roll_s42_control",
+        "method": "short_no_roll",
+        "seed": 42,
+        "arm": "control",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "218876d610f5582fee910359d7d2f9f3928737bd3f6f4e49545ce2701aad8c87",
+      "calibration_score_sha256": "5bfce378d5a8f5f375c124fa82a4db090f7f8398aedd42494bf2ecd78fcc3113",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 5,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 3.7002434730529785,
+          "independent_cpu_score": 3.700242519378662,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 0.00019501217365264892,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 3.7002434730529785,
+          "independent_cpu_score": 3.700242519378662,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 0.00019501217365264892,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 1.86427903175354,
+          "independent_cpu_score": 1.8642785549163818,
+          "absolute_difference": 4.76837158203125e-07,
+          "tolerance": 0.000103213951587677,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.4859052002429962,
+          "independent_cpu_score": 0.48590511083602905,
+          "absolute_difference": 8.940696716308594e-08,
+          "tolerance": 3.4295260012149814e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.10087932646274567,
+          "independent_cpu_score": 0.10087932646274567,
+          "absolute_difference": 0.0,
+          "tolerance": 1.5043966323137285e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.49604010581970215,
+          "independent_cpu_score": 0.49604010581970215,
+          "absolute_difference": 0.0,
+          "tolerance": 3.480200529098511e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.09889954328536987,
+          "independent_cpu_score": 0.09889953583478928,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.4944977164268495e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.09109435975551605,
+          "independent_cpu_score": 0.09109435975551605,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4554717987775804e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.12363840639591217,
+          "independent_cpu_score": 0.12363843619823456,
+          "absolute_difference": 2.9802322387695312e-08,
+          "tolerance": 1.618192031979561e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.08229091763496399,
+          "independent_cpu_score": 0.08229093253612518,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.4114545881748201e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.08218637853860855,
+          "independent_cpu_score": 0.08218638598918915,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.4109318926930428e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s42_pca",
+        "method": "short_no_roll",
+        "seed": 42,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "e2d46df392a6ee64d3d463c726af8745e5c9f53d129e93c73416bd80ff5dce86",
+      "calibration_score_sha256": "b9f735e4ad12534ee54a7859d258bd379be00cafb9ac8211572393229a34fd81",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 10,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 4.457528114318848,
+          "independent_cpu_score": 4.457528114318848,
+          "absolute_difference": 0.0,
+          "tolerance": 0.0002328764057159424,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 4.457528114318848,
+          "independent_cpu_score": 4.457528114318848,
+          "absolute_difference": 0.0,
+          "tolerance": 0.0002328764057159424,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 2.2656166553497314,
+          "independent_cpu_score": 2.2656166553497314,
+          "absolute_difference": 0.0,
+          "tolerance": 0.0001232808327674866,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.6201338768005371,
+          "independent_cpu_score": 0.6201339364051819,
+          "absolute_difference": 5.960464477539063e-08,
+          "tolerance": 4.1006693840026856e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.07204720377922058,
+          "independent_cpu_score": 0.07204720377922058,
+          "absolute_difference": 0.0,
+          "tolerance": 1.360236018896103e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.9308390021324158,
+          "independent_cpu_score": 0.9308391809463501,
+          "absolute_difference": 1.7881393432617188e-07,
+          "tolerance": 5.654195010662079e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.06958037614822388,
+          "independent_cpu_score": 0.06958037614822388,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3479018807411196e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.30839383602142334,
+          "independent_cpu_score": 0.30839359760284424,
+          "absolute_difference": 2.384185791015625e-07,
+          "tolerance": 2.541969180107117e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.08839965611696243,
+          "independent_cpu_score": 0.08839965611696243,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4419982805848123e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.06840328872203827,
+          "independent_cpu_score": 0.06840328872203827,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3420164436101915e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.07247836887836456,
+          "independent_cpu_score": 0.07247835397720337,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.3623918443918229e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s43_control",
+        "method": "short_no_roll",
+        "seed": 43,
+        "arm": "control",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "c1bb3e66dc61c9a0e1b69cbb8e2454c20dcf90ac90469da398fd3ad8c1519312",
+      "calibration_score_sha256": "779f0148bf6cf5ff36fb2115afb0fd036ea378deb33355fa13df7649c508f797",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 5,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 8.248519897460938,
+          "independent_cpu_score": 8.248517990112305,
+          "absolute_difference": 1.9073486328125e-06,
+          "tolerance": 0.00042242599487304694,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 8.248519897460938,
+          "independent_cpu_score": 8.248517990112305,
+          "absolute_difference": 1.9073486328125e-06,
+          "tolerance": 0.00042242599487304694,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 4.146949291229248,
+          "independent_cpu_score": 4.146948337554932,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 0.0002173474645614624,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 1.072352647781372,
+          "independent_cpu_score": 1.072352409362793,
+          "absolute_difference": 2.384185791015625e-07,
+          "tolerance": 6.361763238906861e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.1321025788784027,
+          "independent_cpu_score": 0.1321025788784027,
+          "absolute_difference": 0.0,
+          "tolerance": 1.6605128943920138e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.5868967771530151,
+          "independent_cpu_score": 0.5868968367576599,
+          "absolute_difference": 5.960464477539063e-08,
+          "tolerance": 3.9344838857650756e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.09434159100055695,
+          "independent_cpu_score": 0.09434159845113754,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.4717079550027849e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.09971700608730316,
+          "independent_cpu_score": 0.09971700608730316,
+          "absolute_difference": 0.0,
+          "tolerance": 1.498585030436516e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.1447199434041977,
+          "independent_cpu_score": 0.1447199434041977,
+          "absolute_difference": 0.0,
+          "tolerance": 1.7235997170209886e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.11552277952432632,
+          "independent_cpu_score": 0.11552278697490692,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.5776138976216317e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.11978928744792938,
+          "independent_cpu_score": 0.11978930234909058,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.598946437239647e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s43_pca",
+        "method": "short_no_roll",
+        "seed": 43,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "aa6db085b2da189966e21e198413f8b4dddccec1781011b14412eae6068d62a7",
+      "calibration_score_sha256": "29932f813973c0bf96422cbbc36b83ecda2ae209803b226a1057e55ec8bd3566",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 5,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 0.09876593947410583,
+          "independent_cpu_score": 0.09876591712236404,
+          "absolute_difference": 2.2351741790771484e-08,
+          "tolerance": 1.4938296973705293e-05,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 0.09876593947410583,
+          "independent_cpu_score": 0.09876591712236404,
+          "absolute_difference": 2.2351741790771484e-08,
+          "tolerance": 1.4938296973705293e-05,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 0.08890773355960846,
+          "independent_cpu_score": 0.08890771865844727,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.4445386677980425e-05,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.08284244686365128,
+          "independent_cpu_score": 0.08284244686365128,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4142122343182566e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.0800299197435379,
+          "independent_cpu_score": 0.0800299197435379,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4001495987176897e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 1.0699939727783203,
+          "independent_cpu_score": 1.0699940919876099,
+          "absolute_difference": 1.1920928955078125e-07,
+          "tolerance": 6.349969863891602e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.06696413457393646,
+          "independent_cpu_score": 0.06696413457393646,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3348206728696824e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.07015569508075714,
+          "independent_cpu_score": 0.07015569508075714,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3507784754037858e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.12339811772108078,
+          "independent_cpu_score": 0.12339811772108078,
+          "absolute_difference": 0.0,
+          "tolerance": 1.616990588605404e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.07879377156496048,
+          "independent_cpu_score": 0.07879377156496048,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3939688578248026e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.07999421656131744,
+          "independent_cpu_score": 0.07999421656131744,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3999710828065874e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s44_control",
+        "method": "short_no_roll",
+        "seed": 44,
+        "arm": "control",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "121e6bd02ba287b9067c3360a7c6ec333ae7303afa3e7b7c8f67908515425d87",
+      "calibration_score_sha256": "722af228be41bf0d9a066751fb750340b7a686213b50e908c7a566de6f7a2467",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 20,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 4.015813827514648,
+          "independent_cpu_score": 4.015813827514648,
+          "absolute_difference": 0.0,
+          "tolerance": 0.00021079069137573244,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 4.015813827514648,
+          "independent_cpu_score": 4.015813827514648,
+          "absolute_difference": 0.0,
+          "tolerance": 0.00021079069137573244,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 2.0133981704711914,
+          "independent_cpu_score": 2.0133981704711914,
+          "absolute_difference": 0.0,
+          "tolerance": 0.00011066990852355957,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.5120837092399597,
+          "independent_cpu_score": 0.5120837092399597,
+          "absolute_difference": 0.0,
+          "tolerance": 3.5604185461997986e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.07376416772603989,
+          "independent_cpu_score": 0.07376416772603989,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3688208386301995e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.6450571417808533,
+          "independent_cpu_score": 0.6450571417808533,
+          "absolute_difference": 0.0,
+          "tolerance": 4.2252857089042664e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.06631483882665634,
+          "independent_cpu_score": 0.06631484627723694,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.3315741941332818e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.07066401839256287,
+          "independent_cpu_score": 0.07066401839256287,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3533200919628144e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.0927542969584465,
+          "independent_cpu_score": 0.0927542969584465,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4637714847922327e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.06617848575115204,
+          "independent_cpu_score": 0.06617848575115204,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3308924287557602e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.06844209134578705,
+          "independent_cpu_score": 0.06844209879636765,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.3422104567289353e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "short_no_roll_s44_pca",
+        "method": "short_no_roll",
+        "seed": 44,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "61e4401d1036cc9cfc30112fa6fb542ebce794fe6c488670f250ae94e66f043d",
+      "calibration_score_sha256": "994d3bf34c4ce40dcd8494553b2b8a72be09064e78acac0a1018efc62b6279a3",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 5,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 2.001105308532715,
+          "independent_cpu_score": 2.0011045932769775,
+          "absolute_difference": 7.152557373046875e-07,
+          "tolerance": 0.00011005526542663575,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 2.001105308532715,
+          "independent_cpu_score": 2.0011045932769775,
+          "absolute_difference": 7.152557373046875e-07,
+          "tolerance": 0.00011005526542663575,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 1.0357351303100586,
+          "independent_cpu_score": 1.03573477268219,
+          "absolute_difference": 3.5762786865234375e-07,
+          "tolerance": 6.178675651550293e-05,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.318984717130661,
+          "independent_cpu_score": 0.31898462772369385,
+          "absolute_difference": 8.940696716308594e-08,
+          "tolerance": 2.5949235856533053e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.08981090784072876,
+          "independent_cpu_score": 0.08981091529130936,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.449054539203644e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 1.525649070739746,
+          "independent_cpu_score": 1.5256491899490356,
+          "absolute_difference": 1.1920928955078125e-07,
+          "tolerance": 8.62824535369873e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.07767395675182343,
+          "independent_cpu_score": 0.07767395675182343,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3883697837591172e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.19505266845226288,
+          "independent_cpu_score": 0.19505265355110168,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.9752633422613145e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.11720897257328033,
+          "independent_cpu_score": 0.11720900982618332,
+          "absolute_difference": 3.725290298461914e-08,
+          "tolerance": 1.5860448628664018e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.07753945887088776,
+          "independent_cpu_score": 0.07753945887088776,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3876972943544389e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.08063886314630508,
+          "independent_cpu_score": 0.08063886314630508,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4031943157315256e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s42_control",
+        "method": "pretrain_finetune",
+        "seed": 42,
+        "arm": "control",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "1cc84258ac3122f689130d9e3db7ca12df637367a00fc547b79f29202aa684d0",
+      "calibration_score_sha256": "6552e0c16e3e46079edb4b3d75be9919f0f24167ec72463f664872e9c5239c63",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 25,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 6.690374374389648,
+          "independent_cpu_score": 6.690373420715332,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 0.00034451871871948246,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 6.690374374389648,
+          "independent_cpu_score": 6.690373420715332,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 0.00034451871871948246,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 3.4039008617401123,
+          "independent_cpu_score": 3.403900384902954,
+          "absolute_difference": 4.76837158203125e-07,
+          "tolerance": 0.00018019504308700563,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.9540231227874756,
+          "independent_cpu_score": 0.954023003578186,
+          "absolute_difference": 1.1920928955078125e-07,
+          "tolerance": 5.770115613937378e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.1316249668598175,
+          "independent_cpu_score": 0.1316249668598175,
+          "absolute_difference": 0.0,
+          "tolerance": 1.6581248342990875e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 1.4389069080352783,
+          "independent_cpu_score": 1.4389069080352783,
+          "absolute_difference": 0.0,
+          "tolerance": 8.194534540176391e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.10060916095972061,
+          "independent_cpu_score": 0.10060916841030121,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.5030458047986032e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.10363525152206421,
+          "independent_cpu_score": 0.10363525152206421,
+          "absolute_difference": 0.0,
+          "tolerance": 1.5181762576103212e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.17335796356201172,
+          "independent_cpu_score": 0.17335794866085052,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.866789817810059e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.09283649921417236,
+          "independent_cpu_score": 0.09283650666475296,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.464182496070862e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.09559573978185654,
+          "independent_cpu_score": 0.09559574723243713,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.4779786989092828e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s42_pca",
+        "method": "pretrain_finetune",
+        "seed": 42,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "99da5730fd15c95148cede73a465e575e628fb9a3cbe84f129680a4f9dae49eb",
+      "calibration_score_sha256": "c2715887f42a98f86c1b3273e82b7380b9ed00b28e80412796a9b12837337d3d",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 30,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 3.2707619667053223,
+          "independent_cpu_score": 3.270761013031006,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 0.0001735380983352661,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 3.2707619667053223,
+          "independent_cpu_score": 3.270761013031006,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 0.0001735380983352661,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 1.6669875383377075,
+          "independent_cpu_score": 1.6669870615005493,
+          "absolute_difference": 4.76837158203125e-07,
+          "tolerance": 9.334937691688537e-05,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.46550294756889343,
+          "independent_cpu_score": 0.4655028283596039,
+          "absolute_difference": 1.1920928955078125e-07,
+          "tolerance": 3.3275147378444676e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.06861153990030289,
+          "independent_cpu_score": 0.0686114951968193,
+          "absolute_difference": 4.470348358154297e-08,
+          "tolerance": 1.3430576995015145e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.9632400274276733,
+          "independent_cpu_score": 0.9632402062416077,
+          "absolute_difference": 1.7881393432617188e-07,
+          "tolerance": 5.816200137138367e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.0651790201663971,
+          "independent_cpu_score": 0.0651790201663971,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3258951008319856e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.5002384185791016,
+          "independent_cpu_score": 0.5002386569976807,
+          "absolute_difference": 2.384185791015625e-07,
+          "tolerance": 3.501192092895508e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.12392820417881012,
+          "independent_cpu_score": 0.12392820417881012,
+          "absolute_difference": 0.0,
+          "tolerance": 1.6196410208940508e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.07079678028821945,
+          "independent_cpu_score": 0.07079678773880005,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.3539839014410973e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.07545337080955505,
+          "independent_cpu_score": 0.07545337080955505,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3772668540477755e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s43_control",
+        "method": "pretrain_finetune",
+        "seed": 43,
+        "arm": "control",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "3acf9fbcf3ea16c6f2f278f12f7401600f5927ae4bc961159fe3a59bbd3729b0",
+      "calibration_score_sha256": "42087679ed02f86a83ec877686eb8f2e7756fb124d7a192a0dcbaaba916523b8",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 25,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 7.115865230560303,
+          "independent_cpu_score": 7.115865707397461,
+          "absolute_difference": 4.76837158203125e-07,
+          "tolerance": 0.00036579326152801517,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 7.115865230560303,
+          "independent_cpu_score": 7.115865707397461,
+          "absolute_difference": 4.76837158203125e-07,
+          "tolerance": 0.00036579326152801517,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 3.577631950378418,
+          "independent_cpu_score": 3.577632188796997,
+          "absolute_difference": 2.384185791015625e-07,
+          "tolerance": 0.0001888815975189209,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.9282224178314209,
+          "independent_cpu_score": 0.9282224178314209,
+          "absolute_difference": 0.0,
+          "tolerance": 5.6411120891571045e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.08611079305410385,
+          "independent_cpu_score": 0.08611078560352325,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.4305539652705194e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.881203293800354,
+          "independent_cpu_score": 0.881203293800354,
+          "absolute_difference": 0.0,
+          "tolerance": 5.40601646900177e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.08568289875984192,
+          "independent_cpu_score": 0.08568289875984192,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4284144937992097e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.08238372206687927,
+          "independent_cpu_score": 0.08238372951745987,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.4119186103343964e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.12890714406967163,
+          "independent_cpu_score": 0.12890715897083282,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.6445357203483585e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.07791118323802948,
+          "independent_cpu_score": 0.07791118323802948,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3895559161901475e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.08039811253547668,
+          "independent_cpu_score": 0.08039811253547668,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4019905626773835e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s43_pca",
+        "method": "pretrain_finetune",
+        "seed": 43,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "89c285604dad5747ee0d91976bd66ad3cf48997299f39977efaa287e3257dec7",
+      "calibration_score_sha256": "5501bce1bd19b55f020bc3a81f29378f3c0cf92c05c2016b5dd23810b6ef0f16",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 30,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 4.565057277679443,
+          "independent_cpu_score": 4.565057754516602,
+          "absolute_difference": 4.76837158203125e-07,
+          "tolerance": 0.00023825286388397217,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 4.565057277679443,
+          "independent_cpu_score": 4.565057754516602,
+          "absolute_difference": 4.76837158203125e-07,
+          "tolerance": 0.00023825286388397217,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 2.3138489723205566,
+          "independent_cpu_score": 2.3138492107391357,
+          "absolute_difference": 2.384185791015625e-07,
+          "tolerance": 0.00012569244861602785,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.6278062462806702,
+          "independent_cpu_score": 0.6278063058853149,
+          "absolute_difference": 5.960464477539063e-08,
+          "tolerance": 4.139031231403351e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.07759907841682434,
+          "independent_cpu_score": 0.07759907841682434,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3879953920841217e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 1.2586137056350708,
+          "independent_cpu_score": 1.2586137056350708,
+          "absolute_difference": 0.0,
+          "tolerance": 7.293068528175354e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.06967045366764069,
+          "independent_cpu_score": 0.06967045366764069,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3483522683382036e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.16201692819595337,
+          "independent_cpu_score": 0.1620168685913086,
+          "absolute_difference": 5.960464477539063e-08,
+          "tolerance": 1.810084640979767e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.19300220906734467,
+          "independent_cpu_score": 0.19300220906734467,
+          "absolute_difference": 0.0,
+          "tolerance": 1.9650110453367233e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.0755123421549797,
+          "independent_cpu_score": 0.07551233470439911,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.3775617107748987e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.07943037152290344,
+          "independent_cpu_score": 0.07943037152290344,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3971518576145173e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s44_control",
+        "method": "pretrain_finetune",
+        "seed": 44,
+        "arm": "control",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "2c14d1fd8307d569487e0e5a9f97a1696d21001696c5770572cfa21771f31fe0",
+      "calibration_score_sha256": "0d3a21560522e837ff4dd7581c025f0c002dbcf9452ab2ee7bee65d5d9eab462",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 35,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 9.103257179260254,
+          "independent_cpu_score": 9.10325813293457,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 0.0004651628589630127,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 9.103257179260254,
+          "independent_cpu_score": 9.10325813293457,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 0.0004651628589630127,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 4.564984321594238,
+          "independent_cpu_score": 4.5649847984313965,
+          "absolute_difference": 4.76837158203125e-07,
+          "tolerance": 0.00023824921607971193,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 1.2001032829284668,
+          "independent_cpu_score": 1.2001032829284668,
+          "absolute_difference": 0.0,
+          "tolerance": 7.000516414642335e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.12226713448762894,
+          "independent_cpu_score": 0.12226713448762894,
+          "absolute_difference": 0.0,
+          "tolerance": 1.611335672438145e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.9495205879211426,
+          "independent_cpu_score": 0.9495206475257874,
+          "absolute_difference": 5.960464477539063e-08,
+          "tolerance": 5.747602939605713e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.06888663023710251,
+          "independent_cpu_score": 0.06888663023710251,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3444331511855126e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.07552550733089447,
+          "independent_cpu_score": 0.07552549988031387,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.3776275366544725e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.1281490921974182,
+          "independent_cpu_score": 0.12814907729625702,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.640745460987091e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.08032160252332687,
+          "independent_cpu_score": 0.08032160997390747,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.4016080126166345e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.08289240300655365,
+          "independent_cpu_score": 0.08289240300655365,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4144620150327684e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "pretrain_finetune_s44_pca",
+        "method": "pretrain_finetune",
+        "seed": 44,
+        "arm": "pca",
+        "panel": "base"
+      },
+      "checkpoint_sha256": "38f81806e67ebde38d439a60d450ddc5d9a8cf04b4b37be4ec58d42ee1fe3df8",
+      "calibration_score_sha256": "27bacbacb77ac7ee0f8fe042527d6342d4995a3c9d2499842343d72aa8a6d16a",
+      "projection_sha256": "4869f32afca2164e88f8e43ebfe71069f6e04557867139770affa1e3eef7dea2",
+      "selected_epoch": 25,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 0.33370673656463623,
+          "independent_cpu_score": 0.33370640873908997,
+          "absolute_difference": 3.2782554626464844e-07,
+          "tolerance": 2.6685336828231816e-05,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 0.33370673656463623,
+          "independent_cpu_score": 0.33370640873908997,
+          "absolute_difference": 3.2782554626464844e-07,
+          "tolerance": 2.6685336828231816e-05,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 0.2016596794128418,
+          "independent_cpu_score": 0.20165953040122986,
+          "absolute_difference": 1.4901161193847656e-07,
+          "tolerance": 2.008298397064209e-05,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.10459907352924347,
+          "independent_cpu_score": 0.1045990139245987,
+          "absolute_difference": 5.960464477539063e-08,
+          "tolerance": 1.5229953676462175e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.0844184011220932,
+          "independent_cpu_score": 0.0844184085726738,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.422092005610466e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.7342023253440857,
+          "independent_cpu_score": 0.7342023253440857,
+          "absolute_difference": 0.0,
+          "tolerance": 4.6710116267204284e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.07781992107629776,
+          "independent_cpu_score": 0.07781992107629776,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3890996053814889e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.3383939266204834,
+          "independent_cpu_score": 0.3383937478065491,
+          "absolute_difference": 1.7881393432617188e-07,
+          "tolerance": 2.691969633102417e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.09628904610872269,
+          "independent_cpu_score": 0.09628905355930328,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.4814452305436134e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.0806531310081482,
+          "independent_cpu_score": 0.0806531310081482,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4032656550407411e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.08675937354564667,
+          "independent_cpu_score": 0.08675937354564667,
+          "absolute_difference": 0.0,
+          "tolerance": 1.4337968677282333e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s42_control",
+        "method": "expanded_short_no_roll",
+        "seed": 42,
+        "arm": "control",
+        "panel": "expanded"
+      },
+      "checkpoint_sha256": "70d73482a3773e7d33d8f053b25200c51a53f03383b332ec92cc429cf2a9a7e3",
+      "calibration_score_sha256": "7ad441a6c9d2d4803643457144d06d3fccc7646b975782367bc52535e6f3f5eb",
+      "projection_sha256": "8d4589b2d874b61bc1776c4d6d9a7b5a58828da65c64e08360fc6a10c2571f82",
+      "selected_epoch": 5,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 0.24117711186408997,
+          "independent_cpu_score": 0.24117715656757355,
+          "absolute_difference": 4.470348358154297e-08,
+          "tolerance": 2.20588555932045e-05,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 0.24117711186408997,
+          "independent_cpu_score": 0.24117715656757355,
+          "absolute_difference": 4.470348358154297e-08,
+          "tolerance": 2.20588555932045e-05,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 0.2698895335197449,
+          "independent_cpu_score": 0.26988959312438965,
+          "absolute_difference": 5.960464477539063e-08,
+          "tolerance": 2.3494476675987245e-05,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.2897513210773468,
+          "independent_cpu_score": 0.2897513210773468,
+          "absolute_difference": 0.0,
+          "tolerance": 2.448756605386734e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.29563024640083313,
+          "independent_cpu_score": 0.29563021659851074,
+          "absolute_difference": 2.9802322387695312e-08,
+          "tolerance": 2.4781512320041658e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.8771691918373108,
+          "independent_cpu_score": 0.8771692514419556,
+          "absolute_difference": 5.960464477539063e-08,
+          "tolerance": 5.385845959186554e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.4791361689567566,
+          "independent_cpu_score": 0.47913625836372375,
+          "absolute_difference": 8.940696716308594e-08,
+          "tolerance": 3.3956808447837834e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.1457432210445404,
+          "independent_cpu_score": 0.1457432061433792,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.728716105222702e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.18288159370422363,
+          "independent_cpu_score": 0.18288157880306244,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.9144079685211183e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.14869295060634613,
+          "independent_cpu_score": 0.14869296550750732,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.743464753031731e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.16075405478477478,
+          "independent_cpu_score": 0.16075406968593597,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.803770273923874e-05,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "job": {
+        "name": "expanded_short_no_roll_s42_pca",
+        "method": "expanded_short_no_roll",
+        "seed": 42,
+        "arm": "pca",
+        "panel": "expanded"
+      },
+      "checkpoint_sha256": "78cbc739ef1fadf2816c857e6f77fc85d7ab44b62db56b375d15bd9432701f68",
+      "calibration_score_sha256": "51282d30c28791cf78e6796f8265b54e037ad61eea8ca55630c188bb2e79dbb7",
+      "projection_sha256": "8d4589b2d874b61bc1776c4d6d9a7b5a58828da65c64e08360fc6a10c2571f82",
+      "selected_epoch": 15,
+      "distinct_windows": 42,
+      "missing_timestamp_included": true,
+      "passed": true,
+      "spots": [
+        {
+          "index": 0,
+          "timestamp_ns": 1136073600000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 4.111513614654541,
+          "independent_cpu_score": 4.111520767211914,
+          "absolute_difference": 7.152557373046875e-06,
+          "tolerance": 0.00021557568073272707,
+          "passed": true
+        },
+        {
+          "index": 31,
+          "timestamp_ns": 1136074530000000000,
+          "covering_starts": [
+            0
+          ],
+          "saved_gpu_score": 4.111513614654541,
+          "independent_cpu_score": 4.111520767211914,
+          "absolute_difference": 7.152557373046875e-06,
+          "tolerance": 0.00021557568073272707,
+          "passed": true
+        },
+        {
+          "index": 32,
+          "timestamp_ns": 1136074560000000000,
+          "covering_starts": [
+            0,
+            32
+          ],
+          "saved_gpu_score": 2.060739278793335,
+          "independent_cpu_score": 2.0607428550720215,
+          "absolute_difference": 3.5762786865234375e-06,
+          "tolerance": 0.00011303696393966675,
+          "passed": true
+        },
+        {
+          "index": 255,
+          "timestamp_ns": 1136081250000000000,
+          "covering_starts": [
+            0,
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224
+          ],
+          "saved_gpu_score": 0.5233356952667236,
+          "independent_cpu_score": 0.52333664894104,
+          "absolute_difference": 9.5367431640625e-07,
+          "tolerance": 3.616678476333618e-05,
+          "passed": true
+        },
+        {
+          "index": 256,
+          "timestamp_ns": 1136081280000000000,
+          "covering_starts": [
+            32,
+            64,
+            96,
+            128,
+            160,
+            192,
+            224,
+            256
+          ],
+          "saved_gpu_score": 0.07158823311328888,
+          "independent_cpu_score": 0.07158824056386948,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.3579411655664444e-05,
+          "passed": true
+        },
+        {
+          "index": 262800,
+          "timestamp_ns": 1143957600000000000,
+          "covering_starts": [
+            262560,
+            262592,
+            262624,
+            262656,
+            262688,
+            262720,
+            262752,
+            262784
+          ],
+          "saved_gpu_score": 0.5721399188041687,
+          "independent_cpu_score": 0.572140097618103,
+          "absolute_difference": 1.7881393432617188e-07,
+          "tolerance": 3.860699594020844e-05,
+          "passed": true
+        },
+        {
+          "index": 525600,
+          "timestamp_ns": 1151841600000000000,
+          "covering_starts": [
+            525376,
+            525408,
+            525440,
+            525472,
+            525504,
+            525536,
+            525568,
+            525600
+          ],
+          "saved_gpu_score": 0.06620976328849792,
+          "independent_cpu_score": 0.06620975583791733,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.3310488164424897e-05,
+          "passed": true
+        },
+        {
+          "index": 788400,
+          "timestamp_ns": 1159725600000000000,
+          "covering_starts": [
+            788160,
+            788192,
+            788224,
+            788256,
+            788288,
+            788320,
+            788352,
+            788384
+          ],
+          "saved_gpu_score": 0.19546766579151154,
+          "independent_cpu_score": 0.19546768069267273,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.9773383289575577e-05,
+          "passed": true
+        },
+        {
+          "index": 1050943,
+          "timestamp_ns": 1167601890000000000,
+          "covering_starts": [
+            1050688,
+            1050720,
+            1050752,
+            1050784,
+            1050816,
+            1050848,
+            1050880,
+            1050912
+          ],
+          "saved_gpu_score": 0.07024873793125153,
+          "independent_cpu_score": 0.07024873793125153,
+          "absolute_difference": 0.0,
+          "tolerance": 1.3512436896562577e-05,
+          "passed": true
+        },
+        {
+          "index": 1051167,
+          "timestamp_ns": 1167608610000000000,
+          "covering_starts": [
+            1050912,
+            1050944
+          ],
+          "saved_gpu_score": 0.07589498162269592,
+          "independent_cpu_score": 0.07589499652385712,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance": 1.3794749081134797e-05,
+          "passed": true
+        },
+        {
+          "index": 1051199,
+          "timestamp_ns": 1167609570000000000,
+          "covering_starts": [
+            1050944
+          ],
+          "saved_gpu_score": 0.07933005690574646,
+          "independent_cpu_score": 0.07933006435632706,
+          "absolute_difference": 7.450580596923828e-09,
+          "tolerance": 1.3966502845287324e-05,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Frozen model architecture reused; CPU inference compared with stored GPU scores",
+    "Independent scaling, projection/inverse, windows and aggregation",
+    "Only selected checkpoints and deterministic source-calibration spots checked",
+    "No assessment values, labels, fitting, parameter selection, or GPU use",
+    "Full assessment preparation, scores/prediction replay, metrics and IDs remain pending"
+  ]
+}
