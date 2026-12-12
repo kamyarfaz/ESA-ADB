@@ -1,0 +1,39 @@
+{
+  "completed_at_utc": "2026-12-12T16:50:41.347940+00:00",
+  "verified_delivery_complete": true,
+  "fits_completed": 18,
+  "selections_frozen": 18,
+  "assessments_completed": 36,
+  "verified_metric_rows": 864,
+  "scientific_outcome": "PCA did not solve target transfer: all 18 Mission2 predictions continuously positive, corrected F0.5=0 and nominal-time FPR=1.",
+  "report_url": "https://github.com/kamyarfaz/ESA-ADB/blob/codex/pca-transfer-study/docs/research/pca-transfer-results-2026-12-12.md",
+  "release_url": "https://github.com/kamyarfaz/ESA-ADB/releases/tag/pca-transfer-20261205-v1",
+  "release_published": true,
+  "release_asset_count_at_delivery": 13,
+  "pull_request_url": "https://github.com/kamyarfaz/ESA-ADB/pull/1",
+  "pull_request_state": "OPEN",
+  "service": {
+    "MainPID": "0",
+    "ExecMainStatus": "0",
+    "ActiveState": "inactive",
+    "SubState": "dead",
+    "UnitFileState": "disabled"
+  },
+  "automation": {
+    "id": "mission-1-pca-transfer-study",
+    "delete_status": "deleted",
+    "tool_result": "Deleted automation in the app.",
+    "configuration_absent": true
+  },
+  "cleanup_after_user_link_delivery": true,
+  "preserved_service_unit_and_experiment_artifacts": true,
+  "migration_destination_verified": false,
+  "evidence_sha256": {
+    "release-verification.json": "c3ea50179db68f45043cf80f21c5bbdb50a9fbeaad61bfb4c6bff94b502990ca",
+    "publication-assets-verification.json": "62a18a16ae6a899256d3dbfcf6e36f5d5501ce22ffb76cc18322e1cb35684345",
+    "wandb-cloud-verification.json": "e846bcf57a090c60cd63aeb46ad39174c528ec00165f7c535fbb1cd77c20fb96",
+    "workbook-delivery-checks-20261212.json": "401046d0d338cbcdd44559e2f27ddf9b8e4cdd23009e2a7fdd0f446b8add0cf0",
+    "delivery-integrity-20261212.json": "f1e8f795a52ca228f3ca188621f240794b9b102e3d17f31e68fbdc569e33af5e",
+    "github-publication-verification.json": "54d5ccac657d61b16226d5f476342451761c4ceb6dd75d4786d62c29b9d6cecd"
+  }
+}

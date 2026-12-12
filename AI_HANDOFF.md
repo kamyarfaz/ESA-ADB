@@ -1,5 +1,39 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**12 December 2026, 16:50 UTC — PCA study delivered; service and follow-up closed.**
+
+The authorized study is complete: 18/18 source fits and 18/18 jointly frozen
+selections, 36 assessments, and all 864 corrected metric rows and event-ID sets
+have passed independent verification. PCA did not solve Mission 2 transfer under
+this setup: every control and PCA model alarmed continuously, with corrected
+F0.5 = 0 and nominal-time FPR = 100%. Retain every seed and the limitations in the
+report; no robust generalization or thesis-target achievement is established.
+
+Verified deliverables have been published and linked to the user:
+- Report: https://github.com/kamyarfaz/ESA-ADB/blob/codex/pca-transfer-study/docs/research/pca-transfer-results-2026-12-12.md
+- W&B: https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/groups/source-only-pca-transfer-20261205-v1-evaluation
+- Public Release: https://github.com/kamyarfaz/ESA-ADB/releases/tag/pca-transfer-20261205-v1
+- Open PR: https://github.com/kamyarfaz/ESA-ADB/pull/1 (not merged).
+- Workbook: `outputs/pca-transfer-20261212/ESA_thesis_results_full_and_historical_20261212.xlsx`;
+  seven historical sheets preserved, three PCA sheets added, canonical root copy
+  updated and prior copy retained.
+
+Fresh downloads passed SHA-256 checks for all three essential archives and all
+987 internal members; all seven direct publication files also matched. Evidence
+is in `docs/research/tables/pca-transfer-2026-12-05/release-verification.json`,
+`publication-assets-verification.json`, and the W&B/workbook/integrity receipts.
+After delivery, `esa-pca-transfer.service` was disabled and verified inactive,
+MainPID 0, exit status 0. Automation `mission-1-pca-transfer-study` was deleted
+through the app tool; its local configuration is absent. The service unit, frozen
+source, results, checkpoints and historical artifacts remain preserved. No new
+training was started. Do not restart this completed study or schedule a new
+experiment without a new user instruction. Earlier pending-publication and
+ACTIVE entries below are historical and superseded by this completion record.
+
+Migration destination verification remains unresolved. No destination integrity
+claim is made. Regenerate the migration manifest before any future full-project
+copy because documentation and publication evidence have changed.
+
 **12 December 2026 — verified PCA results publication underway.**
 
 All18 W&B evaluation runs are finished. Freshly downloaded tables match all864
