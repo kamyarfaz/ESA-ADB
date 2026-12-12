@@ -8,6 +8,39 @@ All six whole-system target anomalies overlap an alarm, but this is the conseque
 
 On Mission 1, the three-seed mean PCA-minus-control F0.5 changes are small and mixed, with substantial individual-seed changes. PCA variance retention is a compression property and did not establish transferability.
 
+## Post-hoc diagnostic of transfer failure
+
+A read-only diagnostic on 12 December found severe disagreement between the
+mapped target input levels and the saved source median/IQR scales. For both
+panels, every finite Mission 2 channel86 and channel90 reading exceeds the
+positive clipping limit when placed in the Mission 1 channel47 and channel49
+positions respectively. These inputs therefore become constant +10 wherever
+observed. Channel73 mapped to source45 is clipped for 99.3268% of its finite
+readings; channels76 and81 are clipped for 83.4545% and75.3934%. These percentages
+use all finite assessment readings, not a separately filtered nominal subset.
+Only57 of1,837,440 readings per input are unavailable.
+
+For all18 models, even the minimum target score exceeds the selected source
+threshold, by factors ranging from6.002 to57.635. For example, the short-no-roll
+seed42 control has a threshold of6.8732 and minimum target score87.3989. This
+explains the immediate continuous-alarm behavior. The input diagnostic provides
+strong evidence of a source/target distribution and scaling mismatch; it does
+not isolate the contribution of clipping, channel correspondence, temporal
+relationships or model behavior. No counterfactual correction or ablation was
+performed, and frozen preprocessing, models and thresholds remain unchanged.
+
+PCA preserves directions of source training variation; it does not establish
+physical correspondence or automatically align target distributions. The
+failure of both matched arms is consistent with a mismatch shared before PCA,
+but it does not prove that mismatch is the only cause or that normalization
+alone would solve transfer. Earlier limited target adaptation is a separate
+study and must not be conflated with this source-only evaluation.
+
+[Diagnostic with input hashes and all channel statistics](tables/pca-transfer-2026-12-05/input-shift-diagnostic-20261212.json)
+is reproducible with `scripts/research/diagnose_pca_transfer_input_shift.py`.
+It is a descriptive assessment analysis, not a new experiment or independent
+generalization test.
+
 ## Design and periods
 
 - Eighteen fresh Mission 1 fits: three techniques × seeds 42/43/44 × matched control/PCA arms. Each fit used 40 epochs and batch 32; the masked technique used 20 masked-pretraining plus 20 fine-tuning epochs. These are source-trained models, with no Mission 2 fitting.
@@ -92,4 +125,10 @@ The result supports a narrow negative conclusion: the frozen PCA approach did no
 
 [All 864 verified metric rows](tables/pca-transfer-2026-12-05/verified_results.csv), [all detected/missed IDs](tables/pca-transfer-2026-12-05/verified_event_ids.csv), [432 paired comparisons](tables/pca-transfer-2026-12-05/paired_changes.csv), [all three-seed summaries](tables/pca-transfer-2026-12-05/seed_summary.csv), [assessment audit](tables/pca-transfer-2026-12-05/assessment-results-20261212.json), [compact-table verification](tables/pca-transfer-2026-12-05/compact-results-verification-20261212.json), and [approved protocol](pca-transfer-protocol-2026-12-05.md).
 
-Local computation, independent verification and this report are complete. W&B publication, additive approved workbook sheets and the essential GitHub Release backup with fresh-download checksum verification remain pending. The completed service has not yet been disabled and the twelve-hour follow-up remains active pending verified delivery. Migration artifacts remain preserved; destination-copy verification is unresolved.
+All 18 [W&B evaluation runs](https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/groups/source-only-pca-transfer-20261205-v1-evaluation) retain both missions, every seed and both event definitions/scopes. Downloaded tables are checked against all 864 metric rows and 864 event-ID sets, with 1,872 pooled summary values checked separately. The [cloud verification receipt](tables/pca-transfer-2026-12-05/wandb-cloud-verification.json) records the completed comparison.
+
+The [updated workbook](../../outputs/pca-transfer-20261212/ESA_thesis_results_full_and_historical_20261212.xlsx) preserves all seven historical sheets and adds PCA Summary, PCA Detail and PCA Paired. Its 864 detailed scope/metric rows and 72 pooled paired comparisons match the verified tables. F0.5, event TPR and nominal-time FPR remain separate for both scopes. Historical cell values, formulas, types and styles are unchanged. See the [workbook verification receipt](tables/pca-transfer-2026-12-05/workbook-verification.json).
+
+Essential artifacts are published at the [PCA transfer GitHub Release](https://github.com/kamyarfaz/ESA-ADB/releases/tag/pca-transfer-20261205-v1). The release manifest identifies the frozen source, selected/candidate/terminal checkpoints, prepared arrays, calibration scores/grids, assessment predictions/scores/IDs, projections, runtime/preflight/recovery evidence, report and workbook. Raw telemetry archives and unrelated historical experiments are not duplicated. Fresh-download outer and internal SHA-256 verification is recorded separately in [release-verification.json](tables/pca-transfer-2026-12-05/release-verification.json). The original computation receipt remains unchanged; the independent audit receipts establish verification.
+
+Migration artifacts and the full external-drive copy remain preserved; destination-copy verification is unresolved. This essential-artifact Release is not a full-project migration verification. Regenerate the migration manifest immediately before any later copy.

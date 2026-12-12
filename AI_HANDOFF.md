@@ -1,5 +1,48 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**12 December 2026 — verified PCA results publication underway.**
+
+All18 W&B evaluation runs are finished. Freshly downloaded tables match all864
+metric rows and864 event-ID sets;1,872 pooled numeric summaries also match.
+Group: https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/groups/source-only-pca-transfer-20261205-v1-evaluation.
+Evidence: `docs/research/tables/pca-transfer-2026-12-05/wandb-cloud-verification.json`.
+
+The approved workbook now preserves all seven historical sheets, including the
+December1 adaptation sheets, and adds PCA Summary, PCA Detail and PCA Paired.
+All864 detailed scope/metric rows and72 paired comparisons match saved metrics.
+Historical values, formulas, types, styles and layouts match; formula propagation
+and restoration passed in an in-memory copy. Visual previews and saved formula/
+worksheet-order checks passed. Deliverable:
+`outputs/pca-transfer-20261212/ESA_thesis_results_full_and_historical_20261212.xlsx`.
+The root `ESA_thesis_results_full_and_historical.xlsx` is updated to this same
+file; its prior version is preserved in the task output directory.
+
+No new training or study parameter changes occurred. GitHub publication and
+fresh-download Release verification are being completed before service/follow-up
+cleanup. The report's release links designate this delivery's planned location;
+do not treat them as verified until `release-verification.json` is present and
+passing. Preserve all prior evidence and the unresolved migration disclosure.
+
+**12 December 2026 — descriptive input-shift diagnostic added.**
+
+In response to the user's question about failed Mission 2 transfer, a read-only
+post-hoc diagnostic checked the target preparation hash and applied the saved
+source scalers descriptively. Both panels clip every finite channel86/90 reading
+to +10 in source positions47/49; channel73→source45 clips99.3268%, channel76→41
+83.4545%, and channel81→42 75.3934%. These are all finite assessment readings,
+not nominal-only statistics. Across18 models, minimum target score/source
+threshold ranges6.002–57.635, explaining continuous alarms. This strongly
+supports distribution/scaling mismatch but is not a causal isolation or proof
+that normalization alone would fix transfer. No target fitting, tuning, new
+mapping, model/service restart or frozen-file modification occurred.
+
+New evidence: `docs/research/tables/pca-transfer-2026-12-05/input-shift-diagnostic-20261212.json`;
+reproducer: `scripts/research/diagnose_pca_transfer_input_shift.py`. The local
+academic report includes the diagnostic and limitations. Publication/Release
+delivery remains pending as below; service/follow-up lifecycle is unchanged.
+Migration destination verification remains unresolved; regenerate the transfer
+manifest before a future copy because documentation has changed.
+
 **12 December 2026, 00:08 CET — computation and independent assessment verification complete.**
 
 All18 source fits and18 jointly frozen selections are complete. All18 models were
