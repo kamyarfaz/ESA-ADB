@@ -1,0 +1,6 @@
+{
+  "failure": "Incorrect verifier assertion that group27 contains only channel96; frozen metadata contains channel96/channel97/channel98",
+  "source_sha256": "6160b42abc43b284b19196237bd381c6de00e9dee228eaa4c7853cb988dee5a9",
+  "frozen_study_modified": false,
+  "original_log": "verification-attempt01.log"
+}

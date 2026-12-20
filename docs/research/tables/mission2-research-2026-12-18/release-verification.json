@@ -1,0 +1,43 @@
+{
+  "verified": true,
+  "checked_at_utc": "2026-12-20T12:04:04.169074+00:00",
+  "release_url": "https://github.com/kamyarfaz/ESA-ADB/releases/tag/mission2-native-20261218-v1",
+  "download_directory": "/home/k_faz/project-backups/mission2-native-20261218-v1/fresh-download-20261220",
+  "assets": [
+    {
+      "name": "mission2-native-part-01-20261220.tar.gz",
+      "bytes": 653924992,
+      "sha256": "9c3f44d50347a307fde6f8157db88e89bb54b6142f4f9339043ac91bcf095b86",
+      "members": 279,
+      "download_sha256_verified": true,
+      "all_member_hashes_verified": true
+    },
+    {
+      "name": "mission2-native-part-02-20261220.tar.gz",
+      "bytes": 649238768,
+      "sha256": "669752ff5f0b2b1f9786bbe151efb5498bf53318164db8274005b0e7cd5e436d",
+      "members": 118,
+      "download_sha256_verified": true,
+      "all_member_hashes_verified": true
+    },
+    {
+      "name": "mission2-native-part-03-20261220.tar.gz",
+      "bytes": 717825496,
+      "sha256": "cf35604b5ea502105e1f2b9e83e6882309ce5435d3620c18b8b1e4c6300696b8",
+      "members": 428,
+      "download_sha256_verified": true,
+      "all_member_hashes_verified": true
+    },
+    {
+      "name": "mission2-native-part-04-20261220.tar.gz",
+      "bytes": 456539692,
+      "sha256": "7a15615b785209781733a9ba99ba0d9b37b1fc03d5afea7429eafc85d86471b5",
+      "members": 369,
+      "download_sha256_verified": true,
+      "all_member_hashes_verified": true
+    }
+  ],
+  "member_count": 1194,
+  "manifest_sha256": "61f75e907bb05e3efd03c4a6e444758bf4c73586f3e34b0f07c07f5a8c6467be",
+  "checksums_sha256": "89992e57655c157e04cf4b484fb507cf4e9cac25d5631482875469f5065d3a85"
+}

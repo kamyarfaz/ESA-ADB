@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "time": "2026-12-20T17:44:56.629429+00:00",
+  "diagnostics_sha256": "a299edb9c5ce9ae00930175e9f2fcb54315bd8d086118fb32c5a2614e3ea187c",
+  "verifier_sha256": "49ab0d14cbcb9f3063837b7e58f757d9f54fe59f4f1afeffa56f403b54d4f93c",
+  "new_fits": 0,
+  "assessment_access": false,
+  "annotation_access": false,
+  "calibration_pool_checks": [
+    {
+      "job": "reference_robust_det",
+      "cached_pool_hits": 13104
+    },
+    {
+      "job": "reference_iforest_42",
+      "cached_pool_hits": 6550
+    },
+    {
+      "job": "reference_iforest_43",
+      "cached_pool_hits": 3276
+    },
+    {
+      "job": "reference_iforest_44",
+      "cached_pool_hits": 3276
+    },
+    {
+      "job": "reference_regime_42",
+      "cached_pool_hits": 6552
+    },
+    {
+      "job": "reference_regime_43",
+      "cached_pool_hits": 3276
+    },
+    {
+      "job": "reference_regime_44",
+      "cached_pool_hits": 3276
+    },
+    {
+      "job": "full_robust_det",
+      "cached_pool_hits": 3273,
+      "all_threshold_hits_uniquely_dominated_by_group27": true
+    },
+    {
+      "job": "full_iforest_42",
+      "cached_pool_hits": 39311
+    },
+    {
+      "job": "full_iforest_43",
+      "cached_pool_hits": 39311
+    },
+    {
+      "job": "full_iforest_44",
+      "cached_pool_hits": 13104
+    },
+    {
+      "job": "full_regime_42",
+      "cached_pool_hits": 3264,
+      "all_threshold_hits_uniquely_dominated_by_group27": true
+    },
+    {
+      "job": "full_regime_43",
+      "cached_pool_hits": 3266,
+      "all_threshold_hits_uniquely_dominated_by_group27": true
+    },
+    {
+      "job": "full_regime_44",
+      "cached_pool_hits": 3267,
+      "all_threshold_hits_uniquely_dominated_by_group27": true
+    }
+  ],
+  "independent_group27_training_checks": [
+    {
+      "job": "full_robust_det",
+      "saved_scale": 1.3270634591222574e-15,
+      "independent_std": 0.013935958706465048,
+      "independent_maximum": 1476119692174821.5
+    },
+    {
+      "job": "full_iforest_42",
+      "saved_scale": 1.3279308208602458e-15,
+      "independent_std": 0.008823094010309,
+      "independent_maximum": 1315426338495650.2
+    },
+    {
+      "job": "full_iforest_43",
+      "saved_scale": 1.3270634591222574e-15,
+      "independent_std": 0.013159782450729537,
+      "independent_maximum": 1337847032214472.8
+    },
+    {
+      "job": "full_iforest_44",
+      "saved_scale": 1.3270634591222574e-15,
+      "independent_std": 0.004245725010403785,
+      "independent_maximum": 185364388151938.22
+    },
+    {
+      "job": "full_regime_42",
+      "saved_scale": 1.3279308208602458e-15,
+      "independent_std": 0.008823094010309,
+      "independent_maximum": 1315426338495650.2
+    },
+    {
+      "job": "full_regime_43",
+      "saved_scale": 1.3270634591222574e-15,
+      "independent_std": 0.013159782450729537,
+      "independent_maximum": 1337847032214472.8
+    },
+    {
+      "job": "full_regime_44",
+      "saved_scale": 1.3270634591222574e-15,
+      "independent_std": 0.004245725010403785,
+      "independent_maximum": 185364388151938.22
+    }
+  ],
+  "input_hashes_rechecked": 389
+}

@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "time": "2026-12-20T12:01:48.808648+00:00",
+  "fresh_download_directory": "/home/k_faz/project-backups/mission2-native-20261218-v1/fresh-download-20261220",
+  "files": [
+    {
+      "name": "mission2-native-results-20261220.pdf",
+      "sha256": "b3af9aea353961f191013fdbaced4e471a587741f85c7578786f83765faf1d1e"
+    },
+    {
+      "name": "ESA_thesis_results_full_and_historical_20261220.xlsx",
+      "sha256": "57925407bb20940e736a384eabe4d8dd53f42a1d47b0fd14d20423acfb0893d6"
+    },
+    {
+      "name": "verified_metrics_20261220.csv",
+      "sha256": "d64e7b8b63eaca31bc885008a76d166a2fafd3d3ce89395ff6b054c91e86c765"
+    },
+    {
+      "name": "verified_event_ids_20261220.csv",
+      "sha256": "2edb1b8bfab39ed40a8c3abb7d3e2df2fa49ccc96805c16ec587e3570921d043"
+    }
+  ]
+}

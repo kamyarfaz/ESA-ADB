@@ -1,5 +1,70 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**20 December 2026 — native baseline delivery complete; read-only diagnosis independently checked.**
+
+All 14 fits/selections and 14 assessment collections are complete. Both services
+remain successful/inactive, with no worker; never restart them. Baseline delivery
+is verified: report/PDF, 280 metric and ID records, all 14 W&B runs, additive
+workbook preserving 10 historical sheets, separate PR #2, and the published
+13-asset Release. Fresh downloads matched all four archive hashes and all 1,194
+member hashes, direct deliverables and uploaded verification receipts. See
+`docs/research/mission2-native-delivery-2026-12-20.md` and the table receipt
+`delivery-completion-20261220.json`. No migration destination was verified.
+
+The follow-up read-only diagnostic completed all 112 components/14 collections;
+no new fitting, annotation access or assessment access occurred. Independent
+checks passed at 17:44:56 UTC: all 14 saved calibration pool hit counts, unique
+group27 dominance on every threshold hit for full robust and all three full
+regime models, seven channel96 training-feature checks, and all 389 input hashes.
+Group27 contains channels96/97/98; channel96 window_std has saved scale about
+1.33e-15 and standardized magnitudes up to about 1.48e15. These are calibration
+score/conditioning findings, not event detection or proof of a useful correction.
+
+Preserve the first diagnostic verifier failure: it incorrectly asserted group27
+contained only channel96. Its source/log/failure receipt were saved before a
+metadata-based indexing fix; six indexing checks passed. The second verification
+passed with unchanged numerical tolerances. No frozen detector/source/settings
+were changed. See `docs/research/mission2-native-diagnostic-results-2026-12-20.md`.
+
+The usable-Mission2-model objective remains open: reference Isolation Forest
+finds 1/6 systemwide anomalies, full robust/regime 2/6 with 3,410–3,422 false
+alarm events; all miss id_631. Next prepare a separately documented matched
+numerical-stability/group-score investigation using training/calibration only,
+with meaningful tests, independent preparation and source/settings/data/runtime
+freeze before any new fitting. Establish applicable new-study authorization;
+the read-only diagnostic protocol does not authorize a new training campaign.
+Reused assessment cannot become independent validation. Three-hour updates
+remain active. No new training is running.
+
+
+**20 December 2026 — report/workbook/W&B/Git verified; Release download checks underway.**
+
+All 14 W&B evaluation runs finished; fresh downloads matched all 280 metric
+records, 280 event-ID records and 1,680 summary values at 06:03:21 UTC.
+`wandb-cloud-verification.json` records the group URL and checks. The additive
+workbook passed all historical-cell/style/formula/view preservation checks for
+10 original sheets, plus 280 metric/ID rows and 14 linked summary rows. Three
+new sheets were added, and the canonical root workbook was updated only after
+these checks. The four-page PDF was rendered and visually inspected.
+
+Native-study commit `1c987ffb18180ca7555acd7c9b2b98706731373e` was pushed to
+`codex/mission2-native-baseline`; PR https://github.com/kamyarfaz/ESA-ADB/pull/2
+is stacked on the existing PCA PR #1, whose branch remains unchanged. Remote
+Git object hashes for all 80 changed files and six fresh downloads matched.
+
+All 11 assets uploaded to the draft Release `mission2-native-20261218-v1`.
+Four essential archives contain 1,194 files, including all 112 models and
+evaluation evidence (2,477,528,948 compressed bytes). Fresh download directory:
+`/home/k_faz/project-backups/mission2-native-20261218-v1/fresh-download-20261220`.
+Do not declare backup/delivery complete until `release-verification.json` and
+direct-deliverable checks pass and the draft is published. No training is active.
+
+The next read-only conditioning/group-dominance protocol and implementation
+are prepared with four passing synthetic tests; they have not run on real data.
+See `docs/research/mission2-native-diagnostic-protocol-2026-12-20.md`. It uses
+only saved training features and calibration scores, not assessment evidence,
+and performs no fit, retuning or model replacement. Preserve all old artifacts.
+
 **20 December 2026 — independent native Mission2 results audit passed; publication underway.**
 
 At 05:52:14 UTC, the frozen independent results auditor passed all 280 metric

@@ -1,0 +1,36 @@
+{
+  "verified": true,
+  "time": "2026-12-20T11:55:04.282935+00:00",
+  "commit": "1c987ffb18180ca7555acd7c9b2b98706731373e",
+  "branch": "codex/mission2-native-baseline",
+  "base": "codex/pca-transfer-study",
+  "tree_file_hashes_checked": 80,
+  "fresh_downloads": [
+    {
+      "path": "docs/research/mission2-native-results-2026-12-20.md",
+      "sha256": "000ed6db4b922502a02b8698b04dc334955664a1e55161379847b6fcd9765bbc"
+    },
+    {
+      "path": "docs/research/tables/mission2-research-2026-12-18/verified_metrics_20261220.csv",
+      "sha256": "d64e7b8b63eaca31bc885008a76d166a2fafd3d3ce89395ff6b054c91e86c765"
+    },
+    {
+      "path": "docs/research/tables/mission2-research-2026-12-18/verified_event_ids_20261220.csv",
+      "sha256": "2edb1b8bfab39ed40a8c3abb7d3e2df2fa49ccc96805c16ec587e3570921d043"
+    },
+    {
+      "path": "docs/research/tables/mission2-research-2026-12-18/assessment-verification.json",
+      "sha256": "779b0c75d038fd421e9fa966421656fda04d4ebb34b0d59b1ab34836a41d3708"
+    },
+    {
+      "path": "outputs/mission2-native-20261220/mission2-native-results-20261220.pdf",
+      "sha256": "b3af9aea353961f191013fdbaced4e471a587741f85c7578786f83765faf1d1e"
+    },
+    {
+      "path": "ESA_thesis_results_full_and_historical.xlsx",
+      "sha256": "57925407bb20940e736a384eabe4d8dd53f42a1d47b0fd14d20423acfb0893d6"
+    }
+  ],
+  "pull_request_url": "https://github.com/kamyarfaz/ESA-ADB/pull/2",
+  "existing_pca_pr_unchanged": true
+}

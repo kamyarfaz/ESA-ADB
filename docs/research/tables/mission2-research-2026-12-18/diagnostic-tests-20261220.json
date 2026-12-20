@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "time": "2026-12-20T11:57:32.957927+00:00",
+  "tests": 4,
+  "seconds": 0.004,
+  "scope": "Synthetic diagnostics only; no real-data diagnostic run or new fitting",
+  "sources": {
+    "scripts/research/diagnose_mission2_native_training_calibration.py": "edcfd8e1307a6f1ce7d34f44741fc0772f5142f9caa6c7b62fd0b65a11c5c86a",
+    "scripts/research/test_mission2_native_diagnostics.py": "197bb2560cb309062cc2c64deda5ed6a7c3f0f6eea1cdc4447d605b7dcd59a1e",
+    "docs/research/mission2-native-diagnostic-protocol-2026-12-20.md": "deee2e6288e7c9980a98c17c3377544124f72c9d126106b60dbbb0db9b523096"
+  }
+}

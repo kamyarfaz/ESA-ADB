@@ -1,0 +1,21 @@
+{
+  "delivery_verified": true,
+  "time": "2026-12-20T12:04:53.914797+00:00",
+  "fits": 14,
+  "selections": 14,
+  "components": 112,
+  "assessment_collections": 14,
+  "metric_records": 280,
+  "event_id_records": 280,
+  "wandb_runs": 14,
+  "historical_workbook_sheets_preserved": 10,
+  "added_workbook_sheets": 3,
+  "report_pdf_pages": 4,
+  "release_url": "https://github.com/kamyarfaz/ESA-ADB/releases/tag/mission2-native-20261218-v1",
+  "release_assets": 13,
+  "archive_members_verified": 1194,
+  "pull_request_url": "https://github.com/kamyarfaz/ESA-ADB/pull/2",
+  "new_training_started": false,
+  "overall_usable_model_objective_achieved": false,
+  "limitation": "Only 1/6 or 2/6 anomaly IDs detected; every model misses id_631; full robust/regime false alarms and numerical sensitivity remain."
+}

@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "checks": 6,
+  "verifier_sha256": "49ab0d14cbcb9f3063837b7e58f757d9f54fe59f4f1afeffa56f403b54d4f93c",
+  "scope": "Channel-major indexing, reorder, duplicates and missing labels; no model fits"
+}
