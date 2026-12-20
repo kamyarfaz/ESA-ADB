@@ -1,0 +1,254 @@
+{
+  "reviewed_at": "2026-12-20T17:54:37.618973+00:00",
+  "new_fits": 0,
+  "third_party_code_executed": false,
+  "packages_installed": false,
+  "primary_source_pages": [
+    {
+      "title": "Official ESA benchmark",
+      "url": "https://data.mlr.press/assets/pdf/v03-23.pdf",
+      "review": "Table19 and panel definition"
+    },
+    {
+      "title": "Official ESA competitions",
+      "url": "https://ai4gs.space-codev.org/esa-adb/competitions/",
+      "review": "Final results and solution papers"
+    },
+    {
+      "title": "VGCL publisher preview",
+      "url": "https://doi.org/10.1016/j.actaastro.2026.07.065",
+      "review": "Abstract/experiment preview only; full Mission2 results not accessed"
+    },
+    {
+      "title": "Steriod self-report",
+      "url": "https://steriod.ai/blog/esa-benchmark",
+      "review": "Protocol and Mission2 claims; not independently reproduced"
+    },
+    {
+      "title": "Foundation forecasting workshop paper",
+      "url": "https://openreview.net/pdf/6154099cad3804f7d7b3242e0748aa3b8d6fb68f.pdf",
+      "review": "Browser text read; local PDF download403; forecasting metrics only"
+    }
+  ],
+  "acquisition_receipts": [
+    {
+      "time": "2026-12-20T17:51:25.156442+00:00",
+      "files": [
+        {
+          "url": "https://ai4gs.space-codev.org/esa-adb/papers/PablovVerde.pdf",
+          "file": "outputs/mission2-literature-20261220/sources/kaggle-winner.pdf",
+          "sha256": "61f659118c93c1efe6179166f173916c13c44fe0d49be0f9ac4550e8572eb4d9",
+          "bytes": 333961,
+          "ok": true
+        },
+        {
+          "url": "https://ai4gs.space-codev.org/esa-adb/papers/ParsaBN.pdf",
+          "file": "outputs/mission2-literature-20261220/sources/kaggle-third.pdf",
+          "sha256": "c8276a844c408f98b2f1248530435fe45e188151ce4610aff5dc4861ca329e45",
+          "bytes": 313685,
+          "ok": true
+        },
+        {
+          "url": "https://arxiv.org/pdf/2609.10017",
+          "file": "outputs/mission2-literature-20261220/sources/adaptive-evt.pdf",
+          "sha256": "e2fcc6c5f70102fbe5cc021b42f8ae3ea5e034c08e3546bb7e9fff161a194cb0",
+          "bytes": 1516275,
+          "ok": true
+        },
+        {
+          "url": "https://arxiv.org/pdf/2607.07335",
+          "file": "outputs/mission2-literature-20261220/sources/deployable.pdf",
+          "sha256": "6117391d5a3cd6ae4b7fdbe7332341a466d6a8d063bfec221909b1e0915c4610",
+          "bytes": 250013,
+          "ok": true
+        },
+        {
+          "url": "https://openreview.net/pdf/6154099cad3804f7d7b3242e0748aa3b8d6fb68f.pdf",
+          "ok": false,
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-20T17:50:24.030160+00:00",
+      "commit": "d69444b64d885c95f6165a4deb0c0237efbe4573",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/experiment_config.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/experiment_config.py",
+          "sha256": "0b5fa9420d7ff62fc3d4fd687ed9f68dbd78499d5e6f45323e6c26259111dba2",
+          "bytes": 8211
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/Main_loop.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/Main_loop.py",
+          "sha256": "4487ccb5edfef2957605b66d2a46c553aaf19389ec7a1f2026edaa9dcbfb2b0d",
+          "bytes": 9234
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/dataset_manager.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/dataset_manager.py",
+          "sha256": "7a4dad97f99f7de6f6a8796d504aeaa1e280c368687f398c99ba2da27b4fbdeb",
+          "bytes": 15200
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/esaadb_dataset.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/esaadb_dataset.py",
+          "sha256": "c4a0d0407b177dcf198e96697df12e3fa1d5329ca03508ca9ea7a8a4020f603c",
+          "bytes": 14381
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/detector.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/detector.py",
+          "sha256": "6dd3f61dc693a7c2967a9f9b3f05ddf2c5ee160ec3d5ac53cb4612c7e33de5db",
+          "bytes": 19464
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/telemanom_model.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/telemanom_model.py",
+          "sha256": "53d7da38c624de008ba0e18a9dbdc14d402476eb3d16ea92b4a75adaaee4a326",
+          "bytes": 7408
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/metrics/MetricsEvaluator.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/metrics/MetricsEvaluator.py",
+          "sha256": "d6489913a98e3fe7518d867a63f58f395ee3c07a1388e02043fedadecf48466a",
+          "bytes": 8143
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/metrics/ESA_ADB_metrics.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/metrics/ESA_ADB_metrics.py",
+          "sha256": "4b3db4b4aa34e7ea498e70d7c66fe16256eedec2eb8e55ab75716d4f0ab13813",
+          "bytes": 9146
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/CL_methods/continual_learning_manager.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/CL_methods/continual_learning_manager.py",
+          "sha256": "ee683687618da2ead0b22285594a30e8191c35fec9df7501a2f7340b455d8556",
+          "bytes": 12632
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/CL_methods/er.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/CL_methods/er.py",
+          "sha256": "31d09b9c888022658377e46c5518a13288abe2c4da15334c0096d339bbbfa9fd",
+          "bytes": 7898
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/CL_methods/ser.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/CL_methods/ser.py",
+          "sha256": "b2b8a86a0babcbb5f82d14784ceafb0d84308839d52984732db6c1b0ec8dfe9a",
+          "bytes": 7906
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/src/CL_methods/cl_method_params.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/CL_methods/cl_method_params.py",
+          "sha256": "22e7717cc435de8962fc046b603cea26f165f43be42b0031fcd13278f2191e7e",
+          "bytes": 3767
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/scripts/threshold_param_search.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/scripts/threshold_param_search.py",
+          "sha256": "644ce7e387ddd61d1b509b5d21eee362afa0ef2dbe69c16f5a1eb1aaa5a1388a",
+          "bytes": 10883
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/run.py",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/run.py",
+          "sha256": "60df6c3cad9f24394d2fb6be568845d14aeb6197b0813a2dfe8aa1f1fef7836e",
+          "bytes": 3938
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/environment.yml",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/environment.yml",
+          "sha256": "e2e636b2b0aece4368520423c184adc135601cd92734df088b07e08eceaf8440",
+          "bytes": 326
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DerKuhno/validation-gated-continual-learning/d69444b64d885c95f6165a4deb0c0237efbe4573/LICENSE",
+          "file": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/LICENSE",
+          "sha256": "763d2b56b20e940a8b12a5c43762e223080691f0c428ac1b2a21def4f7e36f92",
+          "bytes": 11344
+        }
+      ],
+      "executed": false
+    },
+    {
+      "time": "2026-12-20T17:51:43.215233+00:00",
+      "files": [
+        {
+          "repo": "jirungx/RecurRef-AD",
+          "commit": "8eef53f9a2a1253414b1311087e886eda77bb7d7",
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/jirungx/RecurRef-AD/8eef53f9a2a1253414b1311087e886eda77bb7d7/README.md",
+          "sha256": "85fc79da079fe6d596afaa4b5f4d4c8ba19ea1a759961b3a5ea56680e2c92836",
+          "bytes": 3654
+        },
+        {
+          "repo": "jirungx/RecurRef-AD",
+          "commit": "8eef53f9a2a1253414b1311087e886eda77bb7d7",
+          "path": "config/expected_esa.json",
+          "url": "https://raw.githubusercontent.com/jirungx/RecurRef-AD/8eef53f9a2a1253414b1311087e886eda77bb7d7/config/expected_esa.json",
+          "sha256": "7dc6ea3259ff8469749c79bf3ffcba9d18c2e0297efb148d219428af04760511",
+          "bytes": 34596
+        },
+        {
+          "repo": "jirungx/RecurRef-AD",
+          "commit": "8eef53f9a2a1253414b1311087e886eda77bb7d7",
+          "path": "config/frozen_esa.json",
+          "url": "https://raw.githubusercontent.com/jirungx/RecurRef-AD/8eef53f9a2a1253414b1311087e886eda77bb7d7/config/frozen_esa.json",
+          "sha256": "7c8dcd3e6c1f9614d7a59c48a6907a71a61f05c4dd149d99d7da14e89bafc5c8",
+          "bytes": 17005
+        },
+        {
+          "repo": "jirungx/RecurRef-AD",
+          "commit": "8eef53f9a2a1253414b1311087e886eda77bb7d7",
+          "path": "esa_benchmark/evaluation.py",
+          "url": "https://raw.githubusercontent.com/jirungx/RecurRef-AD/8eef53f9a2a1253414b1311087e886eda77bb7d7/esa_benchmark/evaluation.py",
+          "sha256": "a5e4ee2bef3c79289f608ba874beebd5719079d745554b2290aea233672bf9ee",
+          "bytes": 2663
+        },
+        {
+          "repo": "jirungx/RecurRef-AD",
+          "commit": "8eef53f9a2a1253414b1311087e886eda77bb7d7",
+          "path": "esa_benchmark/metrics.py",
+          "url": "https://raw.githubusercontent.com/jirungx/RecurRef-AD/8eef53f9a2a1253414b1311087e886eda77bb7d7/esa_benchmark/metrics.py",
+          "sha256": "93bbc74b089c38a01cb57328c8c4afc8b56bd4c8726a6eb39870a0f233afb8c3",
+          "bytes": 20316
+        },
+        {
+          "repo": "JSempereH/ESA-ADB-anomaly-detection",
+          "commit": "809b32c205a65f0ff5cbc5f12685087e377e0102",
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/JSempereH/ESA-ADB-anomaly-detection/809b32c205a65f0ff5cbc5f12685087e377e0102/README.md",
+          "sha256": "6dc41418f140282de605afc92aa95dbaf2b63dbbc573280a129fdc80d4fe8c8f",
+          "bytes": 39789
+        },
+        {
+          "repo": "JSempereH/ESA-ADB-anomaly-detection",
+          "commit": "809b32c205a65f0ff5cbc5f12685087e377e0102",
+          "path": "docs/leaderboard.md",
+          "url": "https://raw.githubusercontent.com/JSempereH/ESA-ADB-anomaly-detection/809b32c205a65f0ff5cbc5f12685087e377e0102/docs/leaderboard.md",
+          "sha256": "b91d3b1701f26554f51fa6fecc4131f3a8bec925d913732985f93ff636977441",
+          "bytes": 5907
+        },
+        {
+          "repo": "JSempereH/ESA-ADB-anomaly-detection",
+          "commit": "809b32c205a65f0ff5cbc5f12685087e377e0102",
+          "path": "scripts/plot_fold_metrics.py",
+          "url": "https://raw.githubusercontent.com/JSempereH/ESA-ADB-anomaly-detection/809b32c205a65f0ff5cbc5f12685087e377e0102/scripts/plot_fold_metrics.py",
+          "sha256": "dcc077f6e48e8d706efc6c4dffce7e9027b97754801cef635a5bf100cf890024",
+          "bytes": 7171
+        },
+        {
+          "repo": "JSempereH/ESA-ADB-anomaly-detection",
+          "commit": "809b32c205a65f0ff5cbc5f12685087e377e0102",
+          "path": "src/esa_adb/evaluation.py",
+          "url": "https://raw.githubusercontent.com/JSempereH/ESA-ADB-anomaly-detection/809b32c205a65f0ff5cbc5f12685087e377e0102/src/esa_adb/evaluation.py",
+          "sha256": "0fde22d1d0b64af260c7f6f8abe03bbc785c1971e7746f63ad6867d631a297bf",
+          "bytes": 19632
+        }
+      ],
+      "executed": false
+    }
+  ]
+}

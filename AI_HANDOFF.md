@@ -1,5 +1,42 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**20 December 2026 — user redirects next work to papers and external-method reproduction.**
+
+The user explicitly corrected the scaling-focused direction: read papers and
+others' Mission2 work to find a viable approach. Prioritize external methods;
+defer the proposed local numerical-stability ablation as the next campaign.
+See `docs/research/mission2-external-methods-review-2026-12-20.md` and its source
+inventory. New read-only research reviewed official ESA/Kaggle materials,
+primary-paper methods/results and pinned code; no new fitting or scoring ran.
+
+New lead: Kuhn et al., Validation-gated continual learning, Acta Astronautica
+2026; public code pinned d69444b64d885c95f6165a4deb0c0237efbe4573. Sixteen source/
+config files audited. The M2 recipe uses channels18–28 and static/fine-tuning/
+ER/SER comparisons, with validation-gated replay. Publisher preview and code
+were accessible; full M2 figure/results were not. Do not assign the abstract's
+0.929 headline to M2 anomaly-only detection. Code uses observed-stream annotation
+flags to filter replay: label-feedback timing must be declared. Evaluation is
+input-panel scoped, and output smoothing/buffering needs an explicit latency
+audit. This is target-trained continual adaptation, not unchanged M1 weights.
+
+RecurRef-AD pinned8eef53f9a2a1253414b1311087e886eda77bb7d7 remains a useful second
+candidate: author expected output reports3/6 M2 anomalies (615/631/635), F0.5
+0.57579, but config openly states post-hoc official-test design/no independent
+validation and uses datasetv2. Reproduce only as an exploratory external reference;
+never call this our verified success or use the known test to tune a new model.
+Adaptive EVT M2 headline0.698 is not established anomaly-only performance and
+uses monthly updating unlike our static grouped baseline. Kaggle winning
+recipes are M1; centered-window thresholding is not causal without adaptation.
+
+Next concrete work: audit/reproduce the authors' continual-learning M2 recipe,
+starting with dataset-version/evaluator/label-feedback/latency checks and a
+reviewable protocol; then the RecurRef exploratory reference. No new training
+has started; preserve frozen experiments and migration artifacts, never restart
+completed services. Finish necessary tests, independent preparation and freeze,
+and establish applicable current-machine authorization before a new fit. Keep
+three-hour updates focused on external evidence and reproduction progress.
+
+
 **20 December 2026 — native baseline delivery complete; read-only diagnosis independently checked.**
 
 All 14 fits/selections and 14 assessment collections are complete. Both services
