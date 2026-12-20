@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-19T23:52:57.182262+00:00",
+  "passed": true,
+  "audit_sha256": "9caa72753bad4bcc6958edd8ea895491ac5aae9f31a2bb92f6aef458207c1f8e",
+  "assessment_freeze_sha256": "24596a3b0d96a267bb74d0f7d047227f12d42bc39101e276b6f87004c0a30464",
+  "unit_sha256": "3b1814ed5cb7498e82ee5e369c0e0808dca02a597daee372a016ceadf4026ea5",
+  "installed_unit": "/home/k_faz/.config/systemd/user/esa-mission2-native-assessment.service",
+  "duplicate_workers": [],
+  "memory_available_kib": 21239200,
+  "disk_free_bytes": 583502581760,
+  "stage": "unit_installed_not_started"
+}

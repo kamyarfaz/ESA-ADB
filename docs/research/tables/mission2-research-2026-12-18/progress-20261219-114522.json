@@ -1,0 +1,98 @@
+{
+  "time": "2026-12-19T11:45:22.643876+00:00",
+  "fits": 12,
+  "selections": 11,
+  "components": 86,
+  "jobs": [
+    {
+      "name": "reference_robust_det",
+      "group_fits": 3,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "reference_iforest_42",
+      "group_fits": 3,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "reference_iforest_43",
+      "group_fits": 3,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "reference_iforest_44",
+      "group_fits": 3,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "reference_regime_42",
+      "group_fits": 3,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "reference_regime_43",
+      "group_fits": 3,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "reference_regime_44",
+      "group_fits": 3,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "full_robust_det",
+      "group_fits": 13,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "full_iforest_42",
+      "group_fits": 13,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "full_iforest_43",
+      "group_fits": 13,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "full_iforest_44",
+      "group_fits": 13,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "full_regime_42",
+      "group_fits": 13,
+      "fit_complete": true,
+      "selection_complete": false
+    },
+    {
+      "name": "full_regime_43",
+      "group_fits": 0,
+      "fit_complete": false,
+      "selection_complete": false
+    },
+    {
+      "name": "full_regime_44",
+      "group_fits": 0,
+      "fit_complete": false,
+      "selection_complete": false
+    }
+  ],
+  "checked_completed_artifact_hashes": 409,
+  "frozen_source_and_installed_service_match": true,
+  "service": "MainPID=3661618\nResult=success\nExecMainStatus=0\nMemoryCurrent=5182472192\nCPUUsageNSec=2521589639000\nActiveState=active\nSubState=running\nDropInPaths=\n",
+  "joint_gate": false,
+  "failures": null,
+  "assessment_started": false
+}

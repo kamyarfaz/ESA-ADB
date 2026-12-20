@@ -1,5 +1,415 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**20 December 2026 — independent native Mission2 results audit passed; publication underway.**
+
+At 05:52:14 UTC, the frozen independent results auditor passed all 280 metric
+records and 280 detected/missed-ID records, full prediction/aggregation replay,
+and predetermined inference spots across all 112 components. Receipt:
+`results_longrun/mission2_native_20261218_v1/assessment-verification.json`
+(SHA256 `779b0c75d038fd421e9fa966421656fda04d4ebb34b0d59b1ab34836a41d3708`).
+The older report receipt intentionally retains its original unverified status;
+this separate later receipt establishes verification. Both completed services
+remain stopped and must not restart. There are no new fit/scoring failures.
+
+The result is a reproducible baseline, not a satisfactory Mission2 detector.
+Reference Isolation Forest seeds 42/43/44 each detected 1/6 systemwide anomaly
+IDs (F0.5 approximately 0.50). Full robust/regime models detected 2/6 with
+3,410–3,422 false alarm events. Every model missed id_631, the sole anomaly
+annotated on reference channels 18–28. Reference models' id_635 systemwide
+credit is temporal overlap with an anomaly outside those inputs, not localization.
+High combined anomaly/rare-event scores must not be presented as anomaly success.
+Preserve the earlier group27/channel96 numerical-sensitivity qualification.
+
+Compact verified CSVs, an academic Markdown report and a visually checked
+four-page PDF have been generated. Additive historical-workbook verification
+and W&B publication/download verification are underway. Git/Release delivery
+is not yet complete. Artifacts are in `outputs/mission2-native-20261220` and
+`docs/research/tables/mission2-research-2026-12-18`; report:
+`docs/research/mission2-native-results-2026-12-20.md`. Do not claim all delivery
+steps complete without their receipts. The overall usable-model research
+objective remains open; no new training has been started.
+
+**20 December 2026, 05:49 UTC — report complete; independent results audit started.**
+
+The report finished successfully at02:48:09UTC with280 metric records and280
+event-ID records; the report receipt deliberately remains
+`not_yet_independently_verified`. No new execution failure occurred. Both fit
+and scoring services remain complete and must not restart. The time between
+report completion and this follow-up was not training or scoring time.
+
+The frozen independent results auditor is now running, with log
+`outputs/mission2-research-20261218/logs/assessment-results-verification-attempt01-20261220.log`
+and intended receipt `results_longrun/mission2_native_20261218_v1/assessment-verification.json`.
+Inspect its actual result before publishing. It checks all280 metric/ID records,
+full predictions/aggregation and112 components' predetermined inference spots.
+Preserve any failed attempt; do not modify frozen settings, source or tolerances
+to obtain a pass. No result has been published for this study yet.
+
+**20 December 2026, 02:46 UTC — all assessment scoring complete; reporting started.**
+
+Fresh inspection confirmed14/14 assessment collections and112/112 components
+complete. The last collection receipt is01:47:05UTC; the scoring service is
+inactive/PID0 with Result=success. Its journal records3h22m47.499s CPU time,
+4.6GiB peak memory and0 swap. Summed component score-call wall time is6750.150s;
+this is scoring, not training, and excludes stopped time. All378 completed
+artifact hashes, original model references, assessment source and both installed
+units matched. No new execution failure occurred. Evidence:
+`docs/research/tables/mission2-research-2026-12-18/assessment-completion-observed-20261220.json`.
+Do not restart either completed service.
+
+The report stage has started with retained log
+`outputs/mission2-research-20261218/logs/assessment-report-attempt01-20261220.log`.
+After successful report completion, run the frozen independent results auditor
+with a new log and `assessment-verification.json`. All280 metrics/ID sets, full
+prediction/aggregation replay and112 components' inference spots remain required
+before publication. No verified assessment-performance claim is made yet.
+
+**19 December 2026, 23:53 UTC — independent assessment preparation passed; scoring launched.**
+
+The full independent assessment replay passed at23:52:33 UTC: all47 raw channels,
+13 groups,143,932,800 raw-value cells and1,151,462,400 feature entries, including
+observation counts/ages/availability and complete-window masks. Original and
+assessment source/runtime/input/artifact gates passed; no new fit or annotation
+use occurred. Receipt: `assessment-preparation-verification.json` in the run;
+its SHA256 is `9caa72753bad4bcc6958edd8ea895491ac5aae9f31a2bb92f6aef458207c1f8e`.
+The compact copy and prelaunch/start receipts are in the Mission2 research tables.
+
+The frozen scoring-only `esa-mission2-native-assessment.service` was installed,
+its exact bytes/resource settings/no drop-ins verified, and started once at
+23:53:12 UTC (20December00:53:12 CET), initial PID285066. It is static/not enabled
+at boot, Restart=no, two CPU threads,8GiB high/12GiB max and no swap. About20GiB
+RAM and543GiB disk were available; no duplicate worker was present. The original
+fit service remains successful/inactive and must not restart. Scoring first
+rechecks full fingerprints; launch does not imply any completed assessment.
+Inspect live service and `assessment-scores/*/complete.json` before reporting.
+Log: `/home/k_faz/project-backups/run-logs/mission2-native-assessment-20261219.log`.
+
+At23:54:44UTC the sole worker was active:1/14 assessment collections and3/112
+components complete, no new failures. The completed score hashes and frozen
+assessment source/installed unit matched. This is a historical progress snapshot;
+inspect live state on the next heartbeat. Receipt:
+`docs/research/tables/mission2-research-2026-12-18/assessment-progress-20261219-2355.json`.
+
+Next: let this sole worker score the frozen14 collections/112 components, then
+run `mission2_native_assessment.py report`, followed by the independent results
+auditor for all280 metrics/ID sets, full predictions/aggregation and predetermined
+inference spots. No assessment performance or new publication is verified yet.
+Preserve the numerical qualification and all earlier failure receipts below.
+
+**19 December 2026, 23:47 UTC — assessment prepared; independent audit running.**
+
+Fresh inspection confirmed the assessment preparation manifest completed at
+17:50:27 UTC: 47 channels, 13 groups and 3,062,400 grid timestamps. No assessment
+scores or performance results have been produced. The original fit service is
+inactive with successful exit; all 14 fits/selections remain complete. The new
+scoring-only assessment unit is not installed yet. No training restart occurred.
+
+The full independent assessment preparation audit was launched at approximately
+23:47 UTC, with log `outputs/mission2-research-20261218/logs/assessment-preparation-verification-attempt01-20261219.log`.
+Check its actual process and `assessment-preparation-verification.json` before
+proceeding; this records launch, not a pass. It must finish successfully before
+installing and starting the frozen scoring-only unit. About 20 GiB RAM and
+544 GiB disk were available; system swap was nearly full, as previously noted.
+The original numerical audit failure and pre-freeze import failure are retained.
+The three-hour automation was refreshed to remove its stale 11:45 fit counts.
+
+**19 December 2026, 17:47 UTC — all14 fits/selections complete; assessment preparation started.**
+
+The original service completed successfully at the joint gate at12:03:39UTC
+(14/14 panel fits,14/14 selections,112 components). It remains inactive/PID0;
+do not restart it. Start-to-joint wall time was2721.718seconds; the sum of actual
+component fit calls/serialization was77.373seconds, excluding calibration scoring,
+hashing and all stopped time. Receipt: `joint-completion-observed-20261219.json`
+in the Mission2 research tables. No training execution failure was recorded.
+
+The first actual calibration auditor failed a group27 regime distance-IQR
+comparison. Diagnostic replay checked all39 full-panel regime components:
+36 passed; group27 failed for each seed42/43/44. Channel96's near-constant
+trailing-std feature has scale around1.33e-15, giving very large standardized
+values and floating-point-sensitive centroid distances. Native library arithmetic
+exactly reproduces saved values; a more stable direct-difference formula does
+not. Preserve this as a numerical-stability limitation, not a passed check.
+Original auditor, models, settings and tolerances are unchanged; failure/logs
+and training-only diagnostic are retained. Assessment was blocked during diagnosis.
+
+Separate `verify_mission2_native_calibration_v2.py` independently replays the
+frozen sklearn float64 norm/dot distance operation order, without calling the
+library distance or model-scoring wrapper. All14 collections,112 components and
+504 calibration grid rows pass at the original tolerances. This certifies the
+frozen execution, not numerical robustness. Six synthetic verifier tests include
+an explicitly ill-conditioned distance case. Use the actual receipt
+`results_longrun/mission2_native_20261218_v1/calibration-verification-v2.json`.
+The original failure and `calibration-normalization-diagnostic-20261219.json`
+must accompany reporting. See the assessment operations document for details.
+
+The assessment draft was revised before freeze to use this versioned auditor and
+the new scoring-only service candidate. An initial freeze attempt rejected
+duplicate local timeeval metadata caused by duplicate import paths; no installed
+package changed. That draft and `assessment-failures.jsonl` entry are preserved.
+Imports were corrected, with the original runtime guard unchanged. Eleven
+assessment tests now pass, including the inventory regression; receipt:
+`docs/research/tables/mission2-research-2026-12-18/assessment-tests-v3-20261219.json`.
+Earlier tested drafts are retained under `assessment_draft_20261219_v1` and
+`assessment_draft_20261219_v2_import_failure`.
+
+The assessment source/test/runtime/evidence freeze succeeded at17:46:49UTC:
+SHA256 `24596a3b0d96a267bb74d0f7d047227f12d42bc39101e276b6f87004c0a30464`.
+Exact source/evidence is in `assessment-frozen-source`. Do not change those
+scripts or the scoring service candidate after this freeze. Preparation is now
+running as `mission2_native_assessment.py prepare`; log:
+`outputs/mission2-research-20261218/logs/assessment-preparation-attempt01-20261219.log`.
+Inspect actual process/receipts: this note records launch, not completion.
+Next: full independent assessment preparation audit, then install/verify/start
+the single scoring-only `esa-mission2-native-assessment.service` (not yet installed
+at this snapshot), using `/home/k_faz/project-backups/run-logs/mission2-native-assessment-20261219.log`.
+Do not run a duplicate foreground score stage. It shares the original worker lock,
+uses two CPU threads/8GiB high/12GiB max/no swap/Restart=no and never fits or tunes.
+After all scoring, report and independently verify all280 metrics/ID sets before
+publication. The study is not yet a validated Mission2 detector; no assessment
+results or new W&B/workbook/Git/Release publication exist at this snapshot.
+
+**19 December 2026, 11:45 UTC — native baseline running; assessment implementation tested.**
+
+Actual snapshot: **12/14 panel fits, 11/14 calibration selections, 86/112 group
+components**. The first full-panel regime model had finished fitting and was
+still scoring/calibrating. The sole worker remained PID3661618, active/running;
+no new failure file, no joint14 gate and no assessment access. Frozen source
+and installed service still matched, no drop-ins, and409 completed-collection
+artifact hashes passed. Counts can advance; inspect live state before reporting.
+Receipt: `docs/research/tables/mission2-research-2026-12-18/progress-20261219-114522.json`.
+
+The separate assessment implementation and independent auditor now pass nine
+synthetic tests, including a complete280-record report fixture, all three saved
+detectors without refitting, checkpoint reuse/corruption rejection, audit gates,
+raw/feature replay, unique-ID metrics, neutral out-of-reference intervals and
+annual slicing without persistence reset. These do not constitute actual
+assessment results. Receipt: `docs/research/tables/mission2-research-2026-12-18/assessment-implementation-tests-20261219.json`.
+All three test iterations passed (7,8,9 tests as coverage was added); logs retained.
+No original frozen source, protocol, service, parameters or model was changed.
+
+Next: after all14 selections are jointly frozen and the original service exits
+successfully, independently audit actual calibration using
+`scripts/research/verify_mission2_native_calibration.py`. If it passes, the new
+`scripts/research/mission2_native_assessment.py` has explicit freeze/prepare/score/
+report stages; `scripts/research/verify_mission2_native_assessment.py` independently
+checks full preparation, all predictions/280 metrics/ID sets, and112 components'
+predetermined inference spots. The assessment implementation requires its own
+source/test/runtime record and preserved source snapshot before data access.
+It uses the original worker lock and frozen feature/model/prediction functions;
+it never fits, tunes, changes panels or replaces the original service. It has
+not yet been frozen or run on real assessment data. Detailed guarded commands:
+`docs/research/mission2-native-assessment-operations-2026-12-19.md`.
+Three-hour reporting remains active; migration destination remains unverified.
+
+**19 December 2026 — current-machine Mission2 study explicitly approved.**
+
+The user answered the pending question: “Approve running this Mission2 study
+here (Recommended)”. The migration exception now explicitly covers the prepared
+14-model native Mission2 study on this machine, using one sequential CPU worker
+and preserving migration artifacts. Authorization is recorded in
+`results_longrun/mission2_native_20261218_v1/authorization.json`. Earlier pending-
+approval notes below are superseded; do not ask again. No destination integrity
+verification is implied. Fresh launch checks and source/settings/runtime freeze
+passed, and the sole `esa-mission2-native.service` worker started on19December
+at12:18:18 CET (11:18:18UTC), initial PID3661618. It first rechecks all frozen
+inputs before fitting; do not infer completed fits from service uptime. Inspect
+actual logs/artifacts for progress. GPU use was permitted if needed; the tested
+native baselines retain their CPU implementations and settings.
+
+Freeze SHA256: `9a0c93c578cedbbca8b1e101df06a8554b061bb632b8f5d1e3feaaf6ba952692`.
+Fresh readiness rechecked104 raw/552 prepared files,52 sampling plans, source and
+runtime. A new fresh-process full freeze verification passed. Exact frozen source
+and evidence are preserved in `results_longrun/mission2_native_20261218_v1/frozen_source`
+(17 source/test/audit files plus freeze/authorization/preparation receipts).
+Installed service bytes match the frozen candidate, no drop-ins, two CPU threads,
+8GiB memory-high/12GiB maximum, no swap and Restart=no. The unit is intentionally
+not enabled at boot; it is started explicitly. After interruption, inspect cause,
+resources, frozen source/runtime/data/installed service and completed artifacts,
+confirm no worker, then resume only this same unchanged service/checkpoints.
+
+Launch receipts are in `docs/research/tables/mission2-research-2026-12-18/`:
+`launch-readiness-approved-20261219.json`, `launch-freeze-20261219.json`,
+`launch-authorization-20261219.json`, `frozen-source-snapshot-20261219.json`,
+`service-launch-20261219.json` and `service-start-confirmation-20261219.json`.
+The old readiness checker's static awaiting-status label is historical; its
+authorization-present field and the explicit authorization receipt establish the
+new state. Do not rerun this prelaunch-only checker after freeze: use the frozen
+runner's `verify` command with the three thread variables set to2, and separately
+check installed service/receipts. Keep the18December protocol bytes unchanged;
+its prelaunch status text is superseded by this authorization and launch record.
+The service still stops after all14 calibration selections are jointly frozen.
+No assessment or publication is authorized before the prescribed independent
+checks. Three-hour progress reporting remains active.
+
+Post-launch check at12:19:46 CET:2/14 panel fits and2/14 selections complete;
+7/112 group components fitted, with reference Isolation Forest seed43 underway.
+Exactly one worker was confirmed, no new failure file, source/installed service
+still matched the freeze, and38 completed-collection artifact hashes passed.
+Receipt: `docs/research/tables/mission2-research-2026-12-18/postlaunch-progress-20261219.json`.
+These are completion/integrity counts, not independently verified detection
+results. The all14 calibration audit and assessment remain pending. For progress,
+count a panel fit when all its group `complete.json` receipts exist; count its
+selection when the panel's own `complete.json` exists. Do not equate group fits
+with the14 panel collections, or service stopped time with fitting compute.
+
+**18 December 2026, 20:32 UTC — launch still pending; independent calibration auditor prepared.**
+
+No explicit answer to the17:29 current-machine question has arrived. Fits remain
+**0/14**, selections **0/14**; no authorization, experiment freeze or installed
+worker. Keep awaiting that answer without repeating the question or launching.
+The migration restriction and preservation requirements below remain in force.
+
+New standalone `scripts/research/verify_mission2_native_calibration.py` requires
+the joint14-selection gate, validates artifact/source/runtime/input fingerprints,
+replays every calibration grid and selection under the unchanged1% cap, checks
+training normalization/sampling and112 components' inference at predetermined
+timestamps, and recomputes selected detected/missed IDs. PCA projection, centroid
+distance and LOF arithmetic are independent of production scoring wrappers;
+Isolation Forest uses its saved fitted sklearn API. It does not fit models or
+access assessment data, and spot checks are not claimed as full inference replay.
+
+Five new synthetic verifier tests passed, including all three saved detectors,
+selection/metric/model-parameter corruption rejection, incomplete joint-gate
+rejection, causal persistence and unique-ID/endpoint cases. This supplements the
+previous245-test pass; no actual study calibration verification is claimed.
+Receipt: `docs/research/tables/mission2-research-2026-12-18/calibration-verifier-tests-20261218.json`.
+The candidate detector/preparation/runner/protocol/service files were unchanged.
+Fresh readiness again passed104 raw and552 prepared hashes,52 sampling plans,
+runtime and resource checks;20.3GiB RAM and552.7GiB disk were available. The new
+unit remains absent/inactive and historical services disabled/inactive. Receipt:
+`docs/research/tables/mission2-research-2026-12-18/launch-readiness-2032.json`.
+Once approved and all14 selections are frozen, run the auditor with the same
+two-thread research environment, saving a new audit receipt; never overwrite a
+failed receipt or change frozen settings to bypass a mismatch.
+
+**18 December 2026, 17:29 UTC — native Mission2 baseline ready; current-machine approval requested.**
+
+Implementation and independent preparation are complete. Real-data fits **0/14**,
+selections **0/14**; no new model performance results. The new service is absent,
+not installed or launched, and no experiment freeze exists. The user has been
+asked whether to extend the prior PCA-only migration exception to this new
+Mission2 study. Await explicit approval; heartbeat/time passage is not approval.
+AGENTS.md still says “Do not start training or delete artifacts during migration.”
+No destination copy has been verified. Do not repeatedly re-ask the pending
+question or restart any historical service.
+
+Read the solution-research report and native-baseline protocol dated18December.
+The design is14 panel-model collections (112 group components): reference18–28
+and all47 targets; robust statistics, Isolation Forest, and PCA/K-means/LOF regime
+models; seeds42/43/44 for the stochastic methods. This is target-trained control,
+not source-only transfer. Training2000, calibration January–September2001,
+assessment October2001–June2003. Preserve all seeds and failures. Jointly freeze
+all14 corrected anomaly-only selections under the1% nominal-time FPR cap before
+assessment. Report both event definitions and scopes,280 metric/ID records.
+
+Completed checks:
+- All245 thesis tests passed (21 new native-study tests, including synthetic
+  detector/runner fits, causality, unit invariance, resume without refitting,
+  corrupted-artifact rejection and mismatched sampling rejection).
+- Full independent preparation replay passed all26 group/split combinations,
+  144,158,400 raw-value cells and1,153,267,200 feature entries, all observation
+  ages/counts/availability flags, training masks and52 distinct sampling plans.
+  Every group has1,700,693 eligible training windows; sample cap50,000.
+- Fresh readiness at17:29 rechecked104 raw hashes,552 prepared-file hashes,
+  source/test/log hashes, runtime and service configuration. About20.5GiB RAM
+  available and553GiB disk free; CPU study needs no GPU. Three historical services
+  remain disabled/inactive, MainPID0; no competing thesis worker was found.
+- The first preparation audit failed numerical rolling-variance parity. The
+  original arrays/source/log are preserved under `prepared_attempt01_numerical_variance`
+  and `preparation_failure01_source` in the new output directory. Local two-pass
+  centered variance fixes it; audit tolerances remain rtol2e-5/atol2e-5. This was
+  pre-freeze, before any real-data detector fit. Keep this failure in reporting.
+
+Output: `results_longrun/mission2_native_20261218_v1`; compact receipts under
+`docs/research/tables/mission2-research-2026-12-18/`, especially
+`native-preparation-verification.json`, `implementation-test-receipt-20261218.json`,
+`launch-readiness-1728.json` and `preparation-failure01.json`. A checked prelaunch
+source snapshot is preserved too; it is not the final experiment freeze.
+Readiness reproducer: `scripts/research/check_mission2_native_readiness.py`.
+Logs: `outputs/mission2-research-20261218/logs/`.
+
+After explicit current-machine approval: record the actual authorization in
+`authorization.json`; recheck resources/duplicates and freeze using the research
+Python with OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2:
+`python -m esa_thesis.mission2_native_runner freeze`, then `... verify`.
+Preserve the freeze and exact source snapshot. Install ONLY the new candidate
+`scripts/research/esa-mission2-native.service`, verify installed bytes against
+that frozen candidate, and start one sequential worker. Use
+`DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1015/bus` for systemctl; the inherited
+desktop D-Bus address cannot query this user's systemd manager. No package,
+driver or manager changes are required. Service log is
+`/home/k_faz/project-backups/run-logs/mission2-native-20261218.log`.
+
+The service checkpoints individual groups and stops after jointly freezing14
+selections. Independent calibration/grid and inference checks, gated assessment
+preparation, prediction/metric/ID replay and verified publication remain required.
+Read-only assessment/audit scripts can be added separately; do not change frozen
+feature/model/runner code or settings. Recover only the same service/checkpoints
+after exact-cause/resource/fingerprint checks, retaining partial attempts.
+
+Three-hour automation remains active and must report actual stage, completed
+fits/selections, findings/failures and next action even while healthy or waiting.
+Research objective is not achieved merely by this readiness milestone. Earlier
+18December implementation-pending statements below are superseded. Git remains
+on `codex/pca-transfer-study`; no new publication occurred. Do not push this new
+study into the historical PCA PR accidentally. Preserve migration evidence and
+regenerate the transfer manifest immediately before any future full copy.
+
+**18 December 2026 — new Mission2 solution research; no new model fits yet.**
+
+After the supervisor meeting, the user authorized independent research across
+papers/GitHub/Kaggle toward a model that works on Mission2, including a separate
+Mission2 model if transfer remains ineffective. They requested status every
+three hours. New automation `mission-2-model-research-and-validation` is ACTIVE
+on this chat, every3hours, including healthy progress. Preserve unrelated
+automations and all completed-study services/artifacts.
+
+Read `docs/research/mission2-solution-research-2026-12-18.md` and the linked
+`mission2-native-baseline-protocol-2026-12-18.md`. The latter is a concrete
+preparation-stage design, **not an implementation freeze or running experiment**.
+It proposes14 inexpensive CPU baseline fits (two fixed panels, three methods;
+deterministic baseline and three seeds for stochastic methods). Feature/score/
+selection details still need completion before launch. Do not start it from an
+incomplete protocol or silently treat this investigation as successful detection.
+
+Verified findings:
+- The official Mission2 reference is channels18–28, not a physical equivalent of
+  M1's channels40–47. All11 are target channels in subsystem1, groups5/2/1.
+- Those inputs cover15/21 training and4/5 calibration anomaly IDs. All47 target
+  channels cover all21 and5 respectively. Coverage is not detection; retain
+  whole-system evaluation even for the reference-panel arm.
+- Fresh hashes match all104 previously fingerprinted M2 raw/metadata files.
+  An independent datetime calculation matches all16 training/calibration
+  category/panel ID sets. All47 training-only channel profiles are saved.
+- Small numerical units are a concrete preparation concern: training IQR for
+  channels25–28 is about1.26–1.89e-12. Allnine old M2 checkpoints saved scale1
+  for channel27; expanded checkpoints also did so for26, following the historical
+  IQR<1e-8 rule. This leaves variation tiny, not standardized. It is not proof
+  that correcting the scaler solves detection or explains every transfer failure.
+- Several external scores are not comparable: combined rare/anomaly events,
+  binary windows, row-based event metrics, target adaptation, or test selection.
+  RecurRef's reported anomaly-only0.57579 is explicitly post-hoc test-selected;
+  no independently validated solution was reproduced here.
+
+New isolated `esa_thesis/mission2_features.py` preserves tiny positive scales,
+explicit constants and causal raw observation features. Nine new tests and all
+seven corrected-evaluator tests passed. One initial empty-stream test failed
+and was fixed before that pass. No frozen historical source was edited.
+Reproducer: `scripts/research/audit_mission2_reference_panel.py`. Compact audits
+and source inventory: `docs/research/tables/mission2-research-2026-12-18/`.
+Read-only external snapshots: `outputs/mission2-research-20261218/sources/`;
+do not publish third-party full texts/code as our source contribution.
+
+Next: finish executable causal feature/scoring/selection specification, implement
+the CPU baseline comparison, independently verify complete preparation, and
+freeze inputs/source/runtime/service before any fit. Resolve applicability of
+the earlier current-machine migration exception to this new study before launch;
+the user's prior explicit exception was for PCA. Do all independent preparation
+work first. No destination verification is claimed. Regenerate the migration
+manifest immediately before any future full-project transfer. The old PCA,
+cross-mission and adaptation services were checked inactive, MainPID0; no new
+research worker was started. Do not restart a completed experiment.
+
 **12 December 2026, 16:50 UTC — PCA study delivered; service and follow-up closed.**
 
 The authorized study is complete: 18/18 source fits and 18/18 jointly frozen

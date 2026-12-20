@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-12-20T06:02:22.916834+00:00",
+  "file": "outputs/mission2-native-20261220/ESA_thesis_results_full_and_historical_20261220.xlsx",
+  "sha256": "57925407bb20940e736a384eabe4d8dd53f42a1d47b0fd14d20423acfb0893d6",
+  "source_sha256": "92bd1c9d8814109c41ece31b8c1df9ccdcb8b527e98dec7f7b32d2b24e7e9d87",
+  "historical_sheets_preserved": 10,
+  "historical_values_formulas_types_styles_unchanged": true,
+  "calculation_and_opening_view_preserved": true,
+  "metric_records": 280,
+  "event_id_records": 280,
+  "summary_rows": 14,
+  "cached_formula_values_match": true,
+  "formula_propagation_verified_on_reopened_copy": true,
+  "formula_errors": 0,
+  "visual_previews_inspected": true
+}

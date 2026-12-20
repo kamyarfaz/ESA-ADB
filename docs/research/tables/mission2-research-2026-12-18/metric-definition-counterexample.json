@@ -1,0 +1,24 @@
+{
+  "purpose": "Illustrate why channel-row recall is not unique-ID recall; third-party code was not executed",
+  "scenario": "One ID has two disjoint channel-annotation intervals; prediction covers only the first",
+  "corrected_evaluator": {
+    "EW_F_0.50": 1.0,
+    "EW_precision": 1.0,
+    "EW_recall": 1.0,
+    "TPe": 1,
+    "FPe": 0,
+    "FNe": 0,
+    "num_true_events": 1,
+    "num_pred_events": 1,
+    "alarming_precision": 1.0,
+    "nominal_seconds": 15.0,
+    "false_positive_seconds": 0.0,
+    "nominal_false_alarm_rate": 0.0,
+    "false_alarms_per_day": 0.0,
+    "metric_version": "esa-ew-id-duration-v1"
+  },
+  "row_recall_by_inspected_external_formula": 0.5,
+  "unique_id_recall": 1.0,
+  "external_source": "https://github.com/JSempereH/ESA-ADB-anomaly-detection/blob/809b32c205a65f0ff5cbc5f12685087e377e0102/src/esa_adb/evaluation.py",
+  "passed": true
+}

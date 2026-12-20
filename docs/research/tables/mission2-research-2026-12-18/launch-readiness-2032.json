@@ -1,0 +1,428 @@
+{
+  "time": "2026-12-18T20:32:46.832327+00:00",
+  "ready_for_authorization": true,
+  "status": "awaiting_current_machine_authorization_not_frozen_not_launched",
+  "collections": 14,
+  "group_components": 112,
+  "completed_fits": 0,
+  "completed_selections": 0,
+  "assessment_accessed": false,
+  "destination_copy_verified": false,
+  "current_machine_new_study_authorization_present": false,
+  "source": {
+    "esa_thesis/mission2_native.py": "42bf745ca0685a7905d22e2f49f5c454f747ae3f8922aaef15d7cdd92f504b77",
+    "esa_thesis/mission2_features.py": "1828534ddc5dafaeed002e45e89906e76b29b251e8f1050d1b3e7e80558ec049",
+    "esa_thesis/mission2_native_preparation.py": "21a2d571cca267d5b7adc9d1761c74690ed8635bc89c7c24a6a75c0de770d3a5",
+    "esa_thesis/mission2_native_runner.py": "7d842d6b9b71eb7812c509a17bf6028a40430dcd38e7e422669addc84dae345e",
+    "esa_thesis/evaluation/esa.py": "8a93619dc08c1127249e92956cd5d03a420dcddb8d7e8e5c0683477255d19cdf",
+    "scripts/research/esa-mission2-native.service": "e1687eb89a7939f4e4abeca18d800bfbdf7aadb3c569b040350d68ce9dd11a65",
+    "docs/research/mission2-native-baseline-protocol-2026-12-18.md": "3c1c5e4489cfc0d737eed4a2e2c5ce1f9d3adcbd2f96fa338811ea9de13df3e4",
+    "scripts/research/check_mission2_native_readiness.py": "955b11d71443d8cacad1b63b41a2b42fe90c54409de159fdcc06a8f1ece7bbec"
+  },
+  "runtime": {
+    "python": "3.9.23 | packaged by conda-forge | (main, Jun  4 2025, 17:57:12) \n[GCC 13.3.0]",
+    "executable": "/home/k_faz/miniforge3/envs/esa-thesis/bin/python",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "packages": [
+      [
+        "annotated-types",
+        "0.7.0"
+      ],
+      [
+        "certifi",
+        "2026.7.22"
+      ],
+      [
+        "charset-normalizer",
+        "3.5.2"
+      ],
+      [
+        "click",
+        "8.1.8"
+      ],
+      [
+        "cycler",
+        "0.12.1"
+      ],
+      [
+        "eval_type_backport",
+        "0.4.0"
+      ],
+      [
+        "filelock",
+        "3.19.1"
+      ],
+      [
+        "fonttools",
+        "4.60.2"
+      ],
+      [
+        "fsspec",
+        "2025.10.0"
+      ],
+      [
+        "gitdb",
+        "4.0.12"
+      ],
+      [
+        "gitpython",
+        "3.2.0"
+      ],
+      [
+        "idna",
+        "3.20"
+      ],
+      [
+        "jinja2",
+        "3.1.6"
+      ],
+      [
+        "joblib",
+        "1.5.3"
+      ],
+      [
+        "kiwisolver",
+        "1.4.7"
+      ],
+      [
+        "markupsafe",
+        "3.0.2"
+      ],
+      [
+        "matplotlib",
+        "3.5.3"
+      ],
+      [
+        "mpmath",
+        "1.3.0"
+      ],
+      [
+        "networkx",
+        "3.2.1"
+      ],
+      [
+        "numpy",
+        "1.26.4"
+      ],
+      [
+        "nvidia-cublas-cu12",
+        "12.4.5.8"
+      ],
+      [
+        "nvidia-cuda-cupti-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cuda-nvrtc-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cuda-runtime-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cudnn-cu12",
+        "9.1.0.70"
+      ],
+      [
+        "nvidia-cufft-cu12",
+        "11.2.1.3"
+      ],
+      [
+        "nvidia-curand-cu12",
+        "10.3.5.147"
+      ],
+      [
+        "nvidia-cusolver-cu12",
+        "11.6.1.9"
+      ],
+      [
+        "nvidia-cusparse-cu12",
+        "12.3.1.170"
+      ],
+      [
+        "nvidia-cusparselt-cu12",
+        "0.6.2"
+      ],
+      [
+        "nvidia-nccl-cu12",
+        "2.21.5"
+      ],
+      [
+        "nvidia-nvjitlink-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-nvtx-cu12",
+        "12.4.127"
+      ],
+      [
+        "packaging",
+        "26.3"
+      ],
+      [
+        "pandas",
+        "2.3.3"
+      ],
+      [
+        "pillow",
+        "11.3.0"
+      ],
+      [
+        "pip",
+        "26.0.1"
+      ],
+      [
+        "platformdirs",
+        "4.4.0"
+      ],
+      [
+        "portion",
+        "2.4.1"
+      ],
+      [
+        "protobuf",
+        "6.33.6"
+      ],
+      [
+        "pydantic",
+        "2.13.5"
+      ],
+      [
+        "pydantic_core",
+        "2.46.5"
+      ],
+      [
+        "pyparsing",
+        "3.3.3"
+      ],
+      [
+        "python-dateutil",
+        "2.9.0.post0"
+      ],
+      [
+        "pytz",
+        "2026.5"
+      ],
+      [
+        "pyyaml",
+        "6.0.3"
+      ],
+      [
+        "requests",
+        "2.32.5"
+      ],
+      [
+        "scikit-learn",
+        "1.6.1"
+      ],
+      [
+        "scipy",
+        "1.11.4"
+      ],
+      [
+        "sentry-sdk",
+        "2.72.0"
+      ],
+      [
+        "setuptools",
+        "80.9.0"
+      ],
+      [
+        "six",
+        "1.17.0"
+      ],
+      [
+        "smmap",
+        "5.0.3"
+      ],
+      [
+        "sortedcontainers",
+        "2.4.0"
+      ],
+      [
+        "sympy",
+        "1.13.1"
+      ],
+      [
+        "threadpoolctl",
+        "3.7.0"
+      ],
+      [
+        "timeeval",
+        "1.2.7"
+      ],
+      [
+        "torch",
+        "2.6.0+cu124"
+      ],
+      [
+        "triton",
+        "3.2.0"
+      ],
+      [
+        "typing-inspection",
+        "0.4.2"
+      ],
+      [
+        "typing_extensions",
+        "4.16.0"
+      ],
+      [
+        "tzdata",
+        "2026.5"
+      ],
+      [
+        "urllib3",
+        "2.6.3"
+      ],
+      [
+        "wandb",
+        "0.26.1"
+      ],
+      [
+        "wheel",
+        "0.45.1"
+      ]
+    ],
+    "threads": {
+      "OMP_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    }
+  },
+  "jobs": [
+    {
+      "name": "reference_robust_det",
+      "panel": "reference",
+      "method": "robust",
+      "seed": null
+    },
+    {
+      "name": "reference_iforest_42",
+      "panel": "reference",
+      "method": "iforest",
+      "seed": 42
+    },
+    {
+      "name": "reference_iforest_43",
+      "panel": "reference",
+      "method": "iforest",
+      "seed": 43
+    },
+    {
+      "name": "reference_iforest_44",
+      "panel": "reference",
+      "method": "iforest",
+      "seed": 44
+    },
+    {
+      "name": "reference_regime_42",
+      "panel": "reference",
+      "method": "regime",
+      "seed": 42
+    },
+    {
+      "name": "reference_regime_43",
+      "panel": "reference",
+      "method": "regime",
+      "seed": 43
+    },
+    {
+      "name": "reference_regime_44",
+      "panel": "reference",
+      "method": "regime",
+      "seed": 44
+    },
+    {
+      "name": "full_robust_det",
+      "panel": "full",
+      "method": "robust",
+      "seed": null
+    },
+    {
+      "name": "full_iforest_42",
+      "panel": "full",
+      "method": "iforest",
+      "seed": 42
+    },
+    {
+      "name": "full_iforest_43",
+      "panel": "full",
+      "method": "iforest",
+      "seed": 43
+    },
+    {
+      "name": "full_iforest_44",
+      "panel": "full",
+      "method": "iforest",
+      "seed": 44
+    },
+    {
+      "name": "full_regime_42",
+      "panel": "full",
+      "method": "regime",
+      "seed": 42
+    },
+    {
+      "name": "full_regime_43",
+      "panel": "full",
+      "method": "regime",
+      "seed": 43
+    },
+    {
+      "name": "full_regime_44",
+      "panel": "full",
+      "method": "regime",
+      "seed": 44
+    }
+  ],
+  "preparation_sha256": "4821d85f8bed2a8df12678ea499c8fbef0c3594a8b1cf7fff8a7a31e1048c888",
+  "preparation_audit_sha256": "c1e570576f9551093ee7b58fe0730578098f50994b58cb15f22e02fceb8d565d",
+  "tests_sha256": "5f415aee1c7d9879634785b469e37e2a7f120f6ad9ec101159d76354877afd5e",
+  "raw_files_checked": 104,
+  "prepared_files_checked": 552,
+  "sampling_plans_checked": 52,
+  "services": {
+    "esa-pca-transfer.service": {
+      "MainPID": "0",
+      "LoadState": "loaded",
+      "ActiveState": "inactive",
+      "FragmentPath": "/home/k_faz/.config/systemd/user/esa-pca-transfer.service",
+      "UnitFileState": "disabled"
+    },
+    "esa-transfer-adaptation.service": {
+      "MainPID": "0",
+      "LoadState": "loaded",
+      "ActiveState": "inactive",
+      "FragmentPath": "/home/k_faz/.config/systemd/user/esa-transfer-adaptation.service",
+      "UnitFileState": "disabled"
+    },
+    "esa-cross-mission-study-v2.service": {
+      "MainPID": "0",
+      "LoadState": "loaded",
+      "ActiveState": "inactive",
+      "FragmentPath": "/home/k_faz/.config/systemd/user/esa-cross-mission-study-v2.service",
+      "UnitFileState": "disabled"
+    },
+    "esa-mission2-native.service": {
+      "MainPID": "0",
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "FragmentPath": "",
+      "UnitFileState": ""
+    }
+  },
+  "service_verification": {
+    "returncode": 0,
+    "output": ""
+  },
+  "resource_snapshot": {
+    "available_ram_bytes": 21844574208,
+    "free_swap_bytes": 353366016,
+    "free_disk_bytes": 593479868416,
+    "cpu_count": 16,
+    "gpu_required": false
+  },
+  "preparation_failure_receipt_sha256": "aef68d6d82a79aa9d80e2bbe719efd15d3da3e4b0124d7c0a5b481630b54f3a7"
+}

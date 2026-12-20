@@ -1,0 +1,25 @@
+{
+  "time": "2026-12-18T20:32:14.544455+00:00",
+  "passed": true,
+  "tests": 5,
+  "scope": "synthetic calibration-auditor regression tests only",
+  "actual_calibration_verified": false,
+  "actual_fits": 0,
+  "actual_selections": 0,
+  "assessment_accessed": false,
+  "command": "OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /home/k_faz/miniforge3/envs/esa-thesis/bin/python scripts/research/test_mission2_native_calibration_verifier.py",
+  "sources": {
+    "scripts/research/verify_mission2_native_calibration.py": "20d96bf77e85609543d5e46377c3b2f1602120e720f8e9a779ac2c8aa03d8ec2",
+    "scripts/research/test_mission2_native_calibration_verifier.py": "540576e15f51e0c2021ed8a44905001d22392265d0e95906af53f8ef083fdff1"
+  },
+  "log": "outputs/mission2-research-20261218/logs/calibration-verifier-tests-attempt01-20261218.log",
+  "log_sha256": "da06a1d8e1e195ce3e622756e438cf7120b8ef30cd5e4e14bb1391c841d3936d",
+  "checks": [
+    "all three synthetic saved detectors independently replayed without production scoring wrappers or refitting",
+    "training normalization and sampled row tampering rejected",
+    "all calibration grid rows and capped selection replayed; corrupted metric and selection rejected",
+    "all-fourteen gate and selection artifact corruption rejection",
+    "unique event IDs, neutral intervals, final closed endpoint",
+    "causal persistence, missing resets, strict threshold, no-alarm, future invariance"
+  ]
+}

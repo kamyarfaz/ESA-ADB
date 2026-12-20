@@ -1,0 +1,40 @@
+{
+  "time": "2026-12-19T11:19:46.517307+00:00",
+  "stage": "sequential fitting and calibration",
+  "completed_panel_fits": 2,
+  "completed_selections": 2,
+  "planned_panel_fits": 14,
+  "completed_group_fits": 7,
+  "planned_group_fits": 112,
+  "artifact_files_verified": 38,
+  "workers": [
+    3661618
+  ],
+  "service_state": "MainPID=3661618\nMemoryCurrent=4988006400\nCPUUsageNSec=85945279000\nActiveState=active\nSubState=running\n",
+  "source_and_installed_service_match_freeze": true,
+  "failures_present": false,
+  "assessment_started": false,
+  "rows": [
+    {
+      "name": "reference_robust_det",
+      "completed_group_fits": 3,
+      "total_groups": 3,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "reference_iforest_42",
+      "completed_group_fits": 3,
+      "total_groups": 3,
+      "fit_complete": true,
+      "selection_complete": true
+    },
+    {
+      "name": "reference_iforest_43",
+      "completed_group_fits": 1,
+      "total_groups": 3,
+      "fit_complete": false,
+      "selection_complete": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "time": "2026-12-19T23:54:44.133967+00:00",
+  "fits_complete": 14,
+  "selections_complete": 14,
+  "fit_group_components": 112,
+  "assessment_collections_complete": 1,
+  "assessment_components_complete": 3,
+  "service": {
+    "MainPID": "285066",
+    "Result": "success",
+    "ExecMainStartTimestamp": "Sun 2026-12-20 00:53:12 CET",
+    "MemoryCurrent": "4947853312",
+    "MemoryPeak": "5003886592",
+    "ActiveState": "active",
+    "SubState": "running",
+    "DropInPaths": "",
+    "UnitFileState": "static"
+  },
+  "workers": [
+    "285066"
+  ],
+  "completed_score_hashes_checked": 12,
+  "assessment_source_and_installed_unit_match": true,
+  "preparation_audit_sha256": "9caa72753bad4bcc6958edd8ea895491ac5aae9f31a2bb92f6aef458207c1f8e",
+  "retained_assessment_failures": [
+    {
+      "time": "2026-12-19T17:44:58.140565+00:00",
+      "stage": "freeze",
+      "type": "ValueError",
+      "message": "Runtime fingerprint changed"
+    }
+  ],
+  "assessment_results_verified": false,
+  "new_failures": 0
+}

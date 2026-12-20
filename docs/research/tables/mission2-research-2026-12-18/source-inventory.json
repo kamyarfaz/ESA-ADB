@@ -1,0 +1,334 @@
+{
+  "papers": [
+    {
+      "name": "esa-benchmark",
+      "url": "https://data.mlr.press/assets/pdf/v03-23.pdf",
+      "bytes": 9933112,
+      "sha256": "7dafaa32428701d1f3dba8984890b094abb98b02e96dba294c278340471304cf"
+    },
+    {
+      "name": "hierarchical-ensemble",
+      "url": "https://arxiv.org/pdf/2605.06681",
+      "bytes": 707898,
+      "sha256": "0498d28211506f93bbaf883d1e9b6c3905113b2229fe004d8e5b0689f7563908"
+    },
+    {
+      "name": "adaptive-evt",
+      "url": "https://arxiv.org/pdf/2609.10017",
+      "bytes": 1516275,
+      "sha256": "e2fcc6c5f70102fbe5cc021b42f8ae3ea5e034c08e3546bb7e9fff161a194cb0"
+    },
+    {
+      "name": "deployable-benchmark",
+      "url": "https://arxiv.org/pdf/2607.07335",
+      "bytes": 250013,
+      "sha256": "6117391d5a3cd6ae4b7fdbe7332341a466d6a8d063bfec221909b1e0915c4610"
+    },
+    {
+      "name": "smed-phm2025",
+      "url": "https://papers.phmsociety.org/index.php/phmap/article/download/4465/phmap_2025_4465",
+      "bytes": 1926458,
+      "sha256": "38f20559c8acbbde8960ebbc3f6fe00588aafb0764aa65a8746bc0716cf1f57c"
+    },
+    {
+      "name": "adaptive-federated",
+      "url": "https://www.publications.scrs.in/chapter/pdf/view/652",
+      "bytes": 185075,
+      "sha256": "a84fad69747e75b06db3cfd25d98474ebca3724bbe2bf690e3f39b7b419d74b9"
+    }
+  ],
+  "repositories": [
+    {
+      "repo": "JSempereH/ESA-ADB-anomaly-detection",
+      "commit": "809b32c205a65f0ff5cbc5f12685087e377e0102",
+      "license": "NOASSERTION",
+      "readme": "outputs/mission2-research-20261218/sources/JSempereH--ESA-ADB-anomaly-detection--README.md",
+      "sha256": "6dc41418f140282de605afc92aa95dbaf2b63dbbc573280a129fdc80d4fe8c8f",
+      "bytes": 39789,
+      "tree_truncated": false
+    },
+    {
+      "repo": "shataksha45-shiiii/esa-adb-cross-mission",
+      "commit": "88640118c1afc8ab51235b647d2cbe635fdd5123",
+      "license": "MIT",
+      "readme": "outputs/mission2-research-20261218/sources/shataksha45-shiiii--esa-adb-cross-mission--README.md",
+      "sha256": "bad4d7568dafa38bb329053bafa95d8656afe28aed19fc6aafab173974578e5a",
+      "bytes": 16534,
+      "tree_truncated": false
+    },
+    {
+      "repo": "niwhashini/Zero_Shot_TSFMs_on_ESA-ADB",
+      "commit": "bc7963f339212c67a5bd292e7ef564e04816b961",
+      "license": null,
+      "readme": "outputs/mission2-research-20261218/sources/niwhashini--Zero_Shot_TSFMs_on_ESA-ADB--README.md",
+      "sha256": "e9f1d9118fae1355add888355d9ff52a8ff6ca8080cd9e79c684ba7abb8a689b",
+      "bytes": 8062,
+      "tree_truncated": false
+    },
+    {
+      "repo": "jirungx/RecurRef-AD",
+      "commit": "8eef53f9a2a1253414b1311087e886eda77bb7d7",
+      "license": null,
+      "readme": "outputs/mission2-research-20261218/sources/jirungx--RecurRef-AD--README.md",
+      "sha256": "85fc79da079fe6d596afaa4b5f4d4c8ba19ea1a759961b3a5ea56680e2c92836",
+      "bytes": 3654,
+      "tree_truncated": false
+    },
+    {
+      "repo": "skapyskar/hitshrink",
+      "commit": "9e169db488eaedc3aabed6f0d304fd6929f903a1",
+      "license": null,
+      "readme": "outputs/mission2-research-20261218/sources/skapyskar--hitshrink--README.md",
+      "sha256": "922618ede9d2542538870f9923580d45bfea61ad234100eaee370177c7817f5a",
+      "bytes": 8696,
+      "tree_truncated": false
+    },
+    {
+      "repo": "Alessandro-Lucchetti/esa-adb-benchmarking",
+      "commit": "ba095353913465c9974c3999ad26fdb3ca93cef9",
+      "license": "MIT",
+      "readme": "outputs/mission2-research-20261218/sources/Alessandro-Lucchetti--esa-adb-benchmarking--README.md",
+      "sha256": "e295a08fb2aa8eec2b3e1e06fb45b9293b6e1e7bdec7a4cf9db04f6f74f6bbfa",
+      "bytes": 12882,
+      "tree_truncated": false
+    },
+    {
+      "repo": "shreyaskodithyala2/Capstone",
+      "commit": "a9e9ee2686ad63e47c658836daea54806f439513",
+      "license": null,
+      "readme": "outputs/mission2-research-20261218/sources/shreyaskodithyala2--Capstone--README.md",
+      "sha256": "813388fbd73012921db30c3b47e8e5afb9d17b085f421893c3c2327126cf413e",
+      "bytes": 2134,
+      "tree_truncated": false
+    },
+    {
+      "repo": "xujinhuan-07/MSTF-AD",
+      "commit": "1c20170f55f03c6436ac7e40d266b0eaa9be5404",
+      "license": null,
+      "readme": "outputs/mission2-research-20261218/sources/xujinhuan-07--MSTF-AD--README.md",
+      "sha256": "aa159a09e51063bf04d87208c8d7b418ed55f6a97340352108d77b954558ddfc",
+      "bytes": 49096,
+      "tree_truncated": false
+    }
+  ],
+  "local_snapshot_root": "outputs/mission2-research-20261218/sources",
+  "snapshot_files": {
+    "Alessandro-Lucchetti--esa-adb-benchmarking--README.md": {
+      "bytes": 12882,
+      "sha256": "e295a08fb2aa8eec2b3e1e06fb45b9293b6e1e7bdec7a4cf9db04f6f74f6bbfa"
+    },
+    "Alessandro-Lucchetti--esa-adb-benchmarking--tree.json": {
+      "bytes": 62746,
+      "sha256": "64d9b1c86c4dc588d37c5a0f6948a6e6bab9544b43445ccb5420d1c57d2f0972"
+    },
+    "JSempereH--ESA-ADB-anomaly-detection/LICENSE": {
+      "bytes": 14536,
+      "sha256": "c8f6ed85827deca96ba772bd9cca97f33f5e51092cb2a56642af0a8648f35f42"
+    },
+    "JSempereH--ESA-ADB-anomaly-detection/configs/mission2.yaml": {
+      "bytes": 530,
+      "sha256": "601bd0ff79b2047838de4782a44c5838e8014ef05c9ae7898f03df9d592ccdca"
+    },
+    "JSempereH--ESA-ADB-anomaly-detection/docs/leaderboard.md": {
+      "bytes": 5907,
+      "sha256": "b91d3b1701f26554f51fa6fecc4131f3a8bec925d913732985f93ff636977441"
+    },
+    "JSempereH--ESA-ADB-anomaly-detection/scripts/analyze_leaderboard.py": {
+      "bytes": 7526,
+      "sha256": "d555c56e0b011c57a3549f613085fbf7ecd407b41e47bafb7aa25c7dfae7f73e"
+    },
+    "JSempereH--ESA-ADB-anomaly-detection/src/esa_adb/evaluation.py": {
+      "bytes": 19632,
+      "sha256": "0fde22d1d0b64af260c7f6f8abe03bbc785c1971e7746f63ad6867d631a297bf"
+    },
+    "JSempereH--ESA-ADB-anomaly-detection/src/esa_adb/preprocessing/resample.py": {
+      "bytes": 5457,
+      "sha256": "47ced6adbc9a4621e1a8344ca8778b0d8aeeedff8bbf01c7661b9c83b4c1224a"
+    },
+    "JSempereH--ESA-ADB-anomaly-detection--README.md": {
+      "bytes": 39789,
+      "sha256": "6dc41418f140282de605afc92aa95dbaf2b63dbbc573280a129fdc80d4fe8c8f"
+    },
+    "JSempereH--ESA-ADB-anomaly-detection--tree.json": {
+      "bytes": 70587,
+      "sha256": "e6187aaacc34c7e68ea1dcd09dc7daf5fca48c7bc14887b0009a1df604e5360f"
+    },
+    "adaptive-evt.pdf": {
+      "bytes": 1516275,
+      "sha256": "e2fcc6c5f70102fbe5cc021b42f8ae3ea5e034c08e3546bb7e9fff161a194cb0"
+    },
+    "adaptive-evt.txt": {
+      "bytes": 34768,
+      "sha256": "282f24ceb40a97cd2d41848502684b067a20c127480d4ed3493c04a189c8a764"
+    },
+    "adaptive-federated.pdf": {
+      "bytes": 185075,
+      "sha256": "a84fad69747e75b06db3cfd25d98474ebca3724bbe2bf690e3f39b7b419d74b9"
+    },
+    "adaptive-federated.txt": {
+      "bytes": 38834,
+      "sha256": "0f82e199a5974ad86d5ff00ae3cbdc72d9d4e78052f91fafc50dd79c93def2b1"
+    },
+    "code-acquisition.json": {
+      "bytes": 4852,
+      "sha256": "428c4a8c06c6c655a247a405b82eb01e055dc3db020e4895eb6d2465ea9f74be"
+    },
+    "deployable-benchmark.pdf": {
+      "bytes": 250013,
+      "sha256": "6117391d5a3cd6ae4b7fdbe7332341a466d6a8d063bfec221909b1e0915c4610"
+    },
+    "deployable-benchmark.txt": {
+      "bytes": 45315,
+      "sha256": "9ac9c5a9d9caee50984b1394e4da62af38ad06577dc2bea130c916f5a6be365e"
+    },
+    "esa-benchmark.pdf": {
+      "bytes": 9933112,
+      "sha256": "7dafaa32428701d1f3dba8984890b094abb98b02e96dba294c278340471304cf"
+    },
+    "esa-benchmark.txt": {
+      "bytes": 229221,
+      "sha256": "7b546954737c0abb6411e6c906aa91104b936f7ce7bac377e87b664bf685afe6"
+    },
+    "esa-table19.png": {
+      "bytes": 289662,
+      "sha256": "82d9e21b04c332c91163fca8266832f32ab2d1e4677edda100ba0cc57c4d928f"
+    },
+    "github-acquisition.json": {
+      "bytes": 2942,
+      "sha256": "44321fb5eb0f924ee4a7f754342cacf9c0c6d9bbbdf3ae58cf2bd41e6ad538d5"
+    },
+    "hierarchical-ensemble.pdf": {
+      "bytes": 707898,
+      "sha256": "0498d28211506f93bbaf883d1e9b6c3905113b2229fe004d8e5b0689f7563908"
+    },
+    "hierarchical-ensemble.txt": {
+      "bytes": 44462,
+      "sha256": "8f3cf1f8610137367c0b3c15158eda84bc8b600adc04f46dd1d8a1a8aad2b154"
+    },
+    "jirungx--RecurRef-AD/config/expected_esa.json": {
+      "bytes": 34596,
+      "sha256": "7dc6ea3259ff8469749c79bf3ffcba9d18c2e0297efb148d219428af04760511"
+    },
+    "jirungx--RecurRef-AD/config/frozen_esa.json": {
+      "bytes": 17005,
+      "sha256": "7c8dcd3e6c1f9614d7a59c48a6907a71a61f05c4dd149d99d7da14e89bafc5c8"
+    },
+    "jirungx--RecurRef-AD/esa_benchmark/evaluation.py": {
+      "bytes": 2663,
+      "sha256": "a5e4ee2bef3c79289f608ba874beebd5719079d745554b2290aea233672bf9ee"
+    },
+    "jirungx--RecurRef-AD/esa_benchmark/metrics.py": {
+      "bytes": 20316,
+      "sha256": "93bbc74b089c38a01cb57328c8c4afc8b56bd4c8726a6eb39870a0f233afb8c3"
+    },
+    "jirungx--RecurRef-AD--README.md": {
+      "bytes": 3654,
+      "sha256": "85fc79da079fe6d596afaa4b5f4d4c8ba19ea1a759961b3a5ea56680e2c92836"
+    },
+    "jirungx--RecurRef-AD--tree.json": {
+      "bytes": 6450,
+      "sha256": "20658dc48e06c0a09c231dcd5a036a1cfd38225b87beda03e5af7474ce5a1f2d"
+    },
+    "niwhashini--Zero_Shot_TSFMs_on_ESA-ADB/stage2/mission1_foundation_metrics.py": {
+      "bytes": 14233,
+      "sha256": "35e10b8c6fca72d49bffbd746654d8b892f38172b29206dcb9cfd8f0020e3c2b"
+    },
+    "niwhashini--Zero_Shot_TSFMs_on_ESA-ADB--README.md": {
+      "bytes": 8062,
+      "sha256": "e9f1d9118fae1355add888355d9ff52a8ff6ca8080cd9e79c684ba7abb8a689b"
+    },
+    "niwhashini--Zero_Shot_TSFMs_on_ESA-ADB--tree.json": {
+      "bytes": 3565,
+      "sha256": "f25ec0472c9a5b7a22099c2e82b097d92f80cd5d830377f3a71320db49d04cf3"
+    },
+    "paper-acquisition.json": {
+      "bytes": 1017,
+      "sha256": "2b9644c179fd253cd764651d7ca96c72dd7ad8991b63c297ef4655eef022d3dd"
+    },
+    "shataksha45-shiiii--esa-adb-cross-mission/notes/step10-baselines-and-final-test.md": {
+      "bytes": 6410,
+      "sha256": "b8964fe26d8177f02ff6863ae8b909de7c9a98c2d678b7179c02d6097a262c6d"
+    },
+    "shataksha45-shiiii--esa-adb-cross-mission/results/final_step10.csv": {
+      "bytes": 28046,
+      "sha256": "036ddd21daf271dc08910bbdda406f79dffe43c18b8a2464c9bd333cab5aba49"
+    },
+    "shataksha45-shiiii--esa-adb-cross-mission/src/evaluator.py": {
+      "bytes": 4863,
+      "sha256": "14e32cd127fc9ace4ce711ea049df8f610d6d040a09933a3c35753c750756f17"
+    },
+    "shataksha45-shiiii--esa-adb-cross-mission/src/preprocess.py": {
+      "bytes": 1751,
+      "sha256": "37e33e44ec11a0e4ccfbcd0fd95adf8fe1e2ed7210398bd9bc18ca842dc8fccb"
+    },
+    "shataksha45-shiiii--esa-adb-cross-mission--README.md": {
+      "bytes": 16534,
+      "sha256": "bad4d7568dafa38bb329053bafa95d8656afe28aed19fc6aafab173974578e5a"
+    },
+    "shataksha45-shiiii--esa-adb-cross-mission--tree.json": {
+      "bytes": 64850,
+      "sha256": "d86315188f48cdb24fe13f1e8a68ada74bfdce591731a7bea689b40e79efb1d8"
+    },
+    "shreyaskodithyala2--Capstone/preprocessing/extract_features.py": {
+      "bytes": 4497,
+      "sha256": "bb3dfa3cbf32c4ae006c6f07b6f1c4d3a91a70bca08cf2bac49150ab4932260c"
+    },
+    "shreyaskodithyala2--Capstone/tgdn_model/README.md": {
+      "bytes": 4978,
+      "sha256": "d9f837b2c2320df690118ace75668ae764fe56ed8d3f090caa77d76b61122719"
+    },
+    "shreyaskodithyala2--Capstone/tgdn_model/core/config.py": {
+      "bytes": 6569,
+      "sha256": "a396debc86ce7863eb1a0cfb0dfa1ea3ee1b4c437844e6b04a03e44cb5bd3f9a"
+    },
+    "shreyaskodithyala2--Capstone/tgdn_model/core/evaluate.py": {
+      "bytes": 9704,
+      "sha256": "618db4da6edea32a4f4934b79d2b293c04e0b2618c88237e0130445bba2ff57e"
+    },
+    "shreyaskodithyala2--Capstone/tgdn_model/core/period.py": {
+      "bytes": 8377,
+      "sha256": "63aa037620ce979151cfe91209b4dcb382f2acb50f12375182d000192342200a"
+    },
+    "shreyaskodithyala2--Capstone/tgdn_model/core/select.py": {
+      "bytes": 20014,
+      "sha256": "6cacdd15e3a62e4484429242a7c2c095beac5d091743caf9651046ed830eb4d1"
+    },
+    "shreyaskodithyala2--Capstone/tgdn_model/run.sh": {
+      "bytes": 952,
+      "sha256": "28c86fa867a29cbf16a438dcd779ea8c9f440caf1b254af2d8053bb90d228b37"
+    },
+    "shreyaskodithyala2--Capstone--README.md": {
+      "bytes": 2134,
+      "sha256": "813388fbd73012921db30c3b47e8e5afb9d17b085f421893c3c2327126cf413e"
+    },
+    "shreyaskodithyala2--Capstone--tree.json": {
+      "bytes": 64022,
+      "sha256": "568afc3635943ffd01839f55ec776a0b0492f15fd67b0d0160932e011de9843f"
+    },
+    "skapyskar--hitshrink--README.md": {
+      "bytes": 8696,
+      "sha256": "922618ede9d2542538870f9923580d45bfea61ad234100eaee370177c7817f5a"
+    },
+    "skapyskar--hitshrink--tree.json": {
+      "bytes": 22872,
+      "sha256": "a456d53e86f34b52123e414eac100a332409c70188d3334ad6b474a4d65abc2c"
+    },
+    "smed-phm2025.pdf": {
+      "bytes": 1926458,
+      "sha256": "38f20559c8acbbde8960ebbc3f6fe00588aafb0764aa65a8746bc0716cf1f57c"
+    },
+    "smed-phm2025.txt": {
+      "bytes": 83223,
+      "sha256": "bb69f7bfad302531037101df319fdb918122c5315a8c1c35828061b27c0bdd52"
+    },
+    "xujinhuan-07--MSTF-AD--README.md": {
+      "bytes": 49096,
+      "sha256": "aa159a09e51063bf04d87208c8d7b418ed55f6a97340352108d77b954558ddfc"
+    },
+    "xujinhuan-07--MSTF-AD--tree.json": {
+      "bytes": 816359,
+      "sha256": "f5d509f43ad4421307e4bfce1d8ea4d961bead47bea44a504111c66dc367df8c"
+    }
+  },
+  "notice": "Read-only research snapshots; external scores not reproduced; third-party code not executed"
+}

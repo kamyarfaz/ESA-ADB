@@ -1,0 +1,575 @@
+{
+  "passed": true,
+  "time": "2026-12-20T05:52:14.502695+00:00",
+  "verifier_sha256": "27cad3460cd0e7c63d29c99c87620d50cb59f5957403af8ef4052e5b98ca731d",
+  "report_receipt_sha256": "c0b9e8667e2ac7541ae2d43ab41c7ea93583d380d4fda964973333a572b1c228",
+  "assessment_freeze_sha256": "24596a3b0d96a267bb74d0f7d047227f12d42bc39101e276b6f87004c0a30464",
+  "preparation_audit_sha256": "9caa72753bad4bcc6958edd8ea895491ac5aae9f31a2bb92f6aef458207c1f8e",
+  "metric_records": 280,
+  "event_id_records": 280,
+  "predictions_fully_replayed": true,
+  "inference": "predetermined spots only; group aggregation checked at every timestamp",
+  "components": [
+    {
+      "job": "reference_robust_det",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_robust_det",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_robust_det",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_iforest_42",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_iforest_42",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_iforest_42",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_iforest_43",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_iforest_43",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_iforest_43",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_iforest_44",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_iforest_44",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_iforest_44",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_regime_42",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_regime_42",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_regime_42",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_regime_43",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_regime_43",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_regime_43",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_regime_44",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_regime_44",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "reference_regime_44",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "8",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "9",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "10",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "11",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "12",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "13",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "14",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "18",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "27",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_robust_det",
+      "group": "31",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "8",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "9",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "10",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "11",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "12",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "13",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "14",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "18",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "27",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_42",
+      "group": "31",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "8",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "9",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "10",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "11",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "12",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "13",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "14",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "18",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "27",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_43",
+      "group": "31",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "8",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "9",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "10",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "11",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "12",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "13",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "14",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "18",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "27",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_iforest_44",
+      "group": "31",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "8",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "9",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "10",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "11",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "12",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "13",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "14",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "18",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "27",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_42",
+      "group": "31",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "8",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "9",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "10",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "11",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "12",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "13",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "14",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "18",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "27",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_43",
+      "group": "31",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "1",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "2",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "5",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "8",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "9",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "10",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "11",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "12",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "13",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "14",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "18",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "27",
+      "inference_spots": 117
+    },
+    {
+      "job": "full_regime_44",
+      "group": "31",
+      "inference_spots": 117
+    }
+  ],
+  "new_fits": 0
+}

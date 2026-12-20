@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-18T17:30:21.434804+00:00",
+  "kind": "prelaunch_source_snapshot_not_experiment_freeze",
+  "files": {
+    "esa_thesis/mission2_native.py": "42bf745ca0685a7905d22e2f49f5c454f747ae3f8922aaef15d7cdd92f504b77",
+    "esa_thesis/mission2_features.py": "1828534ddc5dafaeed002e45e89906e76b29b251e8f1050d1b3e7e80558ec049",
+    "esa_thesis/mission2_native_preparation.py": "21a2d571cca267d5b7adc9d1761c74690ed8635bc89c7c24a6a75c0de770d3a5",
+    "esa_thesis/mission2_native_runner.py": "7d842d6b9b71eb7812c509a17bf6028a40430dcd38e7e422669addc84dae345e",
+    "esa_thesis/evaluation/esa.py": "8a93619dc08c1127249e92956cd5d03a420dcddb8d7e8e5c0683477255d19cdf",
+    "scripts/research/esa-mission2-native.service": "e1687eb89a7939f4e4abeca18d800bfbdf7aadb3c569b040350d68ce9dd11a65",
+    "docs/research/mission2-native-baseline-protocol-2026-12-18.md": "3c1c5e4489cfc0d737eed4a2e2c5ce1f9d3adcbd2f96fa338811ea9de13df3e4",
+    "scripts/research/check_mission2_native_readiness.py": "955b11d71443d8cacad1b63b41a2b42fe90c54409de159fdcc06a8f1ece7bbec",
+    "tests/thesis/test_mission2_features.py": "d3a5c1e5e86ffbc53eb618b2991c7dd2a7980d6ae571b5865f73137eb470f1c0",
+    "tests/thesis/test_mission2_native.py": "be460638358068c03ae257399aa6e68f6b6b7b9e4461eb8a76bfd1b33b0a6caf",
+    "tests/thesis/test_mission2_native_runner.py": "a583aa8ccbe9221bac96a64e6fcc399164db9df9c883c4d0ec659d27a2806cf6",
+    "tests/thesis/test_esa_evaluation.py": "0e80a24e50ed459b0744c8174efcea1b323172f93e962ba05d58bacafaaa7183",
+    "scripts/research/verify_mission2_native_preparation.py": "c02f1727cd58644d8cbd945af8e6733def74c0364ddafdeede771b4b37b414af"
+  },
+  "source_directory": "results_longrun/mission2_native_20261218_v1/prelaunch_source_20261218T1729",
+  "authorization_pending": true,
+  "real_detector_fits": 0
+}
