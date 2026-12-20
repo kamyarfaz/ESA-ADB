@@ -1,0 +1,177 @@
+{
+  "passed": true,
+  "time": "2026-12-19T23:52:33.918772+00:00",
+  "records": [
+    {
+      "group": "1",
+      "rows": 3062400,
+      "channels": [
+        "channel_25",
+        "channel_26",
+        "channel_27",
+        "channel_28"
+      ],
+      "feature_entries": 97996800,
+      "max_feature_absolute_error": 2.3841771046306803e-07,
+      "available": 3062180
+    },
+    {
+      "group": "2",
+      "rows": 3062400,
+      "channels": [
+        "channel_21",
+        "channel_22",
+        "channel_23",
+        "channel_24"
+      ],
+      "feature_entries": 97996800,
+      "max_feature_absolute_error": 1.6712235932914155e-06,
+      "available": 3062180
+    },
+    {
+      "group": "5",
+      "rows": 3062400,
+      "channels": [
+        "channel_18",
+        "channel_19",
+        "channel_20"
+      ],
+      "feature_entries": 73497600,
+      "max_feature_absolute_error": 0.0002441309279674897,
+      "available": 3062180
+    },
+    {
+      "group": "8",
+      "rows": 3062400,
+      "channels": [
+        "channel_15",
+        "channel_16",
+        "channel_17"
+      ],
+      "feature_entries": 73497600,
+      "max_feature_absolute_error": 0.00012153097395639634,
+      "available": 3062180
+    },
+    {
+      "group": "9",
+      "rows": 3062400,
+      "channels": [
+        "channel_12",
+        "channel_13",
+        "channel_14"
+      ],
+      "feature_entries": 73497600,
+      "max_feature_absolute_error": 0.00024252379898825893,
+      "available": 3062180
+    },
+    {
+      "group": "10",
+      "rows": 3062400,
+      "channels": [
+        "channel_9",
+        "channel_10",
+        "channel_11"
+      ],
+      "feature_entries": 73497600,
+      "max_feature_absolute_error": 3.8147941872068714e-07,
+      "available": 3062180
+    },
+    {
+      "group": "11",
+      "rows": 3062400,
+      "channels": [
+        "channel_73",
+        "channel_81"
+      ],
+      "feature_entries": 48998400,
+      "max_feature_absolute_error": 4.7547639958622767e-07,
+      "available": 3062180
+    },
+    {
+      "group": "12",
+      "rows": 3062400,
+      "channels": [
+        "channel_74",
+        "channel_82"
+      ],
+      "feature_entries": 48998400,
+      "max_feature_absolute_error": 9.473828441741716e-07,
+      "available": 3062180
+    },
+    {
+      "group": "13",
+      "rows": 3062400,
+      "channels": [
+        "channel_86",
+        "channel_87",
+        "channel_88",
+        "channel_89",
+        "channel_90",
+        "channel_91"
+      ],
+      "feature_entries": 146995200,
+      "max_feature_absolute_error": 2.3805627780149052e-07,
+      "available": 3062180
+    },
+    {
+      "group": "14",
+      "rows": 3062400,
+      "channels": [
+        "channel_70",
+        "channel_71",
+        "channel_72",
+        "channel_78",
+        "channel_79",
+        "channel_80"
+      ],
+      "feature_entries": 146995200,
+      "max_feature_absolute_error": 4.7664938662705936e-07,
+      "available": 3062180
+    },
+    {
+      "group": "18",
+      "rows": 3062400,
+      "channels": [
+        "channel_58",
+        "channel_59"
+      ],
+      "feature_entries": 48998400,
+      "max_feature_absolute_error": 2.3825976658287118e-07,
+      "available": 3062180
+    },
+    {
+      "group": "27",
+      "rows": 3062400,
+      "channels": [
+        "channel_96",
+        "channel_97",
+        "channel_98"
+      ],
+      "feature_entries": 73497600,
+      "max_feature_absolute_error": 2.2863247739479675e-07,
+      "available": 3062180
+    },
+    {
+      "group": "31",
+      "rows": 3062400,
+      "channels": [
+        "channel_75",
+        "channel_76",
+        "channel_77",
+        "channel_83",
+        "channel_84",
+        "channel_85"
+      ],
+      "feature_entries": 146995200,
+      "max_feature_absolute_error": 9.525026882784005e-07,
+      "available": 3062180
+    }
+  ],
+  "raw_value_cells": 143932800,
+  "feature_entries": 1151462400,
+  "preparation_sha256": "5b0cce29f47172a088bf8588d718e36aa4c5fa12e23704bc04e30d826cce130e",
+  "verifier_sha256": "27cad3460cd0e7c63d29c99c87620d50cb59f5957403af8ef4052e5b98ca731d",
+  "assessment_freeze_sha256": "24596a3b0d96a267bb74d0f7d047227f12d42bc39101e276b6f87004c0a30464",
+  "new_fits": 0,
+  "labels_used": false
+}

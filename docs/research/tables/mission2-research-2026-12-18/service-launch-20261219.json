@@ -1,0 +1,47 @@
+{
+  "time": "2026-12-19T11:18:18.486262+00:00",
+  "freeze_sha256": "9a0c93c578cedbbca8b1e101df06a8554b061bb632b8f5d1e3feaaf6ba952692",
+  "authorization_sha256": "c1e1532194ce070d13dd7b32de810e7200fd306cae3286798a42b276f573f369",
+  "verification_log_sha256": "68ede212aece5f9bcb2ff90308d4f4efbc88094b3998c3610ab42fcda21a2f83",
+  "installed_service_sha256": "e1687eb89a7939f4e4abeca18d800bfbdf7aadb3c569b040350d68ce9dd11a65",
+  "installed_service_matches_frozen_candidate": true,
+  "service_before_start": {
+    "Restart": "no",
+    "MainPID": "0",
+    "ExecStart": "{ path=/home/k_faz/miniforge3/envs/esa-thesis/bin/python ; argv[]=/home/k_faz/miniforge3/envs/esa-thesis/bin/python -m esa_thesis.mission2_native_runner run ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }",
+    "MemoryHigh": "8589934592",
+    "MemoryMax": "12884901888",
+    "MemorySwapMax": "0",
+    "Environment": "PYTHONUNBUFFERED=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2",
+    "WorkingDirectory": "/home/k_faz/projects/ESA-ADB",
+    "LoadState": "loaded",
+    "ActiveState": "inactive",
+    "FragmentPath": "/home/k_faz/.config/systemd/user/esa-mission2-native.service",
+    "DropInPaths": "",
+    "UnitFileState": "disabled"
+  },
+  "historical_services": {
+    "esa-pca-transfer.service": {
+      "MainPID": "0",
+      "ActiveState": "inactive",
+      "UnitFileState": "disabled"
+    },
+    "esa-transfer-adaptation.service": {
+      "MainPID": "0",
+      "ActiveState": "inactive",
+      "UnitFileState": "disabled"
+    },
+    "esa-cross-mission-study-v2.service": {
+      "MainPID": "0",
+      "ActiveState": "inactive",
+      "UnitFileState": "disabled"
+    }
+  },
+  "duplicate_workers": [],
+  "available_ram_bytes": 21473521664,
+  "free_disk_bytes": 594952462336,
+  "destination_copy_verified": false,
+  "readiness_receipt": "docs/research/tables/mission2-research-2026-12-18/launch-readiness-approved-20261219.json",
+  "readiness_status_note": "The unchanged prelaunch checker uses a historical static awaiting-status label; explicit authorization is recorded and verified separately.",
+  "automatic_boot_start_enabled": false
+}

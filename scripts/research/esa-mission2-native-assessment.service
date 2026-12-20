@@ -1,0 +1,22 @@
+[Unit]
+Description=ESA Mission2 frozen model assessment scoring only
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/k_faz/projects/ESA-ADB
+ExecStart=/home/k_faz/miniforge3/envs/esa-thesis/bin/python scripts/research/mission2_native_assessment.py score
+Environment=PYTHONUNBUFFERED=1
+Environment=OMP_NUM_THREADS=2
+Environment=MKL_NUM_THREADS=2
+Environment=OPENBLAS_NUM_THREADS=2
+MemoryAccounting=true
+MemoryHigh=8G
+MemoryMax=12G
+MemorySwapMax=0
+OOMPolicy=stop
+Nice=5
+Restart=no
+TimeoutStopSec=30
+StandardOutput=append:/home/k_faz/project-backups/run-logs/mission2-native-assessment-20261219.log
+StandardError=append:/home/k_faz/project-backups/run-logs/mission2-native-assessment-20261219.log

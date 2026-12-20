@@ -1,0 +1,110 @@
+{
+  "verified": true,
+  "checked_at_utc": "2026-12-20T06:03:21.978580+00:00",
+  "group_url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/groups/mission2-native-20261218-v1-evaluation",
+  "runs": 14,
+  "downloaded_metric_rows": 280,
+  "downloaded_event_id_records": 280,
+  "summary_numeric_values_checked": 1680,
+  "assessment_verification_sha256": "779b0c75d038fd421e9fa966421656fda04d4ebb34b0d59b1ab34836a41d3708",
+  "checked": [
+    {
+      "id": "m2native1218-eval-01",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-01",
+      "name": "reference_robust_det",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-02",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-02",
+      "name": "reference_iforest_42",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-03",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-03",
+      "name": "reference_iforest_43",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-04",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-04",
+      "name": "reference_iforest_44",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-05",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-05",
+      "name": "reference_regime_42",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-06",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-06",
+      "name": "reference_regime_43",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-07",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-07",
+      "name": "reference_regime_44",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-08",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-08",
+      "name": "full_robust_det",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-09",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-09",
+      "name": "full_iforest_42",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-10",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-10",
+      "name": "full_iforest_43",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-11",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-11",
+      "name": "full_iforest_44",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-12",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-12",
+      "name": "full_regime_42",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-13",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-13",
+      "name": "full_regime_43",
+      "metric_rows": 20,
+      "state": "finished"
+    },
+    {
+      "id": "m2native1218-eval-14",
+      "url": "https://wandb.ai/kamyarfaz-politecnico-di-torino/esa-thesis-finetuning/runs/m2native1218-eval-14",
+      "name": "full_regime_44",
+      "metric_rows": 20,
+      "state": "finished"
+    }
+  ]
+}

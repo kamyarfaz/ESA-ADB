@@ -1,0 +1,80 @@
+{
+  "time": "2026-12-20T05:58:40.381250+00:00",
+  "interpretation": "Annotation input coverage, not detection or localization",
+  "inventory": [
+    {
+      "ID": "id_612",
+      "annotated_channels": [
+        "channel_97"
+      ],
+      "reference_input_covered": false,
+      "full_input_covered": true
+    },
+    {
+      "ID": "id_615",
+      "annotated_channels": [
+        "channel_97"
+      ],
+      "reference_input_covered": false,
+      "full_input_covered": true
+    },
+    {
+      "ID": "id_622",
+      "annotated_channels": [
+        "channel_96"
+      ],
+      "reference_input_covered": false,
+      "full_input_covered": true
+    },
+    {
+      "ID": "id_631",
+      "annotated_channels": [
+        "channel_9",
+        "channel_11",
+        "channel_12",
+        "channel_13",
+        "channel_14",
+        "channel_18",
+        "channel_19",
+        "channel_20"
+      ],
+      "reference_input_covered": true,
+      "full_input_covered": true
+    },
+    {
+      "ID": "id_635",
+      "annotated_channels": [
+        "channel_70",
+        "channel_71",
+        "channel_72",
+        "channel_73",
+        "channel_74",
+        "channel_75",
+        "channel_76",
+        "channel_77",
+        "channel_78",
+        "channel_79",
+        "channel_80",
+        "channel_81",
+        "channel_82",
+        "channel_83",
+        "channel_84",
+        "channel_85"
+      ],
+      "reference_input_covered": false,
+      "full_input_covered": true
+    },
+    {
+      "ID": "id_644",
+      "annotated_channels": [
+        "channel_81"
+      ],
+      "reference_input_covered": false,
+      "full_input_covered": true
+    }
+  ],
+  "reference_covered": 1,
+  "full_covered": 6,
+  "labels_sha256": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+  "types_sha256": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5"
+}

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "command": "/home/k_faz/miniforge3/envs/esa-thesis/bin/python -m unittest discover -s tests/thesis -p test_mission2_features.py -q",
+      "tests": 9,
+      "result": "passed"
+    },
+    {
+      "command": "/home/k_faz/miniforge3/envs/esa-thesis/bin/python -m unittest discover -s tests/thesis -p test_esa_evaluation.py -q",
+      "tests": 7,
+      "result": "passed"
+    },
+    {
+      "command": "python3 -m py_compile scripts/research/audit_mission2_reference_panel.py esa_thesis/mission2_features.py tests/thesis/test_mission2_features.py",
+      "result": "passed"
+    },
+    {
+      "command": "git diff --check",
+      "result": "passed"
+    }
+  ],
+  "earlier_failure": "Initial empty-observation utility test raised UnboundLocalError; corrected before final 9-test pass",
+  "source_sha256": {
+    "esa_thesis/mission2_features.py": "e4199cbd00c9e6c847fe3f7196effa6bbf5401e7d5f3aa9bc6403027b1d8ee1a",
+    "tests/thesis/test_mission2_features.py": "d3a5c1e5e86ffbc53eb618b2991c7dd2a7980d6ae571b5865f73137eb470f1c0",
+    "scripts/research/audit_mission2_reference_panel.py": "2dcf9d647c26aff81a5d754f54bbde91f2e102b32d3ed7dfe2604de7088b4ffa",
+    "esa_thesis/evaluation/esa.py": "8a93619dc08c1127249e92956cd5d03a420dcddb8d7e8e5c0683477255d19cdf",
+    "tests/thesis/test_esa_evaluation.py": "0e80a24e50ed459b0744c8174efcea1b323172f93e962ba05d58bacafaaa7183"
+  },
+  "scope": "Preparation utility and evaluator checks only; no full pipeline, experiment freeze or new model training"
+}

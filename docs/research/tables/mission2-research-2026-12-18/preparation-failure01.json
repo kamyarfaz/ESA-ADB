@@ -1,0 +1,20 @@
+{
+  "time": "2026-12-18T11:35:41.380607+00:00",
+  "stage": "pre_freeze_independent_preparation_verification",
+  "passed": false,
+  "reason": "Cumulative E[x^2]-E[x]^2 rolling standard deviation loses precision after large observations; direct-window audit failed",
+  "mismatched_split": "train",
+  "mismatched_group": "5",
+  "rtol": 2e-05,
+  "atol": 2e-05,
+  "preparation_sha256": "0c74b6182b6f9c05e6f936f5b333082c8a2824704977f6a11c27e56b2a39e20b",
+  "log_sha256": "befdf61d43ffbfb733944f53ad17fb33e71b801112c98320a2b49ca162e194ba",
+  "original_source": {
+    "esa_thesis/mission2_features.py": "c0961d17eb090eb0b8e9602a52472f153e780ca8a13cfd30df42611345d3bc25",
+    "esa_thesis/mission2_native_preparation.py": "21a2d571cca267d5b7adc9d1761c74690ed8635bc89c7c24a6a75c0de770d3a5",
+    "scripts/research/verify_mission2_native_preparation.py": "b651d449eeb2a0010fbac28e99c92c06424f07c3632ad98b37a8591249154af6"
+  },
+  "preserved_directory": "results_longrun/mission2_native_20261218_v1/prepared_attempt01_numerical_variance",
+  "real_detector_fits": 0,
+  "experiment_frozen": false
+}

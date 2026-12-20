@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-19T11:18:18.511685+00:00",
+  "state": {
+    "Restart": "no",
+    "MainPID": "3661618",
+    "Result": "success",
+    "ExecMainStartTimestamp": "Sat 2026-12-19 12:18:18 CET",
+    "ExecMainStatus": "0",
+    "ExecStart": "{ path=/home/k_faz/miniforge3/envs/esa-thesis/bin/python ; argv[]=/home/k_faz/miniforge3/envs/esa-thesis/bin/python -m esa_thesis.mission2_native_runner run ; ignore_errors=no ; start_time=[Sat 2026-12-19 12:18:18 CET] ; stop_time=[n/a] ; pid=3661618 ; code=(null) ; status=0/0 }",
+    "MemoryCurrent": "1830912",
+    "MemoryHigh": "8589934592",
+    "MemoryMax": "12884901888",
+    "MemorySwapMax": "0",
+    "Environment": "PYTHONUNBUFFERED=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2",
+    "WorkingDirectory": "/home/k_faz/projects/ESA-ADB",
+    "LoadState": "loaded",
+    "ActiveState": "active",
+    "SubState": "running",
+    "FragmentPath": "/home/k_faz/.config/systemd/user/esa-mission2-native.service",
+    "DropInPaths": "",
+    "UnitFileState": "disabled"
+  }
+}

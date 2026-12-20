@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "time": "2026-12-19T17:46:12.650313+00:00",
+  "tests": 11,
+  "synthetic_only": true,
+  "actual_assessment_accessed": false,
+  "source": {
+    "scripts/research/mission2_native_assessment.py": "1df00c36d38f64992a626878bf494b01bb5bc704cd108bfb88af81aa35d76ac0",
+    "scripts/research/verify_mission2_native_assessment.py": "27cad3460cd0e7c63d29c99c87620d50cb59f5957403af8ef4052e5b98ca731d",
+    "scripts/research/test_mission2_native_assessment.py": "ede5810dceeeb315b72022a6010fa7ada21087b50e9a2bee521526c55cbb93bf",
+    "scripts/research/verify_mission2_native_calibration.py": "20d96bf77e85609543d5e46377c3b2f1602120e720f8e9a779ac2c8aa03d8ec2",
+    "scripts/research/verify_mission2_native_calibration_v2.py": "baec5213aa8762271cd91a695db26ac18a745ea593f49b6adc6dd60ddf7e935d",
+    "scripts/research/test_mission2_native_calibration_verifier_v2.py": "2c98a481287f646693a4d84b2bd104e171a43218b3b43fc096dcb4d91521af2b",
+    "scripts/research/esa-mission2-native-assessment.service": "3b1814ed5cb7498e82ee5e369c0e0808dca02a597daee372a016ceadf4026ea5"
+  },
+  "log": "outputs/mission2-research-20261218/logs/assessment-tests-v3-20261219.log",
+  "log_sha256": "f785e7a402b9c7868c7451fca63c5447d2c0a04ea4557a668337a0721f1991c4"
+}

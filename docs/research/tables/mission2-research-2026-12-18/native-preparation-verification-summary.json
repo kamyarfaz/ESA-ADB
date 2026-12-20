@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-18T11:44:48.825050+00:00",
+  "passed": true,
+  "audit_sha256": "c1e570576f9551093ee7b58fe0730578098f50994b58cb15f22e02fceb8d565d",
+  "log_sha256": "5c88b4d0722c5c6c7f258317dcfbcf3cf865d2772df372bc997c69bf95a8e5d1",
+  "raw_value_cells": 144158400,
+  "feature_entries": 1153267200,
+  "group_split_combinations": 26,
+  "distinct_group_seed_sampling_plans": 52,
+  "detector_fits": 0,
+  "assessment_accessed": false,
+  "rtol": 2e-05,
+  "atol": 2e-05,
+  "prior_failure_preserved": true
+}

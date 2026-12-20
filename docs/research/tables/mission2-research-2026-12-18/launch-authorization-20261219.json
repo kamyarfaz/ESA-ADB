@@ -1,0 +1,12 @@
+{
+  "current_machine_new_study_approved": true,
+  "recorded_at_utc": "2026-12-19T11:14:50.766668+00:00",
+  "user_approval_date": "2026-12-19",
+  "user_timezone": "Europe/Rome",
+  "question_item_id": "[\"request_user_input_async\",\"call_d5b7107029bb4d419ab2c89e30d281bb\",0]",
+  "question": "May I run the prepared 14-model Mission2 comparison on this machine? All 245 tests, full independent preparation checks and current resource checks passed. Your AGENTS.md says “Do not start training or delete artifacts during migration”; the earlier exception explicitly covered PCA. This approval would extend that exception to the new Mission2 study, using one CPU worker and preserving migration artifacts.",
+  "answer": "Approve running this Mission2 study here (Recommended)",
+  "scope": "The prepared Mission2 native baseline comparison: 14 panel-model collections, 112 group components, one sequential CPU worker on the current machine.",
+  "migration_artifacts_preserved": true,
+  "destination_copy_verified": false
+}

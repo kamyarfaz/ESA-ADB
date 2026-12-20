@@ -1,0 +1,482 @@
+{
+  "created_at": "2026-12-19T11:16:24.428893+00:00",
+  "source": {
+    "esa_thesis/mission2_native.py": "42bf745ca0685a7905d22e2f49f5c454f747ae3f8922aaef15d7cdd92f504b77",
+    "esa_thesis/mission2_features.py": "1828534ddc5dafaeed002e45e89906e76b29b251e8f1050d1b3e7e80558ec049",
+    "esa_thesis/mission2_native_preparation.py": "21a2d571cca267d5b7adc9d1761c74690ed8635bc89c7c24a6a75c0de770d3a5",
+    "esa_thesis/mission2_native_runner.py": "7d842d6b9b71eb7812c509a17bf6028a40430dcd38e7e422669addc84dae345e",
+    "esa_thesis/evaluation/esa.py": "8a93619dc08c1127249e92956cd5d03a420dcddb8d7e8e5c0683477255d19cdf",
+    "scripts/research/esa-mission2-native.service": "e1687eb89a7939f4e4abeca18d800bfbdf7aadb3c569b040350d68ce9dd11a65",
+    "docs/research/mission2-native-baseline-protocol-2026-12-18.md": "3c1c5e4489cfc0d737eed4a2e2c5ce1f9d3adcbd2f96fa338811ea9de13df3e4"
+  },
+  "raw": {
+    "data/ESA-Mission2/anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+    "data/ESA-Mission2/channels.csv": "0ec9b1b2c9150b55871c0589dff35c184d1188c450b028a1b706a13c0f7f8d4e",
+    "data/ESA-Mission2/channels/channel_1.zip": "1f3900dc45bc418b072521d932d105c0bc93617e675d42faab1910fd93ecdb94",
+    "data/ESA-Mission2/channels/channel_10.zip": "df34c2d51e4b6fe1307220d976a87a1de865e67d8a003112b3be481181d4ff72",
+    "data/ESA-Mission2/channels/channel_100.zip": "b3127628b020c255e32cb8a4d341da63ae0b404e4d1ae0da979febb4b2b529b7",
+    "data/ESA-Mission2/channels/channel_11.zip": "30b4cbe29769dd761cd92ee84e6c96cc54a015c6292e1a2b8826218b1ce9b8f2",
+    "data/ESA-Mission2/channels/channel_12.zip": "f9ad11a10da51da8c043df978249f000c4e0143b18b14645c890826c2da90c69",
+    "data/ESA-Mission2/channels/channel_13.zip": "81e46e8c6cee30c569b64517a6d19f806fda338afd96f2e34c1bcbd010aafa41",
+    "data/ESA-Mission2/channels/channel_14.zip": "bf804273ce62907509d37019e6b644bf324808a390531c0733d33144f515095b",
+    "data/ESA-Mission2/channels/channel_15.zip": "20da6b90a18d3ab93b05731e9b4217af7257817109caf98575537242a97c5dcc",
+    "data/ESA-Mission2/channels/channel_16.zip": "69846e1d5b5eeb0f30901ea8165f0291612a54ae34e2e50f45e9c7448eca35ca",
+    "data/ESA-Mission2/channels/channel_17.zip": "c9f7cfe35c60f34c58bcdbb367865005df6797ed2d72c46a259a0f52eb3251ad",
+    "data/ESA-Mission2/channels/channel_18.zip": "4add8e578370b9a54fa0cf6e6b4df82243526ba84aca86229382be2fdb40a72c",
+    "data/ESA-Mission2/channels/channel_19.zip": "a5319ee5d7eb464bd83136bf818fcb498459ce20d750e21c50cde2c17b79ec4d",
+    "data/ESA-Mission2/channels/channel_2.zip": "7ccd0af5dea595e40a38619b267e479a242b1541c10f74c774e965a3ebb8256f",
+    "data/ESA-Mission2/channels/channel_20.zip": "d76b08bea9d2bdce3a445603ab09d3a6596dfdf4e2760493de36b6f100935038",
+    "data/ESA-Mission2/channels/channel_21.zip": "3d2e8cb186dba9d292b036ad95dfb54bf0ae9bad77b06d0b60f5ee706606c92f",
+    "data/ESA-Mission2/channels/channel_22.zip": "12a03b21a53402309189a1a8a092331d30f5e83685494e9b51356333f5e8b438",
+    "data/ESA-Mission2/channels/channel_23.zip": "1af2b139c6ff355167446402b947f723e23974613833b0a97585be7ffbc4d1ef",
+    "data/ESA-Mission2/channels/channel_24.zip": "463b0d296c0e29d242d3f06c182442a0063abac340a6926a593cb53f4087f3f6",
+    "data/ESA-Mission2/channels/channel_25.zip": "a30650ae763b76fbd7dbe3068ab4d887df8ae366e24af1db08003c7b126b50e5",
+    "data/ESA-Mission2/channels/channel_26.zip": "dd9af9db2b002f83dbbd590a645f333a14de4aab5498e22706affd9a744b6131",
+    "data/ESA-Mission2/channels/channel_27.zip": "fdb170fe660e9167ffd346e3f6805c78c3e94ffbfed319242d2f8a7854d737a3",
+    "data/ESA-Mission2/channels/channel_28.zip": "ff3b48d982c8b6fadd7d1790a8735447f375ce61f5c83996ce406514d013e73a",
+    "data/ESA-Mission2/channels/channel_29.zip": "e499cdf6a1fc8520e07d57592b196b9e2c7a703749bf1111ba9c257ecaae846b",
+    "data/ESA-Mission2/channels/channel_3.zip": "b02bc6bd9fcd278bdc87d4c7c353f1002192b7710c02dafd7d354c8eba8a8f01",
+    "data/ESA-Mission2/channels/channel_30.zip": "cc6afb568564db2d6311c890cdb7f34e1cba258ef2c76f10025c07a18d125e73",
+    "data/ESA-Mission2/channels/channel_31.zip": "d528768ec880297070bf68d17e26b1ea33f04d306c9503d99e20971976c8283e",
+    "data/ESA-Mission2/channels/channel_32.zip": "3d1376eb2ad190363517bd16538b76f9abd421ecadb821d3ef773bd4f7bd74fb",
+    "data/ESA-Mission2/channels/channel_33.zip": "b68e460522450d52faddc4d3efafe1fa4f345812bf1422887fb27ec5b52fb2e1",
+    "data/ESA-Mission2/channels/channel_34.zip": "7c36929b8a9f8ad1cab534c088f75e537c4ac2f2112f5c3e54bcf29992baef2d",
+    "data/ESA-Mission2/channels/channel_35.zip": "82603cc4ef6a6c3023dff48fefd4b228838c8ec171a9805eaeab9ff03510103b",
+    "data/ESA-Mission2/channels/channel_36.zip": "da73155f81343b98c9385b3a0b969a28efb5dd859b8798384c033c3de5079e40",
+    "data/ESA-Mission2/channels/channel_37.zip": "214072828e32ea5c05482b46191151413d0a49a5e336b6f891b88194a39d8e69",
+    "data/ESA-Mission2/channels/channel_38.zip": "2ebe1a50a619c0abf983da603113cf9b34b4af55bcbca99c6bfec8fd6580fbb9",
+    "data/ESA-Mission2/channels/channel_39.zip": "38e02e6db984f461afffbd02c6bea78b9c1d43b62c9e0ac2f296db264bbce7b7",
+    "data/ESA-Mission2/channels/channel_4.zip": "a31fdeec869b4aa1f4adfe990d13106199a90e69b3347101d580c7d3ba38de07",
+    "data/ESA-Mission2/channels/channel_40.zip": "fa1c27916792469104160066ae1d1cee894993432d213d2708e5c640c026c7e9",
+    "data/ESA-Mission2/channels/channel_41.zip": "b2ca2be42da6af28f5d5fc60e351964d028d4d0b211c860643f08d133ef23266",
+    "data/ESA-Mission2/channels/channel_42.zip": "0e219d13c18db54dad3281f12570ab903e79cf6494848120bc2bad6136763221",
+    "data/ESA-Mission2/channels/channel_43.zip": "b02a1bae422805a1eb1ff0fb1a61d9a6ff2979764482b115d0bd922c505137b4",
+    "data/ESA-Mission2/channels/channel_44.zip": "5d3dbd257fb99b7527d33c2a04c0f31e36117407a5ebe93cfd44d9104959cc31",
+    "data/ESA-Mission2/channels/channel_45.zip": "f8a5d87545e2f0e758d21f8e7f12190883ae101c0b8cd8f6892e4d4b127e25b2",
+    "data/ESA-Mission2/channels/channel_46.zip": "eaf3129c987f0e695e5e5d93dbe47f7838685c1a41348e7d5dc20346875d082c",
+    "data/ESA-Mission2/channels/channel_47.zip": "4a82b5f3a239eb0761613105fd4c4435262837d9bef252c24fc29fe958b8e3b1",
+    "data/ESA-Mission2/channels/channel_48.zip": "07a351e700e577ccdd4dd2ddef554b21cd1e1b4914ea017f3a7136ba6e31a118",
+    "data/ESA-Mission2/channels/channel_49.zip": "41a969f291b255a9a402cbf600beb3d889bf74792922879ed0745d29e9c43142",
+    "data/ESA-Mission2/channels/channel_5.zip": "e52bf07f5470cbcecaff10a666cb17a33542ecf0789c26f2dfa0173e1d61ed51",
+    "data/ESA-Mission2/channels/channel_50.zip": "4a6ca37a4fcc3fee2b4042cea197ba4417f92089b1245c0e7e2ebfaaadd11c35",
+    "data/ESA-Mission2/channels/channel_51.zip": "028142353b9075980deebbae7cd366b06abb520c115cf1f84cc3266373a8e71e",
+    "data/ESA-Mission2/channels/channel_52.zip": "0d89f045bea0abcbe9fdf19da7f6f530db917a99aa8d504af1e7f6920315ce90",
+    "data/ESA-Mission2/channels/channel_53.zip": "93d8aa2a908b857ff28fb6a088c9c1f3caf3b723731f49e9dcd74c0632232b4a",
+    "data/ESA-Mission2/channels/channel_54.zip": "13fc83c87298598dc3afb56345f442784b5decb7fa76fe8a773456bb62c1a37d",
+    "data/ESA-Mission2/channels/channel_55.zip": "1a2014337e4c0e6b8bd2bbe331b76051ee9fe2f8a2035c1b0479796041dc560d",
+    "data/ESA-Mission2/channels/channel_56.zip": "19e412dcca767c4102259c6933d78394c72915b5eefe2cf2abbd4698c8662fcb",
+    "data/ESA-Mission2/channels/channel_57.zip": "dd84444f5e47b56fceec3db6373f249a8525e1f6c364d864a508d18b4b006ded",
+    "data/ESA-Mission2/channels/channel_58.zip": "dd1e5382d3b0eeffdb223038ca30bf8c8b69b1edbae4f3cfcaf6965a35ebb0e2",
+    "data/ESA-Mission2/channels/channel_59.zip": "83e7c3922f8744447e8fddca6976a12c5cb54a57e184bfe9f39c6de10ec0df31",
+    "data/ESA-Mission2/channels/channel_6.zip": "3be4896697e8a7d2fbdc67c2179fee9fbd647b59650c3fd80425417f7ccd7548",
+    "data/ESA-Mission2/channels/channel_60.zip": "171046e35add659107ff139c51ac7661122847fae4b97c2518ff232514efbf5a",
+    "data/ESA-Mission2/channels/channel_61.zip": "b79d4252a4a715d11ba28e4ed4b6b4eb014af7c2b779f4cdab7856a949c5f36b",
+    "data/ESA-Mission2/channels/channel_62.zip": "d574c197eb5785874e1ba1aaa705ed28e111d6001c6b92e368191f5cf26a3dfa",
+    "data/ESA-Mission2/channels/channel_63.zip": "ccf7b8871070514fa8061bbb65881ff55aa853ff49f9022487efad7526f8da74",
+    "data/ESA-Mission2/channels/channel_64.zip": "30f3a2be8e4cc022bca52faf6ee2c3ce2200cc4efbb240ea94437c0fa773a7b0",
+    "data/ESA-Mission2/channels/channel_65.zip": "c50c79065200580b4e5ce122093430962caa11a017ebcf616ab755882dcb373f",
+    "data/ESA-Mission2/channels/channel_66.zip": "e64650ab57c47e097892cea6195ba1386debe6ba08f326ab42d29eff4c8d1082",
+    "data/ESA-Mission2/channels/channel_67.zip": "7533fd32ad4ce0eaaa978b56c01ac554b1eb73a839f0997ae424653726dde84c",
+    "data/ESA-Mission2/channels/channel_68.zip": "afb34668a797555a2a6be865eb167716aa407f3500d1d4b0ab051fb34a0e3108",
+    "data/ESA-Mission2/channels/channel_69.zip": "df20b1b3201a76c21bfd18a3691dc487a6de13667ce7051f218007476f74090c",
+    "data/ESA-Mission2/channels/channel_7.zip": "2c4c5fdf596e4568d5a2379533b2f39c7922abeb379af69433d64f0fd2149fbf",
+    "data/ESA-Mission2/channels/channel_70.zip": "71746aa538d7cc037ba470d0e05c742f54a451a4f80662c21551a4b5c11b6e20",
+    "data/ESA-Mission2/channels/channel_71.zip": "666dfd061dfcedc027d70b85bb2e44d083c9f18a4212b555f99d6714705b76c4",
+    "data/ESA-Mission2/channels/channel_72.zip": "19b750372b54afc270502386903fafa86229d8405f3fbc6975ab13d10276f0e7",
+    "data/ESA-Mission2/channels/channel_73.zip": "36ef914570485b834d531011600945804ecae72beb22dadd7d427032487a2b14",
+    "data/ESA-Mission2/channels/channel_74.zip": "f3d985012c15beb480fb15da0b84267ffb6f8c3882800435645c30f99e94a51c",
+    "data/ESA-Mission2/channels/channel_75.zip": "b640f04a0fef4a341ee71a4aa2bd51be85c7d176973e8fa0e620818651b1ec63",
+    "data/ESA-Mission2/channels/channel_76.zip": "3f7e1fecd15b3e11e3c563f3b8ce46909c264b2d39200643f199bb1475af6d83",
+    "data/ESA-Mission2/channels/channel_77.zip": "3215d7d549ad6d3ba3ec13ebe32dacec6c9e2c321279252e31656215de807249",
+    "data/ESA-Mission2/channels/channel_78.zip": "d8369970c9cba71af982aaac5ddcaa72089b2ca4916e63b47b1b40dd12889313",
+    "data/ESA-Mission2/channels/channel_79.zip": "b4dc13dc6ec72b08bb0c6583ef1df97b19147b8b070abcf23d4e19299be6f678",
+    "data/ESA-Mission2/channels/channel_8.zip": "c2caddaf3637b0ac4900e26f5013240ecd6a0510c322a50dd62ce8d6cdfd2410",
+    "data/ESA-Mission2/channels/channel_80.zip": "1eacf53e7b43a50ac9e60dd32a416f4909b2584769e33709aef5994a0589a816",
+    "data/ESA-Mission2/channels/channel_81.zip": "a6fe6b23d1b25cdb5a5e3171e221d28c38353301e6af2f4783e810a925160cbd",
+    "data/ESA-Mission2/channels/channel_82.zip": "6bc32aacec615f45eff661fe92a9007d74118697fc5cfe3eee03c750525e6b7d",
+    "data/ESA-Mission2/channels/channel_83.zip": "d75c8bfa4fbe3a2c0f5ff3c460cfa6bc502156232ea6176a04eef184d24102f3",
+    "data/ESA-Mission2/channels/channel_84.zip": "ebbfccc59a3803f96e26bec76fdd4b5e812ad4d3468e93c07ec0e5d274448980",
+    "data/ESA-Mission2/channels/channel_85.zip": "79236787c9a0e09fef1495d0a8996861482cbc6e1d12be4633c16528aeade9e1",
+    "data/ESA-Mission2/channels/channel_86.zip": "4e75d1d4b94fa5a9590f8a4b3cf9deba5d41d59885ff7f21923c76e0641a5b65",
+    "data/ESA-Mission2/channels/channel_87.zip": "4a7258a9a68a485ee33e2a07cab0126f0cf8c547901ff9888897b2052111ef95",
+    "data/ESA-Mission2/channels/channel_88.zip": "0501229a5846b6a6c74743abb6073ac1a123d432ce70a481610423f2a8d42d32",
+    "data/ESA-Mission2/channels/channel_89.zip": "bb17c1fa91f1b27419a79b38263b0f1687c978c0a246d6b12c0cd19bf4a427c3",
+    "data/ESA-Mission2/channels/channel_9.zip": "0de5e1ccb153537943412666818e608c6d49fcd0f388d39179e1914942cb619b",
+    "data/ESA-Mission2/channels/channel_90.zip": "ecac91bc984770e6fc486062a8c9a20a78c0f4a8f7830892619444955f48fcd8",
+    "data/ESA-Mission2/channels/channel_91.zip": "cd87e06621ed9b1a691d3adc0327b33f31662f67e19815c6a8f77d437179e3d6",
+    "data/ESA-Mission2/channels/channel_92.zip": "91dbd9953cfea6768a52cd8b0803d6be9c65b160475d7b96cee0bbca61e9bb4f",
+    "data/ESA-Mission2/channels/channel_93.zip": "2d5b13cd868f751b5763530b643e27aa0a19a72ad57fab999695719692184364",
+    "data/ESA-Mission2/channels/channel_94.zip": "6599f6f71b32bc7e756b8fcc1d3665731d4454fe17ccaadb8ce8a94f4ea96672",
+    "data/ESA-Mission2/channels/channel_95.zip": "89f313668a9bef40abe69a515da3d201eae35c489b3a8d98809a0be3f57ded14",
+    "data/ESA-Mission2/channels/channel_96.zip": "81cd7c2ef5da06d9898045abf82829b23bb4e57f059c9198427387fef47c4921",
+    "data/ESA-Mission2/channels/channel_97.zip": "2703c8ed55656e454f43efbaf4d6aea379b8112a6de74ceab00767ba58e8daea",
+    "data/ESA-Mission2/channels/channel_98.zip": "57f37bb196179e9643e69954c654c7d86236ed5c1d79c70e7bcf5672ffefb6e0",
+    "data/ESA-Mission2/channels/channel_99.zip": "531471e8bc648c4f0cef9cc365ee738cc1499f7a2bd3c30db41abaad40bb20f5",
+    "data/ESA-Mission2/events.csv": "f0351d3868023f5caafff113d82da35b8ee1fb1e8156ef4a626457a87146c0c3",
+    "data/ESA-Mission2/labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794"
+  },
+  "preparation_sha256": "4821d85f8bed2a8df12678ea499c8fbef0c3594a8b1cf7fff8a7a31e1048c888",
+  "verification_sha256": "c1e570576f9551093ee7b58fe0730578098f50994b58cb15f22e02fceb8d565d",
+  "authorization_sha256": "c1e1532194ce070d13dd7b32de810e7200fd306cae3286798a42b276f573f369",
+  "runtime": {
+    "python": "3.9.23 | packaged by conda-forge | (main, Jun  4 2025, 17:57:12) \n[GCC 13.3.0]",
+    "executable": "/home/k_faz/miniforge3/envs/esa-thesis/bin/python",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "packages": [
+      [
+        "annotated-types",
+        "0.7.0"
+      ],
+      [
+        "certifi",
+        "2026.7.22"
+      ],
+      [
+        "charset-normalizer",
+        "3.5.2"
+      ],
+      [
+        "click",
+        "8.1.8"
+      ],
+      [
+        "cycler",
+        "0.12.1"
+      ],
+      [
+        "eval_type_backport",
+        "0.4.0"
+      ],
+      [
+        "filelock",
+        "3.19.1"
+      ],
+      [
+        "fonttools",
+        "4.60.2"
+      ],
+      [
+        "fsspec",
+        "2025.10.0"
+      ],
+      [
+        "gitdb",
+        "4.0.12"
+      ],
+      [
+        "gitpython",
+        "3.2.0"
+      ],
+      [
+        "idna",
+        "3.20"
+      ],
+      [
+        "jinja2",
+        "3.1.6"
+      ],
+      [
+        "joblib",
+        "1.5.3"
+      ],
+      [
+        "kiwisolver",
+        "1.4.7"
+      ],
+      [
+        "markupsafe",
+        "3.0.2"
+      ],
+      [
+        "matplotlib",
+        "3.5.3"
+      ],
+      [
+        "mpmath",
+        "1.3.0"
+      ],
+      [
+        "networkx",
+        "3.2.1"
+      ],
+      [
+        "numpy",
+        "1.26.4"
+      ],
+      [
+        "nvidia-cublas-cu12",
+        "12.4.5.8"
+      ],
+      [
+        "nvidia-cuda-cupti-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cuda-nvrtc-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cuda-runtime-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-cudnn-cu12",
+        "9.1.0.70"
+      ],
+      [
+        "nvidia-cufft-cu12",
+        "11.2.1.3"
+      ],
+      [
+        "nvidia-curand-cu12",
+        "10.3.5.147"
+      ],
+      [
+        "nvidia-cusolver-cu12",
+        "11.6.1.9"
+      ],
+      [
+        "nvidia-cusparse-cu12",
+        "12.3.1.170"
+      ],
+      [
+        "nvidia-cusparselt-cu12",
+        "0.6.2"
+      ],
+      [
+        "nvidia-nccl-cu12",
+        "2.21.5"
+      ],
+      [
+        "nvidia-nvjitlink-cu12",
+        "12.4.127"
+      ],
+      [
+        "nvidia-nvtx-cu12",
+        "12.4.127"
+      ],
+      [
+        "packaging",
+        "26.3"
+      ],
+      [
+        "pandas",
+        "2.3.3"
+      ],
+      [
+        "pillow",
+        "11.3.0"
+      ],
+      [
+        "pip",
+        "26.0.1"
+      ],
+      [
+        "platformdirs",
+        "4.4.0"
+      ],
+      [
+        "portion",
+        "2.4.1"
+      ],
+      [
+        "protobuf",
+        "6.33.6"
+      ],
+      [
+        "pydantic",
+        "2.13.5"
+      ],
+      [
+        "pydantic_core",
+        "2.46.5"
+      ],
+      [
+        "pyparsing",
+        "3.3.3"
+      ],
+      [
+        "python-dateutil",
+        "2.9.0.post0"
+      ],
+      [
+        "pytz",
+        "2026.5"
+      ],
+      [
+        "pyyaml",
+        "6.0.3"
+      ],
+      [
+        "requests",
+        "2.32.5"
+      ],
+      [
+        "scikit-learn",
+        "1.6.1"
+      ],
+      [
+        "scipy",
+        "1.11.4"
+      ],
+      [
+        "sentry-sdk",
+        "2.72.0"
+      ],
+      [
+        "setuptools",
+        "80.9.0"
+      ],
+      [
+        "six",
+        "1.17.0"
+      ],
+      [
+        "smmap",
+        "5.0.3"
+      ],
+      [
+        "sortedcontainers",
+        "2.4.0"
+      ],
+      [
+        "sympy",
+        "1.13.1"
+      ],
+      [
+        "threadpoolctl",
+        "3.7.0"
+      ],
+      [
+        "timeeval",
+        "1.2.7"
+      ],
+      [
+        "torch",
+        "2.6.0+cu124"
+      ],
+      [
+        "triton",
+        "3.2.0"
+      ],
+      [
+        "typing-inspection",
+        "0.4.2"
+      ],
+      [
+        "typing_extensions",
+        "4.16.0"
+      ],
+      [
+        "tzdata",
+        "2026.5"
+      ],
+      [
+        "urllib3",
+        "2.6.3"
+      ],
+      [
+        "wandb",
+        "0.26.1"
+      ],
+      [
+        "wheel",
+        "0.45.1"
+      ]
+    ],
+    "threads": {
+      "OMP_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2"
+    }
+  },
+  "jobs": [
+    {
+      "name": "reference_robust_det",
+      "panel": "reference",
+      "method": "robust",
+      "seed": null
+    },
+    {
+      "name": "reference_iforest_42",
+      "panel": "reference",
+      "method": "iforest",
+      "seed": 42
+    },
+    {
+      "name": "reference_iforest_43",
+      "panel": "reference",
+      "method": "iforest",
+      "seed": 43
+    },
+    {
+      "name": "reference_iforest_44",
+      "panel": "reference",
+      "method": "iforest",
+      "seed": 44
+    },
+    {
+      "name": "reference_regime_42",
+      "panel": "reference",
+      "method": "regime",
+      "seed": 42
+    },
+    {
+      "name": "reference_regime_43",
+      "panel": "reference",
+      "method": "regime",
+      "seed": 43
+    },
+    {
+      "name": "reference_regime_44",
+      "panel": "reference",
+      "method": "regime",
+      "seed": 44
+    },
+    {
+      "name": "full_robust_det",
+      "panel": "full",
+      "method": "robust",
+      "seed": null
+    },
+    {
+      "name": "full_iforest_42",
+      "panel": "full",
+      "method": "iforest",
+      "seed": 42
+    },
+    {
+      "name": "full_iforest_43",
+      "panel": "full",
+      "method": "iforest",
+      "seed": 43
+    },
+    {
+      "name": "full_iforest_44",
+      "panel": "full",
+      "method": "iforest",
+      "seed": 44
+    },
+    {
+      "name": "full_regime_42",
+      "panel": "full",
+      "method": "regime",
+      "seed": 42
+    },
+    {
+      "name": "full_regime_43",
+      "panel": "full",
+      "method": "regime",
+      "seed": 43
+    },
+    {
+      "name": "full_regime_44",
+      "panel": "full",
+      "method": "regime",
+      "seed": 44
+    }
+  ],
+  "training_samples_maximum": 50000,
+  "reference_samples_maximum": 10000,
+  "assessment_in_this_service": false
+}

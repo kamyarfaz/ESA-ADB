@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-20T05:58:40.469221+00:00",
+  "passed": true,
+  "metric_records": 280,
+  "event_id_records": 280,
+  "assessment_verification_sha256": "779b0c75d038fd421e9fa966421656fda04d4ebb34b0d59b1ab34836a41d3708",
+  "report_sha256": "000ed6db4b922502a02b8698b04dc334955664a1e55161379847b6fcd9765bbc",
+  "pdf_sha256": "b3af9aea353961f191013fdbaced4e471a587741f85c7578786f83765faf1d1e",
+  "builder_sha256": "086ba756706d616ce2ed5d9707d74cfe68ce51694a87cc865c721bf4979366ad",
+  "pdf_visual_verification_pending": true,
+  "files": {
+    "docs/research/tables/mission2-research-2026-12-18/verified_metrics_20261220.csv": "d64e7b8b63eaca31bc885008a76d166a2fafd3d3ce89395ff6b054c91e86c765",
+    "docs/research/tables/mission2-research-2026-12-18/verified_event_ids_20261220.csv": "2edb1b8bfab39ed40a8c3abb7d3e2df2fa49ccc96805c16ec587e3570921d043",
+    "docs/research/tables/mission2-research-2026-12-18/verified_results_with_ids_20261220.csv": "59f3167dfe3927a528b4bc3a94ed37dab3f05604981485ab9ace08934bb4f77d"
+  }
+}

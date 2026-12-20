@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "time": "2026-12-19T11:45:19.565940+00:00",
+  "tests": 9,
+  "synthetic_only": true,
+  "actual_assessment_accessed": false,
+  "source": {
+    "scripts/research/mission2_native_assessment.py": "8576a0f9792935060052ecfaa4d717f1a6e64c7b5c996c6c198b8e0f53d434fc",
+    "scripts/research/verify_mission2_native_assessment.py": "fb49c844daded41b0b0944d68f8b2aaa5520318e54e7d5fa79032019d727271c",
+    "scripts/research/test_mission2_native_assessment.py": "6f3d1a286d3623004ffebe0caa2f53068285a09dde806cbf6075afe7787ef661",
+    "scripts/research/verify_mission2_native_calibration.py": "20d96bf77e85609543d5e46377c3b2f1602120e720f8e9a779ac2c8aa03d8ec2"
+  },
+  "log": "outputs/mission2-research-20261218/logs/assessment-tests-attempt03-20261219.log",
+  "log_sha256": "b08fade6440ba962869dc6306fbbc59102c3c14ddd8fd6541c2f177a8216dbb0"
+}

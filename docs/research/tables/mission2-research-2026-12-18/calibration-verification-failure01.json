@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-19T17:41:55.968695+00:00",
+  "stage": "independent_calibration_verification_v1",
+  "passed": false,
+  "training_execution_failed": false,
+  "assessment_started": false,
+  "first_failure": {
+    "job": "full_regime_42",
+    "group": "27",
+    "field": "part_scale[1]",
+    "saved": 0.41814613342285156,
+    "direct_replay": 0.4179534912109375
+  },
+  "tolerance": {
+    "rtol": 2e-05,
+    "atol": 1e-06
+  },
+  "diagnostic_sha256": "f26329331ab9376e0ce399fb10fc7823be232abbf8aabb372a5e479e84d3cf7e",
+  "log": "outputs/mission2-research-20261218/logs/calibration-verification-attempt01-20261219.log",
+  "log_sha256": "bab8779e5449fc92b07a4b3da8fead0f9aa28dc3d1c2ac60662a5075047a3738",
+  "frozen_detector_changed": false,
+  "tolerances_changed": false
+}

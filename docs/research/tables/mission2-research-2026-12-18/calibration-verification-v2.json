@@ -1,0 +1,1153 @@
+{
+  "passed": true,
+  "time": "2026-12-19T17:43:44.124015+00:00",
+  "verifier_sha256": "baec5213aa8762271cd91a695db26ac18a745ea593f49b6adc6dd60ddf7e935d",
+  "freeze_sha256": "9a0c93c578cedbbca8b1e101df06a8554b061bb632b8f5d1e3feaaf6ba952692",
+  "joint_selection_sha256": "1f0dfbb7d2c0d98fecc0426261916d4f113560116523bc191de2412d3fd492e7",
+  "preparation_audit_sha256": "c1e570576f9551093ee7b58fe0730578098f50994b58cb15f22e02fceb8d565d",
+  "collections": 14,
+  "group_components": 112,
+  "assessment_accessed": false,
+  "new_fits": 0,
+  "inference_rtol": 2e-05,
+  "inference_atol": 1e-06,
+  "reports": [
+    {
+      "job": {
+        "name": "reference_robust_det",
+        "panel": "reference",
+        "method": "robust",
+        "seed": null
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "0f0861453f730f76284029c098b0fb83e50650f9471998288d2450a9d230c0ef"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "b54bbc1f339ed47e6cfb9d980ff345e3cf36f104e911e3462dca3130dfdb85a0"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "daed86e1e6241c9c0b6e9263fcc1f453a39e2546a5abb0d7ee780dc0b73ce878"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 74.39177948936694,
+        "persistence": 1,
+        "EW_F_0.50": 0.7692149116203147,
+        "EW_precision": 0.9999665012295231,
+        "EW_recall": 0.4,
+        "TPe": 2,
+        "FPe": 0,
+        "FNe": 3,
+        "num_true_events": 5,
+        "num_pred_events": 303,
+        "alarming_precision": 0.009302325581395349,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 753.0,
+        "nominal_false_alarm_rate": 3.3498770476869666e-05,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_602",
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "reference_iforest_42",
+        "panel": "reference",
+        "method": "iforest",
+        "seed": 42
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "54a3c72227af6598c6f319243c8e2723472ab7b5d58f6cb8f1d44b17c8d49c77"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "57cfbd8a3c61f06b3bad0df144a4c45b508cc972b299e542464b8b2efa78111e"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "f72a44512fc69e02e36f514d35bf279e87e2dd6b8e754840f0e1e5a474f61ab0"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 4.456140422914044,
+        "persistence": 3,
+        "EW_F_0.50": 0.5555555555555556,
+        "EW_precision": 1.0,
+        "EW_recall": 0.2,
+        "TPe": 1,
+        "FPe": 0,
+        "FNe": 4,
+        "num_true_events": 5,
+        "num_pred_events": 233,
+        "alarming_precision": 1.0,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 0.0,
+        "nominal_false_alarm_rate": 0.0,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_602",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "reference_iforest_43",
+        "panel": "reference",
+        "method": "iforest",
+        "seed": 43
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "6d369963c8d8eb5ab0ae6ae0ac66f90bac7083d9ffac5556fe8156eebf22a5b0"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "1f0e70970d617f84bde97be6f5aed935a679fc503d26f64c36058245bcf43895"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "0a56f2b40b4b4f493b8645b9f877ba6916beeb809d88f719a544f2fd2406e6e0"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 4.737682980161443,
+        "persistence": 1,
+        "EW_F_0.50": 0.5555555555555556,
+        "EW_precision": 1.0,
+        "EW_recall": 0.2,
+        "TPe": 1,
+        "FPe": 0,
+        "FNe": 4,
+        "num_true_events": 5,
+        "num_pred_events": 674,
+        "alarming_precision": 0.2,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 0.0,
+        "nominal_false_alarm_rate": 0.0,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_602",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "reference_iforest_44",
+        "panel": "reference",
+        "method": "iforest",
+        "seed": 44
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "cf967668c27bfb513bccbe400f77a8ccb1e6f4fa0462ea0332dd2980eb763d81"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "134db2f063adc9d7f3923986a494e5a6b4f8febca811dfb0ee8edf07c489947d"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "d6d1a5241f4630f397b8b00bbe5f56aee8bd3fc00f94d188a2bac28dd88d7489"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 4.471470150673317,
+        "persistence": 1,
+        "EW_F_0.50": 0.5555555555555556,
+        "EW_precision": 1.0,
+        "EW_recall": 0.2,
+        "TPe": 1,
+        "FPe": 0,
+        "FNe": 4,
+        "num_true_events": 5,
+        "num_pred_events": 719,
+        "alarming_precision": 0.5,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 0.0,
+        "nominal_false_alarm_rate": 0.0,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_602",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "reference_regime_42",
+        "panel": "reference",
+        "method": "regime",
+        "seed": 42
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "b51b33c9fb4a82e21408db881d6550ff5d7b3d1b706dc9020a654a940b2eb3ee"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "2823a1e1ade8172955d65802a94e309b02da5d8e0bc6501e1dffe6d29048b4f1"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "01410edc5a16da73dd1335094fe6bd2b392bcefbc80633b8bb4b75c838b26f7c"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 42.727185673284225,
+        "persistence": 10,
+        "EW_F_0.50": 0.7692133953333691,
+        "EW_precision": 0.9999632981598361,
+        "EW_recall": 0.4,
+        "TPe": 2,
+        "FPe": 0,
+        "FNe": 3,
+        "num_true_events": 5,
+        "num_pred_events": 39,
+        "alarming_precision": 0.4,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 825.0,
+        "nominal_false_alarm_rate": 3.670184016391076e-05,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_602",
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "reference_regime_43",
+        "panel": "reference",
+        "method": "regime",
+        "seed": 43
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "c60eb53dc7fe514d58af3a03e6c09fb07a3b3bc11beb7682d84d4dd9bf5da47b"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "37d41944525ee6465fd1424aedef30b7b83d3218a423e983d030b70f712cf83a"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "7bd7ef19b5eca0f5680721e55d5b8e287fcc72d406a8a071e068e7e1dc89ade2"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 65.35642159053607,
+        "persistence": 1,
+        "EW_F_0.50": 0.7692152906914671,
+        "EW_precision": 0.9999673019969448,
+        "EW_recall": 0.4,
+        "TPe": 2,
+        "FPe": 0,
+        "FNe": 3,
+        "num_true_events": 5,
+        "num_pred_events": 235,
+        "alarming_precision": 0.4,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 735.0,
+        "nominal_false_alarm_rate": 3.2698003055164904e-05,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_602",
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "reference_regime_44",
+        "panel": "reference",
+        "method": "regime",
+        "seed": 44
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "5ead6967ef7acc0d1e08502b0f08fe40b55c31b6a74804fe705f948e1d14e69c"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "fafbc04bca27a86911abcbb75f828c513b81fb6e2ec886c9632780b19785359b"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "8c80dca390f0ac646f9afc368d05613beede142152f18271a75f1914c359f36e"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 65.64317950191635,
+        "persistence": 1,
+        "EW_F_0.50": 0.7692152906914671,
+        "EW_precision": 0.9999673019969448,
+        "EW_recall": 0.4,
+        "TPe": 2,
+        "FPe": 0,
+        "FNe": 3,
+        "num_true_events": 5,
+        "num_pred_events": 197,
+        "alarming_precision": 0.3333333333333333,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 735.0,
+        "nominal_false_alarm_rate": 3.2698003055164904e-05,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_602",
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "full_robust_det",
+        "panel": "full",
+        "method": "robust",
+        "seed": null
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "0f0861453f730f76284029c098b0fb83e50650f9471998288d2450a9d230c0ef"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "b54bbc1f339ed47e6cfb9d980ff345e3cf36f104e911e3462dca3130dfdb85a0"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "daed86e1e6241c9c0b6e9263fcc1f453a39e2546a5abb0d7ee780dc0b73ce878"
+        },
+        {
+          "group": "8",
+          "inference_spots": 105,
+          "model_sha256": "699b62a7110bf63f36e64569e199acbc2f798947f4be52bc0992faa6158e43aa"
+        },
+        {
+          "group": "9",
+          "inference_spots": 105,
+          "model_sha256": "170d16db963508ce439059610c0d415a6a0de6331d20ac3e2d2bfb95a554a4b2"
+        },
+        {
+          "group": "10",
+          "inference_spots": 105,
+          "model_sha256": "6d185213ad38d3aa5e16aaf279b2c2c9eb02d0f0b74ac1891f7d54f27eae23d7"
+        },
+        {
+          "group": "11",
+          "inference_spots": 105,
+          "model_sha256": "ae4df39d7c335676cc8821575e58a4dcc00798b916dbdd9bb55e11c73cedddb6"
+        },
+        {
+          "group": "12",
+          "inference_spots": 105,
+          "model_sha256": "b198e48a43fb3242deccfcb707ce3827dc910ffbfe86c98bc0f28dabbba350ab"
+        },
+        {
+          "group": "13",
+          "inference_spots": 105,
+          "model_sha256": "deceb5205d6739177c4a3e7b6ad5bfa413c57759723fcd3eb882581a56e73d3e"
+        },
+        {
+          "group": "14",
+          "inference_spots": 105,
+          "model_sha256": "4437a6930fba41f2718cfd33d49a1662f93f45a1307485f5cf5a62ae0ec9d107"
+        },
+        {
+          "group": "18",
+          "inference_spots": 105,
+          "model_sha256": "27c8f277e708f4d6aced2f1aace15c7b967bc2e2d5c1a419c5b37abc02b5c2ef"
+        },
+        {
+          "group": "27",
+          "inference_spots": 105,
+          "model_sha256": "c34d7489964de0ae48baa65000bbfaa2cac4d90ec889b98b51dd5e665dd23873"
+        },
+        {
+          "group": "31",
+          "inference_spots": 105,
+          "model_sha256": "a60864896e341c586c415817755c199944415e92ea05af1ad81036189035e13e"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 67858218941.68657,
+        "persistence": 10,
+        "EW_F_0.50": 0.02004212535626745,
+        "EW_precision": 0.016361621963437024,
+        "EW_recall": 0.2,
+        "TPe": 1,
+        "FPe": 60,
+        "FNe": 4,
+        "num_true_events": 5,
+        "num_pred_events": 66,
+        "alarming_precision": 0.2,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 43632.0,
+        "nominal_false_alarm_rate": 0.0019410602303414626,
+        "false_alarms_per_day": 0.2197803875002957,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_602",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "full_iforest_42",
+        "panel": "full",
+        "method": "iforest",
+        "seed": 42
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "54a3c72227af6598c6f319243c8e2723472ab7b5d58f6cb8f1d44b17c8d49c77"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "57cfbd8a3c61f06b3bad0df144a4c45b508cc972b299e542464b8b2efa78111e"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "f72a44512fc69e02e36f514d35bf279e87e2dd6b8e754840f0e1e5a474f61ab0"
+        },
+        {
+          "group": "8",
+          "inference_spots": 105,
+          "model_sha256": "39f063ff7fbf0403b9b5c90a947d5aef81e494a7a5e33719cda6165623f41fb0"
+        },
+        {
+          "group": "9",
+          "inference_spots": 105,
+          "model_sha256": "937237b678a311efba2dc669c357c8e26832e4d873756b7e7a1fb2e51a4284d7"
+        },
+        {
+          "group": "10",
+          "inference_spots": 105,
+          "model_sha256": "f06227f2a1c7d9ffafadee2e179c06f490bc53081b1c07331a515ab06bfe4fbd"
+        },
+        {
+          "group": "11",
+          "inference_spots": 105,
+          "model_sha256": "685e8d4377c42172d05e945ce71ed0ec2365ad59eec5203fc6015aca27957e57"
+        },
+        {
+          "group": "12",
+          "inference_spots": 105,
+          "model_sha256": "8f73e03f162c7709536a9d1022b9dbe7bdfe8509db22b1e007483d0e3b4e9bfa"
+        },
+        {
+          "group": "13",
+          "inference_spots": 105,
+          "model_sha256": "4753e9b44a5387d58ab8db967932154dc43ee532044315402f5f4c02503f2cad"
+        },
+        {
+          "group": "14",
+          "inference_spots": 105,
+          "model_sha256": "8f472cd8efc1d8221097a9370af4947d735ae531d21f1cb580c510b5a06e0220"
+        },
+        {
+          "group": "18",
+          "inference_spots": 105,
+          "model_sha256": "325cf76f4db6e06ccb0789213c4834ad3a4ece9b222dabc3f379f95c64b89315"
+        },
+        {
+          "group": "27",
+          "inference_spots": 105,
+          "model_sha256": "b38581a8afcfdbaac6c9f3ea1f69716e93f7e4654a63270bf679fa7fc0d5e29e"
+        },
+        {
+          "group": "31",
+          "inference_spots": 105,
+          "model_sha256": "03e0193e081026880c8b4920d5cf952a60eda48bdd810459f3ffc4dca1a31bfb"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 3.5021057301303506,
+        "persistence": 10,
+        "EW_F_0.50": 0.769217186043728,
+        "EW_precision": 0.9999713058340537,
+        "EW_recall": 0.4,
+        "TPe": 2,
+        "FPe": 0,
+        "FNe": 3,
+        "num_true_events": 5,
+        "num_pred_events": 164,
+        "alarming_precision": 0.03278688524590164,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 645.0,
+        "nominal_false_alarm_rate": 2.8694165946308026e-05,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_602",
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "full_iforest_43",
+        "panel": "full",
+        "method": "iforest",
+        "seed": 43
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "6d369963c8d8eb5ab0ae6ae0ac66f90bac7083d9ffac5556fe8156eebf22a5b0"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "1f0e70970d617f84bde97be6f5aed935a679fc503d26f64c36058245bcf43895"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "0a56f2b40b4b4f493b8645b9f877ba6916beeb809d88f719a544f2fd2406e6e0"
+        },
+        {
+          "group": "8",
+          "inference_spots": 105,
+          "model_sha256": "c8854207cd9cc1a492dc83258140556eeb71bf970405a81076cee3d46671dd04"
+        },
+        {
+          "group": "9",
+          "inference_spots": 105,
+          "model_sha256": "671dd54d0b481f12ea19bf7733d654abd83c9daa5a9c28da36064ac6e0791ddd"
+        },
+        {
+          "group": "10",
+          "inference_spots": 105,
+          "model_sha256": "da6b47c9ad13acba9e21497b99236d8081569ce96ffcc7e8a79058e4ad883e75"
+        },
+        {
+          "group": "11",
+          "inference_spots": 105,
+          "model_sha256": "b23b6ee545bd25e0149980dfa6a6755ad32b13d4f681ab49cf08026d0a9e6d7b"
+        },
+        {
+          "group": "12",
+          "inference_spots": 105,
+          "model_sha256": "4e4f8e21173d0a20b956933943d922e0c95784a75828ad31d4c5170d9c0805a7"
+        },
+        {
+          "group": "13",
+          "inference_spots": 105,
+          "model_sha256": "2164b8b5cae62d9a5cb9e7d0effb25d6005a6f64fc85f3b60fa31b52c1ffea00"
+        },
+        {
+          "group": "14",
+          "inference_spots": 105,
+          "model_sha256": "f26bab9aa1069b29eb6f74d43e6a76b72da2d1359cb55f922f1bd8070f96f56a"
+        },
+        {
+          "group": "18",
+          "inference_spots": 105,
+          "model_sha256": "f12c241d1eb1998c6282cbf815f92d388d1ccf19e30a427b6817e7f1f46c3b8e"
+        },
+        {
+          "group": "27",
+          "inference_spots": 105,
+          "model_sha256": "90989c19c5f5509654d3c7a3b7bee397043ddb681366c675d7411e0e6443d2e9"
+        },
+        {
+          "group": "31",
+          "inference_spots": 105,
+          "model_sha256": "4f70423874e7300fa809e01ba79dd3782ffdb1926d6774416e2e5ef2632ea185"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 3.5357838069677214,
+        "persistence": 10,
+        "EW_F_0.50": 0.7692152906914671,
+        "EW_precision": 0.9999673019969448,
+        "EW_recall": 0.4,
+        "TPe": 2,
+        "FPe": 0,
+        "FNe": 3,
+        "num_true_events": 5,
+        "num_pred_events": 172,
+        "alarming_precision": 0.031746031746031744,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 735.0,
+        "nominal_false_alarm_rate": 3.2698003055164904e-05,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_602",
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "full_iforest_44",
+        "panel": "full",
+        "method": "iforest",
+        "seed": 44
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "cf967668c27bfb513bccbe400f77a8ccb1e6f4fa0462ea0332dd2980eb763d81"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "134db2f063adc9d7f3923986a494e5a6b4f8febca811dfb0ee8edf07c489947d"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "d6d1a5241f4630f397b8b00bbe5f56aee8bd3fc00f94d188a2bac28dd88d7489"
+        },
+        {
+          "group": "8",
+          "inference_spots": 105,
+          "model_sha256": "196d97edc1a5519fd85111316eda6af4ad50c1a55da46d864b2f8061c5ad8f26"
+        },
+        {
+          "group": "9",
+          "inference_spots": 105,
+          "model_sha256": "809a965568caaf2d22368a968737e5d3649412cdc6d807e65c2b743d7212c700"
+        },
+        {
+          "group": "10",
+          "inference_spots": 105,
+          "model_sha256": "2902078bc1998c108e1a8d03058664b447ea7fa0d55f73c13ac797cf134becd9"
+        },
+        {
+          "group": "11",
+          "inference_spots": 105,
+          "model_sha256": "4d6bf29b0e18e59ab32e14db1f7f8cd1624145eb0f49c1341d6c843e6b8333c3"
+        },
+        {
+          "group": "12",
+          "inference_spots": 105,
+          "model_sha256": "42e74cb704cb54dd88333ab81ff161992acc2fb52e6a2d91ad9b09782b01cee2"
+        },
+        {
+          "group": "13",
+          "inference_spots": 105,
+          "model_sha256": "28ea1799ad96fa0503a06f6b449a2b4061dba2471d8f21815bb5302c83e9c895"
+        },
+        {
+          "group": "14",
+          "inference_spots": 105,
+          "model_sha256": "c81c83b8fad73e6b8dc3cdea984cb7d44133db718d52d219f2cb2f1d50ccf5df"
+        },
+        {
+          "group": "18",
+          "inference_spots": 105,
+          "model_sha256": "2678e9f9579225679cd0f78a32e5b758ba90545262dbe963a262bbc7edbb26c0"
+        },
+        {
+          "group": "27",
+          "inference_spots": 105,
+          "model_sha256": "a8375fc8182000e7337e7b2486f860d19594d128b024624f1861715d07c2c74b"
+        },
+        {
+          "group": "31",
+          "inference_spots": 105,
+          "model_sha256": "6eda5fff43c3d2fc14a15d5b798f0dee3c94a6213f3d2408fe96fe513b6f3fa6"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 3.7318285323961464,
+        "persistence": 3,
+        "EW_F_0.50": 0.7692179441829975,
+        "EW_precision": 0.9999729073688972,
+        "EW_recall": 0.4,
+        "TPe": 2,
+        "FPe": 0,
+        "FNe": 3,
+        "num_true_events": 5,
+        "num_pred_events": 218,
+        "alarming_precision": 0.25,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 609.0,
+        "nominal_false_alarm_rate": 2.709263110278748e-05,
+        "false_alarms_per_day": 0.0,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_602",
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "full_regime_42",
+        "panel": "full",
+        "method": "regime",
+        "seed": 42
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "896b66bafdc2a7b8dbf700c493893413086421e8c075d80a525bb9e8c144fe9f"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "d53b1b11436c698ec01726e16fc5e015d8a95a37ad239624bee3f1809788ba8a"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "7c9ca20008b714112f1650d049e6ba9d5dffa7b3feb90009f3f6e2c722cf7af1"
+        },
+        {
+          "group": "8",
+          "inference_spots": 105,
+          "model_sha256": "8dc8081896bf871233ff9036a3c1643fe330eeadbfc7b2da522efd7d50fc0c1e"
+        },
+        {
+          "group": "9",
+          "inference_spots": 105,
+          "model_sha256": "0d97f661a7c2cb324fa10fc73a8ce367bca5ae1ced71303cc934ec74f2e94362"
+        },
+        {
+          "group": "10",
+          "inference_spots": 105,
+          "model_sha256": "5032b87384da47d8b62d3a902a39453c4e4a96de1753cad952187f22481a7a3a"
+        },
+        {
+          "group": "11",
+          "inference_spots": 105,
+          "model_sha256": "afdb0f5b1693d9eb544ca8285831d5cbadcbc239d8797cd9d4436699d089e89d"
+        },
+        {
+          "group": "12",
+          "inference_spots": 105,
+          "model_sha256": "b04a4c91354f17482c49c0b356254dd341a8c38269bb5cf6630986ba26919a23"
+        },
+        {
+          "group": "13",
+          "inference_spots": 105,
+          "model_sha256": "956cef40e25b8e7b98444fbc0e39fed2cd4660d305a7c8a54ef170029fc7c9db"
+        },
+        {
+          "group": "14",
+          "inference_spots": 105,
+          "model_sha256": "8036358cb944e12f0bf22068935ecb05b45af3bb92e59789289608d59cf008c4"
+        },
+        {
+          "group": "18",
+          "inference_spots": 105,
+          "model_sha256": "720756321f4c3892f21d6e579720ffde94de880800893510bb79efe15820e12e"
+        },
+        {
+          "group": "27",
+          "inference_spots": 105,
+          "model_sha256": "6bb36ae33d6d73a3fee5a628edaf5c5ba16973120eee5129e8b1f29ae7758bae"
+        },
+        {
+          "group": "31",
+          "inference_spots": 105,
+          "model_sha256": "a3d6d9f201288cd7d489f563ebf25c0206cd56e97d53a3a187f836184cd4820b"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 209014404504.48706,
+        "persistence": 10,
+        "EW_F_0.50": 0.018552973345069373,
+        "EW_precision": 0.015122954446805783,
+        "EW_recall": 0.2,
+        "TPe": 1,
+        "FPe": 65,
+        "FNe": 4,
+        "num_true_events": 5,
+        "num_pred_events": 71,
+        "alarming_precision": 0.2,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 42372.0,
+        "nominal_false_alarm_rate": 0.0018850065108183545,
+        "false_alarms_per_day": 0.238095419791987,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_602",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "full_regime_43",
+        "panel": "full",
+        "method": "regime",
+        "seed": 43
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "f88638ceddd8808645b336fb5caa59e82f1ecf3ffa419fca35e7e79b1415ca9b"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "bd230c0a2f5c7b4406e9ed707d9507c7f2971685b324717756fce284f8f83bbf"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "b9d2c10cd0b21f3a4d224f93432ca06e672d687813fe445cadcaabc6c8a7324b"
+        },
+        {
+          "group": "8",
+          "inference_spots": 105,
+          "model_sha256": "dc9b1218e3b59054be20cffcdfd4affecbceec8f1561ac4e68785179751b886c"
+        },
+        {
+          "group": "9",
+          "inference_spots": 105,
+          "model_sha256": "80ef01e9589f0e8e7f966631ec096abd734f11af0e8ad5ec90f7408952843baa"
+        },
+        {
+          "group": "10",
+          "inference_spots": 105,
+          "model_sha256": "d4efa827aff3384c5317c48047efebdf9cdf88622eb04f78cb041d73dc4cd1d8"
+        },
+        {
+          "group": "11",
+          "inference_spots": 105,
+          "model_sha256": "877b39854377937a046694bc4ee20de5c87953b408442a801d1d1aa1a5956b97"
+        },
+        {
+          "group": "12",
+          "inference_spots": 105,
+          "model_sha256": "7b8a4598553f92fa91e03e9bfc53f1150e775841af280c6238c6807bca850aef"
+        },
+        {
+          "group": "13",
+          "inference_spots": 105,
+          "model_sha256": "7c0176bfa7a63926fd43a7e6d952cd811f5ca3972da8d20ab3394e0992db7872"
+        },
+        {
+          "group": "14",
+          "inference_spots": 105,
+          "model_sha256": "eea71684db57a865f27476fa23d08f90dbad6bc6742ada145b4dd257dfb58bcc"
+        },
+        {
+          "group": "18",
+          "inference_spots": 105,
+          "model_sha256": "14b16709755a13fb3b142e31926981a781ee8a2f8e9d80ba54a9c91542dcb989"
+        },
+        {
+          "group": "27",
+          "inference_spots": 105,
+          "model_sha256": "0b15ef176844550fae5f20133877f82092db15a1db343a08b092530dca93b9dd"
+        },
+        {
+          "group": "31",
+          "inference_spots": 105,
+          "model_sha256": "c0506973bbbeea4250f0ac4542f00a798929e763d8c0cdb1d6cd66ca0afef48a"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 186535499162.82272,
+        "persistence": 10,
+        "EW_F_0.50": 0.018832642741228964,
+        "EW_precision": 0.015355294977480245,
+        "EW_recall": 0.2,
+        "TPe": 1,
+        "FPe": 64,
+        "FNe": 4,
+        "num_true_events": 5,
+        "num_pred_events": 70,
+        "alarming_precision": 0.2,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 42840.0,
+        "nominal_false_alarm_rate": 0.0019058264637841216,
+        "false_alarms_per_day": 0.23443241333364875,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_602",
+          "id_603",
+          "id_637"
+        ]
+      }
+    },
+    {
+      "job": {
+        "name": "full_regime_44",
+        "panel": "full",
+        "method": "regime",
+        "seed": 44
+      },
+      "components": [
+        {
+          "group": "1",
+          "inference_spots": 105,
+          "model_sha256": "81e39f3c3b2d5ae3667568854a321688b6e4e530e92e5789ff5623e374ed3d5c"
+        },
+        {
+          "group": "2",
+          "inference_spots": 105,
+          "model_sha256": "349f1f7c9e01c4e4858479d39f110420c9f4b602ff0a756f5ad5066d16bab86f"
+        },
+        {
+          "group": "5",
+          "inference_spots": 105,
+          "model_sha256": "9ccef6e4a4746a8953a196fcba9fa46340ebee3f26f21b0fc48fc8f4d1080014"
+        },
+        {
+          "group": "8",
+          "inference_spots": 105,
+          "model_sha256": "337a96052d06e9ec5364ac3f89a168388b97c3df4935ead0506349ca8c50a3ca"
+        },
+        {
+          "group": "9",
+          "inference_spots": 105,
+          "model_sha256": "d04b3c657370897a3e6cedc560527d83b71151a592567901def1a47ce7196220"
+        },
+        {
+          "group": "10",
+          "inference_spots": 105,
+          "model_sha256": "ba1b4913d56b7cc6f1a212cf64d02e1189e1530a5cd2e55be76cb23270e1fd7c"
+        },
+        {
+          "group": "11",
+          "inference_spots": 105,
+          "model_sha256": "10c583b4c0e641ee0e7fb66a65ea3ca2126d0a3715d131e852b94d380075dec2"
+        },
+        {
+          "group": "12",
+          "inference_spots": 105,
+          "model_sha256": "daf62485328e1b2d9fb28ad3eec1f82d60f8105c4dcddc2ff6229e2cb12b1306"
+        },
+        {
+          "group": "13",
+          "inference_spots": 105,
+          "model_sha256": "3e154b75ac0126f8b0e157a80039d3fdb2fbb5e5fac72f3fccb5e2b66cc6214e"
+        },
+        {
+          "group": "14",
+          "inference_spots": 105,
+          "model_sha256": "98ad9147f6190e32e281f073c7d20b3e2fe2c5aa5a7f9898aa96a62e94b5e707"
+        },
+        {
+          "group": "18",
+          "inference_spots": 105,
+          "model_sha256": "6f5e2d5c7bd7b88ffe2a9812b4a56777c15aa0cc421db0038dcbc042bdb0e226"
+        },
+        {
+          "group": "27",
+          "inference_spots": 105,
+          "model_sha256": "95e84aa228bd6f4d8ede11779b41954d5fc08330f3a69b537bb15068a6be9a23"
+        },
+        {
+          "group": "31",
+          "inference_spots": 105,
+          "model_sha256": "322486e5a7436ce03a3f199b2a6c606258e8c9528d8e33bbda97b43c711b17ab"
+        }
+      ],
+      "grid_rows": 36,
+      "selected": {
+        "threshold": 208446732329.32944,
+        "persistence": 10,
+        "EW_F_0.50": 0.018832820638957127,
+        "EW_precision": 0.015355442811465801,
+        "EW_recall": 0.2,
+        "TPe": 1,
+        "FPe": 64,
+        "FNe": 4,
+        "num_true_events": 5,
+        "num_pred_events": 70,
+        "alarming_precision": 0.2,
+        "nominal_seconds": 22478436.948,
+        "false_positive_seconds": 42624.0,
+        "nominal_false_alarm_rate": 0.0018962172547229983,
+        "false_alarms_per_day": 0.23443241333364875,
+        "metric_version": "esa-ew-id-duration-v1",
+        "calibration_detects_anomaly": true
+      },
+      "event_ids": {
+        "detected": [
+          "id_633"
+        ],
+        "missed": [
+          "id_558",
+          "id_602",
+          "id_603",
+          "id_637"
+        ]
+      }
+    }
+  ],
+  "distance_replay": "independent frozen sklearn float64 norm/dot arithmetic; not a numerical-stability certificate",
+  "original_direct_difference_audit": "failed and retained; group27 all three full-regime seeds",
+  "numerical_sensitivity_diagnostic_sha256": "f26329331ab9376e0ce399fb10fc7823be232abbf8aabb372a5e479e84d3cf7e"
+}
