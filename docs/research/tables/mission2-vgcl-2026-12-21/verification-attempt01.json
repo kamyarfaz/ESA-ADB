@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-12-21T00:06:23.825875+00:00",
+  "real_fits": 0,
+  "assessment_values_prepared_or_scored": false,
+  "passed": false,
+  "error_type": "AssertionError",
+  "error": "[3.15848510e-04 2.67027035e-04 2.77920650e-04 3.62673525e-06\n 1.45918710e-05 1.19341504e-07 9.96980282e-07 3.94037779e-06\n 5.11279231e-06 1.27120933e-06 2.12165420e-06]",
+  "finished_utc": "2026-12-21T00:06:44.911941+00:00",
+  "source_sha256": "b8476710214dd2ba5888f1a21afb6772c424c29423ced8bdd4df83327d5de510",
+  "preparation_receipt_sha256": "4c26168458c8b92064ad2bb9e407b32b1f42108f6a8e6c7408afaec3ec87d1b6"
+}
