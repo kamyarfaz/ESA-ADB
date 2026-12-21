@@ -1,0 +1,239 @@
+{
+  "started_utc": "2026-12-21T00:04:37.799086+00:00",
+  "real_fits": 0,
+  "assessment_csv_read": false,
+  "training_launch_authorized_by_this_receipt": false,
+  "csv": {
+    "path": "data/preprocessed/multivariate/ESA-Mission2-semi-supervised/21_months.train.csv",
+    "sha256": "9a2b7a8388395c2fffd5e3e3370f25d373ab7b09af9c10ff033c94d1dc412869",
+    "bytes": 5326052520
+  },
+  "passed": true,
+  "status": "prepared_not_independently_verified",
+  "channels": [
+    "channel_18",
+    "channel_19",
+    "channel_20",
+    "channel_21",
+    "channel_22",
+    "channel_23",
+    "channel_24",
+    "channel_25",
+    "channel_26",
+    "channel_27",
+    "channel_28"
+  ],
+  "original_train_csv_rows": 3067201,
+  "initial_rows": 537600,
+  "start_utc": "2001-06-11T00:00:18+00:00",
+  "end_utc": "2001-10-01T00:00:00+00:00",
+  "split_utc": "2001-09-08T14:24:03.600000+00:00",
+  "train_rows": 422599,
+  "validation_rows": 106326,
+  "excluded_nonzero_panel_label_rows": 8675,
+  "train_segments": [
+    [
+      0,
+      6217
+    ],
+    [
+      6354,
+      20615
+    ],
+    [
+      20766,
+      42630
+    ],
+    [
+      42757,
+      46259
+    ],
+    [
+      46469,
+      77445
+    ],
+    [
+      77598,
+      85816
+    ],
+    [
+      85938,
+      90926
+    ],
+    [
+      91104,
+      93252
+    ],
+    [
+      96824,
+      98781
+    ],
+    [
+      99057,
+      121395
+    ],
+    [
+      121559,
+      131067
+    ],
+    [
+      131191,
+      143378
+    ],
+    [
+      143505,
+      178249
+    ],
+    [
+      178659,
+      211068
+    ],
+    [
+      211188,
+      216740
+    ],
+    [
+      216883,
+      222140
+    ],
+    [
+      222262,
+      239881
+    ],
+    [
+      239997,
+      278509
+    ],
+    [
+      278737,
+      279702
+    ],
+    [
+      279828,
+      308471
+    ],
+    [
+      308594,
+      322870
+    ],
+    [
+      323003,
+      340001
+    ],
+    [
+      340117,
+      379850
+    ],
+    [
+      380100,
+      383941
+    ],
+    [
+      384070,
+      414941
+    ],
+    [
+      415065,
+      430080
+    ]
+  ],
+  "validation_segments": [
+    [
+      430080,
+      441564
+    ],
+    [
+      441694,
+      480650
+    ],
+    [
+      480883,
+      484489
+    ],
+    [
+      484613,
+      487802
+    ],
+    [
+      487879,
+      488698
+    ],
+    [
+      488814,
+      501132
+    ],
+    [
+      501251,
+      509911
+    ],
+    [
+      510028,
+      519145
+    ],
+    [
+      519269,
+      528717
+    ],
+    [
+      528871,
+      537600
+    ]
+  ],
+  "train_windows": 415865,
+  "validation_windows": 103736,
+  "artifacts": {
+    "timestamps": {
+      "name": "timestamps.npy",
+      "sha256": "6ebed3bb52df0f8d7772b9e0d2db11a9820c5254314e2075d983fb0d51b87e83",
+      "shape": [
+        537600
+      ]
+    },
+    "values": {
+      "name": "values.npy",
+      "sha256": "41a86df94a60e7a7b275f14448bab63691a1e347020674bda1c9df1fead6874b",
+      "shape": [
+        537600,
+        11
+      ]
+    },
+    "flags": {
+      "name": "flags.npy",
+      "sha256": "0b0392e706ca1718171ecd3e237ede6421be62b3cbb16ecbc206a53d79d8f83e",
+      "shape": [
+        537600,
+        11
+      ]
+    },
+    "training": {
+      "name": "training.npy",
+      "sha256": "5d4bd817fb618894751acfb219a8be6cfa2098bbf1f7d1eb8bb504e45f41126e",
+      "shape": [
+        537600
+      ]
+    },
+    "validation": {
+      "name": "validation.npy",
+      "sha256": "3e141c03190d320d1b6188ac1bbc694a0d3d45558f0fab5e6053bae47ef35efe",
+      "shape": [
+        537600
+      ]
+    },
+    "mean": {
+      "name": "mean.npy",
+      "sha256": "e10fee68d0a02844ea811bed60d66e268175c65bde6c7aaf12d54b8ca9b4eb4d",
+      "shape": [
+        11
+      ]
+    },
+    "std": {
+      "name": "std.npy",
+      "sha256": "383a098ffe3b8fff1b914aee4e9c0ad4e915c72f4b12fb31aa6852587679d8b7",
+      "shape": [
+        11
+      ]
+    }
+  },
+  "finished_utc": "2026-12-21T00:05:49.717861+00:00",
+  "source_sha256": "71739581ac4e06bd897556a00c150309aae071ef8630b241132b4d61b3ac08de"
+}

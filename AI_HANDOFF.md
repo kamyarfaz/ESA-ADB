@@ -1,5 +1,47 @@
 # AI handoff — ESA satellite anomaly-detection thesis
 
+**21 December 2026 — external VGCL recipe audited; initial preparation and author parity checked.**
+
+Continue the user's external-paper/reproduction direction, not a new local
+scaling campaign. Read `docs/research/mission2-vgcl-source-audit-2026-12-21.md`
+and the draft `mission2-vgcl-reproduction-protocol-2026-12-21.md`. The pinned
+Kuhn et al. source now has23 inventoried files. Twelve synthetic source checks,
+12 adapter/preparation tests and245 existing thesis tests passed. No real model
+fit, forward scoring, package installation or experiment freeze occurred.
+
+New non-fitting adapter explicitly tracks forecast/replay indices, annotation
+availability and retrospective detector delay; corrected views retain unique
+IDs, clipped boundaries and both scopes/definitions. Source quirks are retained:
+warm-up future residual use;100-sample backward/forward alarm dilation; replay
+validation cutoff applied after removing rows; constant-positive channels erased
+by the author metric wrapper; cache key lacks last_16_weeks/input fingerprints.
+Do not silently correct these and call it exact reproduction. Full publisher
+Mission2 results are still inaccessible; abstract0.929 is not an M2 anomaly score.
+
+Initial author preparation:537,600 rows,2001-06-11 00:00:18–2001-10-01 00:00:00UTC,
+422,599 training/106,326 validation rows,415,865/103,736 windows. Independent raw
+replay matched5,913,600 values and5,913,600 labels, masks and segment/window counts.
+The subsequent float64-vs-float32 normalization check FAILED at00:06:44UTC:
+max mean difference0.00031585 standard deviations versus fixed5e-6 tolerance.
+Preserve `verification-attempt01.json`, source/log and unchanged tolerance.
+The original author loader separately PASSED bitwise segment/mean/std parity at
+00:08:54UTC. This establishes source arithmetic, not overall numerical-check pass;
+do not erase the failure or turn this into an unsolicited scaling-only campaign.
+Artifacts: `results_longrun/mission2_vgcl_initial_20261221_v1`; logs/snapshot:
+`outputs/mission2-vgcl-audit-20261221`; compact receipts in the21December table folder.
+
+Draft first comparison:12 static/fine-tuning/ER/SER trajectories at42/43/44,
+sharing three identical initial states (author Figure8 uses ten seeds; disclose
+reduction). Oracle-feedback benchmark reproduction, retrospective alarms;
+no fresh-validation/real-time claim. Finish isolated wrapper/resume/inference
+tests, independently review preparation arithmetic qualification, establish a
+separate Python3.12 runtime, verify resources/GPU and freeze before any fit.
+Original19December native approval is not automatically every future campaign's
+authorization; complete concrete reviewable work before any necessary question.
+Both completed native services remain stopped. No destination verification.
+RecurRef remains the next exploratory external reference. Three-hour follow-up
+continues; usable-Mission2 objective is open.
+
 **20 December 2026 — user redirects next work to papers and external-method reproduction.**
 
 The user explicitly corrected the scaling-focused direction: read papers and

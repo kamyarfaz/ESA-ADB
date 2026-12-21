@@ -1,0 +1,48 @@
+{
+  "generated_utc": "2026-12-21T00:12:20.365460+00:00",
+  "new_real_fits": 0,
+  "new_assessment_results": 0,
+  "source_checks_passed": 12,
+  "adapter_tests_passed": 12,
+  "thesis_tests_passed": 245,
+  "initial_raw_cells_matched": 5913600,
+  "initial_label_cells_matched": 5913600,
+  "overall_numerical_preparation_pass": false,
+  "author_loader_parity_pass": true,
+  "packages_installed": false,
+  "stage": "external_method_reproduction_implementation_and_preparation_audit",
+  "logs": [
+    {
+      "path": "outputs/mission2-vgcl-audit-20261221/adapter-tests-attempt01.log",
+      "sha256": "4ef1bcdd789d86722b65e35ce230ee5848306b8216e76431857904c591e97a03"
+    },
+    {
+      "path": "outputs/mission2-vgcl-audit-20261221/adapter-tests-attempt02.log",
+      "sha256": "fd0ea1739f6a1f5026dded2d269b7c35195513e641355b06eda9f6cc9d2331a0"
+    },
+    {
+      "path": "outputs/mission2-vgcl-audit-20261221/thesis-tests-attempt01.log",
+      "sha256": "acabf6dada3a5a95b78bf49e77c6effc3b1c2a21387768d06fe3dd730c70c380"
+    },
+    {
+      "path": "outputs/mission2-vgcl-audit-20261221/source-audit-attempt01.log",
+      "sha256": "fbf31ef2730472a8f7be5e762b59a965770ae183f859457fadf8d67ce96660ce"
+    },
+    {
+      "path": "outputs/mission2-vgcl-audit-20261221/initial-preparation-attempt01.log",
+      "sha256": "da261a71f087797c4a09366e1e364dddc71939302ad11619d8101f54098149c4"
+    },
+    {
+      "path": "outputs/mission2-vgcl-audit-20261221/initial-verification-attempt01.log",
+      "sha256": "c8d50f8aeae71b3780cc7e82979b6c04befd545fbec6e87188a8e0a199d3c6c0"
+    },
+    {
+      "path": "outputs/mission2-vgcl-audit-20261221/author-loader-parity-attempt01.log",
+      "sha256": "4e43afa2e151480c717075b86da5cff8428c4e5fa3a9fd7f8a708c42b516d748"
+    },
+    {
+      "path": "outputs/mission2-vgcl-audit-20261221/verify-initial-attempt01.py",
+      "sha256": "b8476710214dd2ba5888f1a21afb6772c424c29423ced8bdd4df83327d5de510"
+    }
+  ]
+}

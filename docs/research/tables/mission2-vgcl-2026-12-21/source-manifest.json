@@ -1,0 +1,122 @@
+{
+  "commit": "d69444b64d885c95f6165a4deb0c0237efbe4573",
+  "repository": "https://github.com/DerKuhno/validation-gated-continual-learning",
+  "generated_utc": "2026-12-21T00:01:07.522346+00:00",
+  "files": {
+    "environment.yml": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/environment.yml",
+      "sha256": "e2e636b2b0aece4368520423c184adc135601cd92734df088b07e08eceaf8440",
+      "bytes": 326
+    },
+    "run.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/run.py",
+      "sha256": "60df6c3cad9f24394d2fb6be568845d14aeb6197b0813a2dfe8aa1f1fef7836e",
+      "bytes": 3938
+    },
+    "LICENSE": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/LICENSE",
+      "sha256": "763d2b56b20e940a8b12a5c43762e223080691f0c428ac1b2a21def4f7e36f92",
+      "bytes": 11344
+    },
+    "scripts/threshold_param_search.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/scripts/threshold_param_search.py",
+      "sha256": "644ce7e387ddd61d1b509b5d21eee362afa0ef2dbe69c16f5a1eb1aaa5a1388a",
+      "bytes": 10883
+    },
+    "src/esaadb_dataset.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/esaadb_dataset.py",
+      "sha256": "c4a0d0407b177dcf198e96697df12e3fa1d5329ca03508ca9ea7a8a4020f603c",
+      "bytes": 14381
+    },
+    "src/telemanom_model.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/telemanom_model.py",
+      "sha256": "53d7da38c624de008ba0e18a9dbdc14d402476eb3d16ea92b4a75adaaee4a326",
+      "bytes": 7408
+    },
+    "src/dataset_manager.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/dataset_manager.py",
+      "sha256": "7a4dad97f99f7de6f6a8796d504aeaa1e280c368687f398c99ba2da27b4fbdeb",
+      "bytes": 15200
+    },
+    "src/experiment_config.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/experiment_config.py",
+      "sha256": "0b5fa9420d7ff62fc3d4fd687ed9f68dbd78499d5e6f45323e6c26259111dba2",
+      "bytes": 8211
+    },
+    "src/Main_loop.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/Main_loop.py",
+      "sha256": "4487ccb5edfef2957605b66d2a46c553aaf19389ec7a1f2026edaa9dcbfb2b0d",
+      "bytes": 9234
+    },
+    "src/detector.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/detector.py",
+      "sha256": "6dd3f61dc693a7c2967a9f9b3f05ddf2c5ee160ec3d5ac53cb4612c7e33de5db",
+      "bytes": 19464
+    },
+    "src/metrics/MetricsEvaluator.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/metrics/MetricsEvaluator.py",
+      "sha256": "d6489913a98e3fe7518d867a63f58f395ee3c07a1388e02043fedadecf48466a",
+      "bytes": 8143
+    },
+    "src/metrics/ESA_ADB_metrics.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/metrics/ESA_ADB_metrics.py",
+      "sha256": "4b3db4b4aa34e7ea498e70d7c66fe16256eedec2eb8e55ab75716d4f0ab13813",
+      "bytes": 9146
+    },
+    "src/CL_methods/ser.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/CL_methods/ser.py",
+      "sha256": "b2b8a86a0babcbb5f82d14784ceafb0d84308839d52984732db6c1b0ec8dfe9a",
+      "bytes": 7906
+    },
+    "src/CL_methods/continual_learning_manager.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/CL_methods/continual_learning_manager.py",
+      "sha256": "ee683687618da2ead0b22285594a30e8191c35fec9df7501a2f7340b455d8556",
+      "bytes": 12632
+    },
+    "src/CL_methods/er.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/CL_methods/er.py",
+      "sha256": "31d09b9c888022658377e46c5518a13288abe2c4da15334c0096d339bbbfa9fd",
+      "bytes": 7898
+    },
+    "src/CL_methods/cl_method_params.py": {
+      "path": "outputs/mission2-literature-20261220/sources/DerKuhno--validation-gated-continual-learning/src/CL_methods/cl_method_params.py",
+      "sha256": "22e7717cc435de8962fc046b603cea26f165f43be42b0031fcd13278f2191e7e",
+      "bytes": 3767
+    },
+    "reproducibility-test.py": {
+      "path": "outputs/mission2-literature-20261221/sources/validation-gated-continual-learning/reproducibility-test.py",
+      "sha256": "c86b9d3238e8e34bfe818d83504a5d066e5e871e836634bc5e9bd886c53e1c89",
+      "bytes": 865
+    },
+    "src/base_model.py": {
+      "path": "outputs/mission2-literature-20261221/sources/validation-gated-continual-learning/src/base_model.py",
+      "sha256": "9618bdca7093b31d27ddfa1acb8e9f2eb61736da5fb6f9af822f24ca4731907a",
+      "bytes": 2783
+    },
+    "src/general_utils.py": {
+      "path": "outputs/mission2-literature-20261221/sources/validation-gated-continual-learning/src/general_utils.py",
+      "sha256": "3b20fae2cb709dbaf57a572210af7cb0eed9364c946c8dd5f5d7548132e329c2",
+      "bytes": 4308
+    },
+    "src/dataset.py": {
+      "path": "outputs/mission2-literature-20261221/sources/validation-gated-continual-learning/src/dataset.py",
+      "sha256": "d42f88558dbe611a40c6a9020cd9b95e2b1cab78a0be1af943d901d1016f2cc4",
+      "bytes": 12988
+    },
+    "src/CL_methods/finetuning.py": {
+      "path": "outputs/mission2-literature-20261221/sources/validation-gated-continual-learning/src/CL_methods/finetuning.py",
+      "sha256": "fed8cb7361c6a598e488d60521290f6cde27dee3e74fe7d8a11637679f2217cb",
+      "bytes": 6366
+    },
+    "src/CL_methods/EpisodeBalancedBuffer.py": {
+      "path": "outputs/mission2-literature-20261221/sources/validation-gated-continual-learning/src/CL_methods/EpisodeBalancedBuffer.py",
+      "sha256": "37aa0d10c7f8cd631002d0e6f682081246c22c51e5397a981aa10c1e316e1211",
+      "bytes": 4872
+    },
+    "src/CL_methods/utils.py": {
+      "path": "outputs/mission2-literature-20261221/sources/validation-gated-continual-learning/src/CL_methods/utils.py",
+      "sha256": "0f5e234850213bbf7a4b8fbc06d3fd6de722870f7d7bad59903d41604cbf47db",
+      "bytes": 1311
+    }
+  }
+}

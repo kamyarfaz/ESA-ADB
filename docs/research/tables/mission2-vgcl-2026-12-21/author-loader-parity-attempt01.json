@@ -1,0 +1,13 @@
+{
+  "started_utc": "2026-12-21T00:07:42.088503+00:00",
+  "real_fits": 0,
+  "assessment_csv_read": false,
+  "numeric_tolerance_failure_superseded": false,
+  "passed": true,
+  "train_segments": 26,
+  "validation_segments": 10,
+  "loader_float32_mean_std_bitwise_match": true,
+  "claim": "Author-loader parity only; independent high-precision tolerance remains failed",
+  "finished_utc": "2026-12-21T00:08:54.986076+00:00",
+  "source_sha256": "be78a50c6da1d83ae0d6ceb42fe7f7a85063340d38298131b5d37885284e66f2"
+}
